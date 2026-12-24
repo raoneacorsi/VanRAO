@@ -47,3 +47,9 @@ Correção da migração do cofre v0.2.2: preserva registro legado sob chave sep
 ## 0.3.1
 - Cadastros simplificados; CPF opcional validado, endereço estruturado, orientação de pré-requisitos e turnos locais configuráveis.
 - Endereços antigos em texto são preservados até edição; cadastros continuam locais e fictícios.
+
+## 0.3.3
+- Exclusão lógica de responsáveis e escolas com bloqueio de vínculos ativos e desfazer.
+- Cadastro de passageiro como próprio pagador em gravação local única.
+- Menu de escolha e ajustes responsivos; resumo financeiro estimado local.
+- Homologação no navegador pendente.
