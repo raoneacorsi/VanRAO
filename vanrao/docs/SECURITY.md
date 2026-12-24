@@ -30,3 +30,7 @@ Somente contador fictício por empresa, recibos imutáveis por UUID, transação
 
 ## v0.2.4.1
 Acesso online exige autorização remota válida. Falha do cofre desabilita acesso offline e sincronização, sem liberar dados reais. Chave por escopo criada em transação IndexedDB; sincronização ainda exige Web Locks.
+
+
+## v0.2.4.2
+Migração v0.2.4.2: o cofre legado protegido por senha é arquivado sem exclusão; não há migração de conteúdo cifrado com a senha antiga. Chaves desconhecidas não são substituídas. Somente dados fictícios.

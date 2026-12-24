@@ -31,3 +31,7 @@ Sincronização experimental do contador fictício e espera de artefato no workf
 
 ## v0.2.4.1
 - Separa autorização online do cofre e da sincronização; diagnóstico por etapa.
+
+
+## v0.2.4.2
+Correção da migração do cofre v0.2.2: preserva registro legado sob chave separada e cria CryptoKey AES-GCM não exportável. Chaves válidas são reutilizadas; formatos desconhecidos bloqueiam o cofre.

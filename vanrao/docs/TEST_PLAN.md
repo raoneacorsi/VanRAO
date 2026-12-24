@@ -53,3 +53,7 @@ Somente contador fictício por empresa, recibos imutáveis por UUID, transação
 
 ## v0.2.4.1
 Testar login autorizado com falha no cofre, rejeição de autorização remota, login offline, logout e sincronização.
+
+
+## v0.2.4.2
+v0.2.4.2: atualizar dispositivo com cofre v0.2.2, verificar login online, contador, reabertura offline e reconexão; confirmar preservação do registro legado e reutilização da chave válida.
