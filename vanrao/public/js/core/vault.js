@@ -9,6 +9,9 @@ function db(){return new Promise((resolve,reject)=>{const r=indexedDB.open('vanr
 async function op(store,mode,fn){const d=await db();try{return await new Promise((resolve,reject)=>{const t=d.transaction(store,mode),r=fn(t.objectStore(store));t.oncomplete=()=>resolve(r.result);t.onabort=t.onerror=()=>reject(t.error||r.error);});}finally{d.close();}}
 const get=(s,k)=>op(s,'readonly',o=>o.get(k));const put=(s,k,v)=>op(s,'readwrite',o=>o.put(v,k));
 export const clearOffline=()=>op('state','readwrite',o=>o.delete('lease'));
-export async function enableOffline(uid,company){if(!navigator.locks)throw Error("Bloqueio local indisponível");return navigator.locks.request("vanrao-vault:"+scopeOf(uid,company),()=>enable(uid,company));}
-async function enable(uid,company){const scope=scopeOf(uid,company);const key=await get('vaults',scope)||await crypto.subtle.generateKey({name:'AES-GCM',length:256},false,['encrypt','decrypt']);await put('vaults',scope,key);const issued=Date.now();await put('state','lease',{scope,key,record:await seal(key,scope,'lease',{issued})});}
+async function stableKey(scope){
+ const candidate=await crypto.subtle.generateKey({name:'AES-GCM',length:256},false,['encrypt','decrypt']);
+ const d=await db();try{return await new Promise((resolve,reject)=>{const t=d.transaction('vaults','readwrite'),o=t.objectStore('vaults'),r=o.get(scope);let key;r.onsuccess=()=>{key=r.result||candidate;if(!r.result)o.add(key,scope);};t.oncomplete=()=>resolve(key);t.onabort=t.onerror=()=>reject(t.error||r.error);});}finally{d.close();}
+}
+export async function enableOffline(uid,company){const scope=scopeOf(uid,company);const key=await stableKey(scope);const issued=Date.now();await put('state','lease',{scope,key,record:await seal(key,scope,'lease',{issued})});}
 export async function unlockOffline(){const lease=await get('state','lease');if(!lease?.key)throw Error('Sem autorização automática');const {issued}=await open(lease.key,lease.scope,'lease',lease.record);if(!validLease(issued))throw Error('Autorização expirada');return {issued,scope:lease.scope,key:lease.key};}

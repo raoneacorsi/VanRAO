@@ -27,3 +27,6 @@ Abertura automática online após autorização Firebase; offline por sete dias 
 
 ## v0.2.4 — sincronização experimental
 Somente contador fictício por empresa, recibos imutáveis por UUID, transação com revisão, fila local AES-GCM por UID/empresa (máximo 100), Web Locks, sem listeners. Conflito exige descarte explícito da fila de teste. Chave local estável não exportável; logout remove autorização, não os dados criptografados. Não usar dados reais. Testar regras no emulador, múltiplas abas, reconexão, duplicação e isolamento antes de produção.
+
+## v0.2.4.1
+Acesso online exige autorização remota válida. Falha do cofre desabilita acesso offline e sincronização, sem liberar dados reais. Chave por escopo criada em transação IndexedDB; sincronização ainda exige Web Locks.

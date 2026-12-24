@@ -28,3 +28,6 @@ Abertura automática online após autorização Firebase; offline por sete dias 
 
 ## 0.2.4
 Sincronização experimental do contador fictício e espera de artefato no workflow.
+
+## v0.2.4.1
+- Separa autorização online do cofre e da sincronização; diagnóstico por etapa.
