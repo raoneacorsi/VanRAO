@@ -44,3 +44,6 @@ Abertura automática online após autorização Firebase; offline por sete dias 
 
 ## v0.2.4 — sincronização experimental
 Somente contador fictício por empresa, recibos imutáveis por UUID, transação com revisão, fila local AES-GCM por UID/empresa (máximo 100), Web Locks, sem listeners. Conflito exige descarte explícito da fila de teste. Chave local estável não exportável; logout remove autorização, não os dados criptografados. Não usar dados reais. Testar regras no emulador, múltiplas abas, reconexão, duplicação e isolamento antes de produção.
+
+## 0.3.0
+Simplicidade operacional é a quarta premissa. Escola previamente cadastrada; responsável 1:N alunos; endereço herdado por referência. Cadastros locais de demonstração, sem dados reais e sem sincronização remota nesta versão. Backup JSON criptografado e Excel locais adiados para v0.9, sem Google Drive; agendamento posterior. Homologação de segurança e recuperação antes de dados reais.

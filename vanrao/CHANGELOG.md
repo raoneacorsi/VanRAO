@@ -35,3 +35,8 @@ Sincronização experimental do contador fictício e espera de artefato no workf
 
 ## v0.2.4.2
 Correção da migração do cofre v0.2.2: preserva registro legado sob chave separada e cria CryptoKey AES-GCM não exportável. Chaves válidas são reutilizadas; formatos desconhecidos bloqueiam o cofre.
+
+## 0.3.0
+- Cadastros experimentais locais criptografados de escolas, responsáveis e alunos, busca, edição e inativação.
+- Endereço herdado e cadastro de irmãos; sem sincronização dos cadastros ainda.
+- Backups locais adiados para v0.9; simplicidade operacional como quarta premissa.

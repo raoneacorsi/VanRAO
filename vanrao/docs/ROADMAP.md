@@ -35,3 +35,5 @@ Abertura automática online após autorização Firebase; offline por sete dias 
 
 ## v0.2.4 — sincronização experimental
 Somente contador fictício por empresa, recibos imutáveis por UUID, transação com revisão, fila local AES-GCM por UID/empresa (máximo 100), Web Locks, sem listeners. Conflito exige descarte explícito da fila de teste. Chave local estável não exportável; logout remove autorização, não os dados criptografados. Não usar dados reais. Testar regras no emulador, múltiplas abas, reconexão, duplicação e isolamento antes de produção.
+
+Atualização: v0.3 cadastros; v0.4 financeiro; v0.5 frota; v0.6 rotas; v0.7 motorista; v0.8 GPS; v0.9 backups locais e Excel; v0.10 homologação geral; v1.0 produção. Sincronização dos cadastros pendente após v0.3.0.

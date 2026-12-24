@@ -1,1 +1,1 @@
-export function render() { return `<h1>Responsáveis</h1><p class="muted">Contatos e vínculos familiares</p><section class="panel"><h2>Módulo em preparação</h2><p>Esta tela faz parte da fundação visual. As operações serão implementadas nas próximas versões.</p><a class="secondary" href="#dashboard">Voltar ao início</a></section>`; }
+import {render as registryRender} from './registry-ui.js'; export const render=()=>registryRender('guardians');
