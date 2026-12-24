@@ -1,3 +1,8 @@
+## 0.3.4.1
+- Verificação automática com tentativas limitadas após falhas transitórias; bloqueio de autorização preservado.
+- Início exclusivamente operacional; controle de visibilidade financeira persistido localmente.
+- Sem alteração das regras Firebase. Homologação Android pendente.
+
 ## 0.3.2
 - Abas de alunos e responsáveis, seleção inicial, exclusão com desfazer e painel local.
 
