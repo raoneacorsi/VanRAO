@@ -1,3 +1,7 @@
+## 0.4.4
+- Resumo por competência, histórico geral, preenchimento monetário e estados de cobrança.
+- Validação funcional e sincronização pendentes.
+
 ## 0.3.4.1
 - Verificação automática com tentativas limitadas após falhas transitórias; bloqueio de autorização preservado.
 - Início exclusivamente operacional; controle de visibilidade financeira persistido localmente.

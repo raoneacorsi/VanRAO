@@ -1,4 +1,4 @@
-export const balance=(d,r)=>{let paid=0,discount=0;for(const p of d.payments||[])if(!p.voided)for(const a of p.allocations||[])if(a.id===r.id){paid+=a.paid||0;discount+=a.discount||0;}return {paid,discount,due:r.cancelled?0:r.cents-paid-discount};};
+export const balance=(d,r)=>{let paid=0,discount=0;for(const p of d.payments||[])if(!p.voided)for(const a of p.allocations||[])if(a.id===r.id){paid+=a.paid||0;discount+=a.discount||0;}return {paid,discount,due:r.cancelled?0:Math.max(0,r.cents-paid-discount)};};
 export const credit=(d,g)=>(d.payments||[]).filter(p=>!p.voided&&p.guardianId===g).reduce((n,p)=>n+p.amount-p.allocations.reduce((s,a)=>s+a.paid,0),0);
 export function recordPayment(d,input,id=crypto.randomUUID()){
  const {guardianId,date,method,amount,discount=0,ids=[],useCredit=false}=input;
