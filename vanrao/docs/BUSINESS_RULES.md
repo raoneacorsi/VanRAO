@@ -7,3 +7,6 @@ Rota modelo gera viagem com snapshot; alterações futuras não mudam histórico
 
 ## A validar com Marcos
 Cobrança em férias, proporcionalidade na entrada/saída, descontos familiares, vencimento em feriados, prioridade de alocação, adiantamentos, numeração de recibos, tratamento de despesas recorrentes, rateio por van e viagens particulares. Proposta: permitir ajuste explícito, não aplicar proporcionalidade ou desconto automaticamente sem aprovação. Ausência não altera mensalidade por padrão, a confirmar.
+
+### 0.4.0 — Mensalidades
+Geração manual somente na competência atual, valor integral cadastrado, incluindo início no decorrer do mês; proporcionalidade será tratada antes da produção. Identidade única competência/aluno. Isentos registrados com zero. Nome, responsável, valor e vencimento congelados na emissão. Vencimento 29–31 limitado ao último dia do mês. Sem exclusão ou alteração de cobranças nesta versão.

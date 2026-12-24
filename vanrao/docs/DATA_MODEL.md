@@ -46,3 +46,5 @@ Abertura automática online após autorização Firebase; offline por sete dias 
 
 ## v0.2.4 — sincronização experimental
 Somente contador fictício por empresa, recibos imutáveis por UUID, transação com revisão, fila local AES-GCM por UID/empresa (máximo 100), Web Locks, sem listeners. Conflito exige descarte explícito da fila de teste. Chave local estável não exportável; logout remove autorização, não os dados criptografados. Não usar dados reais. Testar regras no emulador, múltiplas abas, reconexão, duplicação e isolamento antes de produção.
+
+0.4.0: `monthly` é uma lista no registro experimental existente, com id determinístico competência:aluno, month, studentId, studentName, guardianId, guardianName, cents, due, status (open/exempt), createdAt. Migração de registros antigos inicializa lista vazia. Não usar clientes antigos simultaneamente: não preservam o novo campo.

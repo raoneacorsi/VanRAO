@@ -65,3 +65,6 @@ Sincronização de snapshot por conta e empresa, somente dados fictícios. AES-G
 
 ## 0.3.4.2
 - Tela neutra de inicialização durante recuperação e validação da sessão; login somente quando necessário. Sem alteração de regras, dados ou política offline.
+
+## 0.4.0
+- Geração manual idempotente de mensalidades do mês atual, agrupamento por responsável, isenções, vencimento limitado ao último dia do mês e histórico de valores. Integração ao cofre e sincronização experimental existentes. Sem pagamentos ou dados reais.

@@ -1,0 +1,4 @@
+import assert from 'node:assert/strict';
+import {planMonthly} from '../public/js/core/monthly.js';
+const now=new Date(2028,1,15),month='2028-02';const d={guardians:[{id:'g',name:'G',active:true}],students:[{id:'s',name:'S',guardian:'g',active:true,start:'2028-02-01',cents:12345,due:31}],monthly:[]};
+let rows=planMonthly(d,month,now);assert.equal(rows[0].due,'2028-02-29');assert.equal(rows[0].cents,12345);assert.equal(rows[0].guardianName,'G');d.monthly=rows;assert.equal(planMonthly(d,month,now).length,0);d.students[0].cents=999;assert.equal(rows[0].cents,12345);d.monthly=[];d.students[0].free=true;assert.equal(planMonthly(d,month,now)[0].status,'exempt');d.students[0].start='2028-03-01';assert.equal(planMonthly(d,month,now).length,0);assert.throws(()=>planMonthly(d,'2028-01',now));console.log('8 verificações de mensalidades aprovadas');
