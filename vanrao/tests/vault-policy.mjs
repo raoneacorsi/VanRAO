@@ -1,0 +1,12 @@
+import assert from 'node:assert/strict';
+import {readFile} from 'node:fs/promises';
+const src=await readFile(new URL('../public/js/core/vault.js',import.meta.url),'utf8');
+const {seal,open,validLease,scopeOf,LEASE_MS}=await import('data:text/javascript;base64,'+Buffer.from(src).toString('base64'));
+const key=await crypto.subtle.generateKey({name:'AES-GCM',length:256},false,['encrypt','decrypt']);
+const scope=scopeOf('u','demo'), r=await seal(key,scope,'sample',{fictional:true});
+assert.deepEqual(await open(key,scope,'sample',r),{fictional:true});
+await assert.rejects(open(key,scopeOf('other','demo'),'sample',r));
+await assert.rejects(open(key,scope,'other',r));
+const bad={...r,data:r.data.slice(0)};new Uint8Array(bad.data)[0]^=1;await assert.rejects(open(key,scope,'sample',bad));
+assert(validLease(100,101));assert(!validLease(100,100+LEASE_MS));assert(!validLease(100,99));
+console.log('PASS: 7 crypto/context/lease checks');

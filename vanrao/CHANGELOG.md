@@ -17,3 +17,7 @@ Fundação 0.1.1 homologada pelo operador (ícone e offline). Firebase Auth Goog
 
 ## 0.2.1
 Autorização manual por UID, empresa ativa, regras mínimas e verificação online. Homologação pendente.
+
+
+## v0.2.2 — cofre local experimental
+V0.2.1 aprovada funcionalmente pelo operador. Cofre IndexedDB e autorização offline experimental de 12h com senha local; somente demonstração. Ver LOCAL_STORAGE.md na pasta docs. Sem alteração das regras Firestore. Homologação de navegador, isolamento remoto e recuperação pendentes.
