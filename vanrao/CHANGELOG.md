@@ -68,3 +68,6 @@ Sincronização de snapshot por conta e empresa, somente dados fictícios. AES-G
 
 ## 0.4.0
 - Geração manual idempotente de mensalidades do mês atual, agrupamento por responsável, isenções, vencimento limitado ao último dia do mês e histórico de valores. Integração ao cofre e sincronização experimental existentes. Sem pagamentos ou dados reais.
+
+## 0.4.1
+- Pagamentos, descontos, crédito e estornos; homologação integrada pendente.

@@ -10,3 +10,6 @@ Cobrança em férias, proporcionalidade na entrada/saída, descontos familiares,
 
 ### 0.4.0 — Mensalidades
 Geração manual somente na competência atual, valor integral cadastrado, incluindo início no decorrer do mês; proporcionalidade será tratada antes da produção. Identidade única competência/aluno. Isentos registrados com zero. Nome, responsável, valor e vencimento congelados na emissão. Vencimento 29–31 limitado ao último dia do mês. Sem exclusão ou alteração de cobranças nesta versão.
+
+### Pagamentos 0.4.1
+Valores em centavos; alocação por vencimento; excedente vira crédito do responsável. Estorno preserva registro e bloqueia saldo de crédito negativo. Atualizar todos os dispositivos antes de usar.
