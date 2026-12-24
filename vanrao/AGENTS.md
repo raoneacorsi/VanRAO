@@ -3,8 +3,8 @@
 - Implementar somente o escopo autorizado; não remover funcionalidades, refatorar indiscriminadamente ou publicar sem autorização.
 - Separar HTML, CSS, JS e serviços por módulo; evitar monólito. Regras de negócio independentes de interface e provedor.
 - Preservar dados e compatibilidade; migrações versionadas e testadas. Nunca executar migração destrutiva sem aprovação e backup verificado.
-- Usar fixtures fictícias; nunca inserir dados reais, segredos, chave privada ou service_role no repositório ou frontend.
-- RLS e Storage privado obrigatórios antes de dados reais; testar acesso anônimo e cruzado.
+- Usar fixtures fictícias; nunca inserir dados reais, segredos, chave privada ou credenciais administrativas no repositório ou frontend.
+- Security Rules e isolamento de fotos obrigatórios antes de dados reais; testar acesso anônimo e cruzado.
 - Não alegar testes executados sem evidência. Reportar comandos, resultados, pendências e limitações.
 - Atualizar VERSION, CHANGELOG, roadmap e decisões conforme mudanças. Não marcar homologação sem aprovação do usuário.
 - Entregar pacote completo na primeira versão; nas seguintes, ZIP dos arquivos alterados e manifesto de alterações/exclusões, salvo solicitação contrária.
@@ -14,3 +14,7 @@
 
 ## Premissas permanentes
 Privacidade: LGPD, melhor interesse das crianças, minimização e finalidade dos dados. Segurança: controle de acesso, criptografia, integridade, recuperação e testes. Economia: meta de R$ 0 recorrente, sem servidor próprio, preferir soluções simples e abertas. Privacidade e segurança prevalecem sobre economia; entre soluções igualmente seguras, escolher a mais econômica. Não usar dados reais antes da homologação de segurança e restauração.
+
+
+## Revisão v0.2.0
+Firebase Spark, projeto único vanrao-52c19; sem Staging, Storage, Functions ou Analytics no app. GitHub Pages ativo. Autorização local provisória apenas para demonstração; Firestore deny-all. Fotos futuras comprimidas e cifradas em documentos separados, sujeitas a limites. Região Firestore a confirmar. Nenhum dado real.

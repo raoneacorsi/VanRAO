@@ -12,7 +12,7 @@ Todos os cenários estão pendentes; nenhuma execução nesta revisão.
 | T08 | GPS negado/impreciso, perda de internet | Fallback claro; sem ETA inventada |
 | T09 | Dois dispositivos editam mesmo registro | Conflito visível, sem perda silenciosa |
 | T10 | Reenvio de pagamento após falha | Uma única operação efetiva |
-| T11 | Anônimo e conta alheia | RLS/Storage bloqueiam acesso |
+| T11 | Anônimo e conta alheia | Security Rules bloqueiam acesso |
 | T12 | Chave errada e adulteração | Falha autenticada, sem sobrescrita |
 | T13 | Backup diário com falha e restauração | Último válido preservado; totais/fotos conferidos |
 | T14 | Perda de dispositivo | Recuperação com chave e sessão válidas |
@@ -31,3 +31,7 @@ Node --check: aprovado para todos os JS. Playwright/Chromium: navegação localh
 
 ### Homologação 0.1.1
 Confirmar versão em Configurações, reinstalar PWA e conferir ausência de bordas brancas; abrir online, fechar e reabrir offline. Validar navegação e tema. Não usar dados reais.
+
+
+## Revisão v0.2.0
+Firebase Spark, projeto único vanrao-52c19; sem Staging, Storage, Functions ou Analytics no app. GitHub Pages ativo. Autorização local provisória apenas para demonstração; Firestore deny-all. Fotos futuras comprimidas e cifradas em documentos separados, sujeitas a limites. Região Firestore a confirmar. Nenhum dado real.

@@ -7,3 +7,6 @@ Execute `python -m http.server 8000 --directory public` na raiz e abra http://lo
 
 ## Premissas permanentes
 Privacidade: LGPD, melhor interesse das crianças, minimização e finalidade dos dados. Segurança: controle de acesso, criptografia, integridade, recuperação e testes. Economia: meta de R$ 0 recorrente, sem servidor próprio, preferir soluções simples e abertas. Privacidade e segurança prevalecem sobre economia; entre soluções igualmente seguras, escolher a mais econômica. Não usar dados reais antes da homologação de segurança e restauração.
+
+## v0.2.0
+Firebase Spark / Google Auth, projeto único vanrao-52c19. GitHub Pages publica public/. Sem Analytics, Firestore bloqueado. Prévia HTML antiga e testes v0.1 são históricos.

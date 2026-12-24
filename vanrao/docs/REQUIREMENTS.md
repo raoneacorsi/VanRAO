@@ -19,7 +19,7 @@ Todos os módulos abaixo compõem o escopo pretendido, não funcionalidades impl
 | RF14 | Painel | Previsto, recebido, pendente, atrasado, despesas, saldo de caixa, resultados mensal/anual por van e consolidado, gráficos e comparações. |
 | RF15 | Importação/exportação | Excel existente mediante mapeamento e prévia, exportação de cadastros e finanças, PDF, XLSX, exportação integral. |
 | RF16 | Backups | Diário remoto criptografado, integridade, versões, restauração, falhas visíveis, Excel local sem criptografia. Retenção proposta de 30 dias; backup manual e pré-operação crítica a validar. |
-| RF17 | Segurança | Login Google, Supabase gratuito, IndexedDB, criptografia local de dados sensíveis, chaves nos dispositivos, recuperação, RLS, offline, conflitos, estado da sincronização, adaptador de armazenamento. |
+| RF17 | Segurança | Login Google, Firebase Spark gratuito, IndexedDB, criptografia local de dados sensíveis, chaves nos dispositivos, recuperação, Security Rules, offline, conflitos, estado da sincronização, adaptador de armazenamento. |
 | RF18 | Configurações | Dados do transportador, logo, recibos, voz, proximidade, backups, tema, dispositivos, navegação. |
 
 ## Não funcionais
@@ -30,3 +30,7 @@ Portal de pais, cobrança bancária automática, rastreamento público, trânsit
 
 ## Premissas permanentes
 Privacidade: LGPD, melhor interesse das crianças, minimização e finalidade dos dados. Segurança: controle de acesso, criptografia, integridade, recuperação e testes. Economia: meta de R$ 0 recorrente, sem servidor próprio, preferir soluções simples e abertas. Privacidade e segurança prevalecem sobre economia; entre soluções igualmente seguras, escolher a mais econômica. Não usar dados reais antes da homologação de segurança e restauração.
+
+
+## Revisão v0.2.0
+Firebase Spark, projeto único vanrao-52c19; sem Staging, Storage, Functions ou Analytics no app. GitHub Pages ativo. Autorização local provisória apenas para demonstração; Firestore deny-all. Fotos futuras comprimidas e cifradas em documentos separados, sujeitas a limites. Região Firestore a confirmar. Nenhum dado real.

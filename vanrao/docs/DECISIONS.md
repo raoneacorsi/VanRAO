@@ -4,7 +4,7 @@
 | D01 | Acordado | Uso inicial exclusivo de Marcos; expansão futura não implementada agora |
 | D02 | Acordado | Múltiplas vans, alunos gratuitos, irmãos e endereços compartilhados |
 | D03 | Acordado | Código separado em módulos e documentação permanente |
-| D04 | Direção adotada | Supabase gratuito como banco remoto, IndexedDB local; adaptadores para eventual migração |
+| D04 | Direção adotada | Firebase Spark gratuito como banco remoto, IndexedDB local; adaptadores para eventual migração |
 | D05 | Acordado | Backup diário remoto criptografado; Excel local sem criptografia |
 | D06 | Direção adotada | JSON para snapshot remoto, Google Drive como destino; retenção 30 dias proposta |
 | D07 | Acordado | Modo Motorista com foto, endereço, mapa, gestos e GPS |
@@ -14,14 +14,18 @@
 | D11 | Acordado parcialmente | VanRAO como nome de trabalho, identidade aprovada; hospedagem, build, repositório e disponibilidade comercial pendentes |
 | D12 | Pendente | Regras financeiras a validar com Marcos; ver BUSINESS_RULES |
 | D13 | Pendente | Scheduler, autorização Drive, retenção, restauração e exportação local automática viável |
-| D14 | Pendente | Cotas atuais Supabase, provedores de mapas, licenças e custo efetivo |
-| D15 | Pendente | Modelo físico SQL, protocolo sync, ameaça e metadados expostos |
+| D14 | Pendente | Cotas atuais Firebase Spark, provedores de mapas, licenças e custo efetivo |
+| D15 | Pendente | Modelo físico Firestore, protocolo sync, ameaça e metadados expostos |
 
 | D16 | Acordado | Privacidade, segurança e economia; as duas primeiras prevalecem |
 | D17 | Acordado | Azul-marinho/amarelo, cantos 6–8 px, navegação híbrida e logo original aprovado |
-| D18 | Acordado | Sem backend próprio; Supabase BaaS, RLS, RPC e job de backup quando necessário |
+| D18 | Acordado | Sem backend próprio; Firebase Spark, Security Rules, transações e job de backup quando necessário |
 | D19 | Direção adotada | Roadmap com infraestrutura antes dos cadastros; revisão documental 0.0.1 |
 
 Decisões propostas não devem ser tratadas como homologadas. Registrar data, motivo, alternativas e impacto ao alterar.
 
 D20 — Fundação: arquivos estáticos em public, sem build ou dependência remota; prévia HTML independente para celular. Homologação pendente.
+
+
+## Revisão v0.2.0
+Firebase Spark, projeto único vanrao-52c19; sem Staging, Storage, Functions ou Analytics no app. GitHub Pages ativo. Autorização local provisória apenas para demonstração; Firestore deny-all. Fotos futuras comprimidas e cifradas em documentos separados, sujeitas a limites. Região Firestore a confirmar. Nenhum dado real.

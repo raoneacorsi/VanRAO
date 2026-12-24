@@ -3,7 +3,7 @@
 |---|---|---|
 | 0.0 / 0.0.1 | Documentação e identidade | Aceite documental |
 | 0.1 | Fundação, PWA, interface fictícia | Navegação mobile/PC, temas, módulos isolados, instalação e execução documentadas |
-| 0.2 | Infraestrutura: IndexedDB, Supabase, Auth, RLS, criptografia, sync e backup | Isolamento, conflitos, recuperação, restauração e falhas testados |
+| 0.2 | Infraestrutura: IndexedDB, Firebase Spark, Auth, Security Rules, criptografia, sync e backup | Isolamento, conflitos, recuperação, restauração e falhas testados |
 | 0.3 | Alunos, responsáveis, escolas | CRUD, relações e persistência |
 | 0.4 | Financeiro, recibos, despesas e exportação | Cobranças, estornos, PDF e XLSX validados |
 | 0.5 | Frota e manutenção | Indicadores e lembretes validados |
@@ -13,6 +13,10 @@
 | 0.9 | Homologação Marcos | Segurança, LGPD, regressão, importação e aceite |
 | 1.0 | Produção | Autorização explícita e recuperação comprovada |
 
-Estado: 0.0.1 documental aguardando aceite. v0.1 próxima; sem Supabase ou dados reais nesta etapa. Dividir 0.2 em incrementos testáveis se necessário. Não usar dados reais antes da homologação de segurança, privacidade e restauração.
+Estado: v0.1.1 homologada; v0.2.0 autenticação em homologação; sem dados reais. Dividir 0.2 em incrementos testáveis se necessário. Não usar dados reais antes da homologação de segurança, privacidade e restauração.
 
 Estado atualizado: v0.1.0 implementada, aguardando homologação; não avançar para 0.2.
+
+
+## Revisão v0.2.0
+Firebase Spark, projeto único vanrao-52c19; sem Staging, Storage, Functions ou Analytics no app. GitHub Pages ativo. Autorização local provisória apenas para demonstração; Firestore deny-all. Fotos futuras comprimidas e cifradas em documentos separados, sujeitas a limites. Região Firestore a confirmar. Nenhum dado real.
