@@ -53,3 +53,7 @@ Correção da migração do cofre v0.2.2: preserva registro legado sob chave sep
 - Cadastro de passageiro como próprio pagador em gravação local única.
 - Menu de escolha e ajustes responsivos; resumo financeiro estimado local.
 - Homologação no navegador pendente.
+
+
+### v0.3.4 — experimental
+Sincronização de snapshot por conta e empresa, somente dados fictícios. AES-GCM local; Firestore recebe JSON legível sob regras restritas e TLS, não criptografia ponta a ponta. Revisão transacional, conflito bloqueia envio e preserva dados locais. Limite 600 KB; sem resolução automática. Indicador no logo. Testes reais de regras, concorrência e recuperação pendentes.

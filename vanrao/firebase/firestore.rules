@@ -26,6 +26,13 @@ service cloud.firestore {
    allow get: if member(c);
    allow create: if member(c) && id.matches('^[a-f0-9-]{36}$') && request.resource.data.keys().hasOnly(['uid','base','value']) && request.resource.data.uid == request.auth.uid && request.resource.data.base is int && request.resource.data.base >= 0 && request.resource.data.value is int && getAfter(head(c)).data.lastOp == id && getAfter(head(c)).data.revision == request.resource.data.base+1 && getAfter(head(c)).data.value == request.resource.data.value;
   }
+  // Synthetic registry only; scoped to the authorized account.
+  match /companies/{c}/registryDemo/{uid} {
+   allow get: if member(c) && request.auth.uid == uid;
+   allow create: if member(c) && request.auth.uid == uid && validRegistry(0);
+   allow update: if member(c) && request.auth.uid == uid && validRegistry(resource.data.revision);
+   function validRegistry(base) { return request.resource.data.keys().hasOnly(['revision','lastOp','payload']) && request.resource.data.revision is int && request.resource.data.revision == base+1 && request.resource.data.lastOp is string && request.resource.data.lastOp.matches('^[a-f0-9-]{36}$') && request.resource.data.payload is string && request.resource.data.payload.size() <= 600000; }
+  }
   match /{document=**} { allow read, write: if false; }
  }
 }
