@@ -14,3 +14,6 @@ export async function readAccess(uid) {
  const company=(await getDocFromServer(doc(db,'companies',grant.companyId))).data();
  return {grant,company};
 }
+const firestore=()=>import('https://www.gstatic.com/firebasejs/11.10.0/firebase-firestore.js');
+export async function readDemo(company){const f=await firestore(),db=f.getFirestore(app);return (await f.getDocFromServer(f.doc(db,'companies',company,'syncDemo','counter'))).data()||{revision:0,value:0};}
+export async function commitDemo(company,op){const f=await firestore(),db=f.getFirestore(app),head=f.doc(db,'companies',company,'syncDemo','counter'),receipt=f.doc(db,'companies',company,'syncOps',op.id);return f.runTransaction(db,async t=>{const old=await t.get(receipt);if(old.exists()){const r=old.data();return r.uid===op.uid&&r.base===op.base&&r.value===op.value?'duplicate':'conflict';}const h=(await t.get(head)).data()||{revision:0,value:0};if(h.revision!==op.base)return 'conflict';t.set(head,{revision:op.base+1,value:op.value,lastOp:op.id});t.set(receipt,{uid:op.uid,base:op.base,value:op.value});return 'created';});}

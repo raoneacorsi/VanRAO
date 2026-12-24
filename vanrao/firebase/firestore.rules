@@ -11,6 +11,21 @@ service cloud.firestore {
    allow get: if googleUser() && grant().active == true && grant().companyId == companyId && resource.data.active == true;
    allow list, write: if false;
   }
+  function member(c) { return googleUser() && grant().active == true && grant().companyId == c && get(/databases/$(database)/documents/companies/$(c)).data.active == true; }
+  function head(c) { return /databases/$(database)/documents/companies/$(c)/syncDemo/counter; }
+  function receipt(c,id) { return /databases/$(database)/documents/companies/$(c)/syncOps/$(id); }
+  function validHead(c,base) {
+   return request.resource.data.keys().hasOnly(['revision','value','lastOp']) && request.resource.data.revision == base+1 && request.resource.data.value is int && request.resource.data.value >= 0 && request.resource.data.value < 1000000 && request.resource.data.lastOp is string && !exists(receipt(c,request.resource.data.lastOp)) && getAfter(receipt(c,request.resource.data.lastOp)).data.uid == request.auth.uid && getAfter(receipt(c,request.resource.data.lastOp)).data.base == base && getAfter(receipt(c,request.resource.data.lastOp)).data.value == request.resource.data.value;
+  }
+  match /companies/{c}/syncDemo/counter {
+   allow get: if member(c);
+   allow create: if member(c) && validHead(c,0);
+   allow update: if member(c) && validHead(c,resource.data.revision);
+  }
+  match /companies/{c}/syncOps/{id} {
+   allow get: if member(c);
+   allow create: if member(c) && id.matches('^[a-f0-9-]{36}$') && request.resource.data.keys().hasOnly(['uid','base','value']) && request.resource.data.uid == request.auth.uid && request.resource.data.base is int && request.resource.data.base >= 0 && request.resource.data.value is int && getAfter(head(c)).data.lastOp == id && getAfter(head(c)).data.revision == request.resource.data.base+1 && getAfter(head(c)).data.value == request.resource.data.value;
+  }
   match /{document=**} { allow read, write: if false; }
  }
 }

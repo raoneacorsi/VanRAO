@@ -25,3 +25,6 @@ V0.2.1 aprovada funcionalmente pelo operador. Cofre IndexedDB e autorização of
 
 ## v0.2.3 — sessão persistente (substitui política experimental anterior)
 Abertura automática online após autorização Firebase; offline por sete dias desde última validação online bem-sucedida. Chave AES-GCM não exportável armazenada com autorização cifrada no IndexedDB; sem senha local. Cofre anterior não é migrado (somente dados fictícios); primeira abertura online obrigatória. Logout remove autorização e agenda signOut se offline. Não protege contra acesso ao dispositivo desbloqueado, XSS, manipulação de relógio ou armazenamento. Testar multiabas, expiração, logout, revogação e IndexedDB real antes de dados reais. Nenhuma mudança nas regras Firebase.
+
+## 0.2.4
+Sincronização experimental do contador fictício e espera de artefato no workflow.
