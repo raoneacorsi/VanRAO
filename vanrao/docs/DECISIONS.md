@@ -56,3 +56,7 @@ Separar inicialização de autenticação; manter bloqueio do painel até valida
 
 ### 0.4.2
 Recibo vinculado a um recebimento positivo, com snapshot do pagador e emitente; cancelamento preserva histórico e precede estorno. PDF local sem dependências de rede; impressão pelo leitor do dispositivo. Abas fixas em uma fila. Atualizar todos os dispositivos antes de operar.
+
+
+## v0.4.3
+CPF obrigatório; emitente persistido; recibos automáticos para recebimentos positivos; reativação de recibos e cobranças; despesas com identificação textual da van até módulo Frota. Homologar fluxos e sincronização com dados fictícios.

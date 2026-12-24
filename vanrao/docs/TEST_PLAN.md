@@ -59,3 +59,7 @@ Testar login autorizado com falha no cofre, rejeição de autorização remota, 
 v0.2.4.2: atualizar dispositivo com cofre v0.2.2, verificar login online, contador, reabertura offline e reconexão; confirmar preservação do registro legado e reutilização da chave válida.
 
 0.4.2: testar abas fixas e formulários em ambos temas, emissão única, cancelamento/reemissão, bloqueio de estorno, PDF offline, compartilhamento e sincronização entre dispositivos. Homologação integrada pendente.
+
+
+## v0.4.3
+CPF obrigatório; emitente persistido; recibos automáticos para recebimentos positivos; reativação de recibos e cobranças; despesas com identificação textual da van até módulo Frota. Homologar fluxos e sincronização com dados fictícios.
