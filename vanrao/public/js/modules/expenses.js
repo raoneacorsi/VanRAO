@@ -1,1 +1,2 @@
-export function render() { return `<h1>Despesas</h1><p class="muted">Custos operacionais</p><section class="panel"><h2>Módulo em preparação</h2><p>Esta tela faz parte da fundação visual. As operações serão implementadas nas próximas versões.</p><a class="secondary" href="#dashboard">Voltar ao início</a></section>`; }
+import {financeHeader} from './payments.js';
+export const render=()=>financeHeader('expenses')+'<section class="panel"><h2>Despesas</h2><p>Em preparação.</p></section>';

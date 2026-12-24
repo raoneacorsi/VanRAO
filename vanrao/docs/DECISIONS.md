@@ -53,3 +53,6 @@ Turnos com identificadores estáveis e inativação sem exclusão. Endereços es
 
 ### 0.3.4.2
 Separar inicialização de autenticação; manter bloqueio do painel até validação existente. Sem novas leituras ou alterações de regras.
+
+### 0.4.2
+Recibo vinculado a um recebimento positivo, com snapshot do pagador e emitente; cancelamento preserva histórico e precede estorno. PDF local sem dependências de rede; impressão pelo leitor do dispositivo. Abas fixas em uma fila. Atualizar todos os dispositivos antes de operar.

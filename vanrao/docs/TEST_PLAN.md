@@ -57,3 +57,5 @@ Testar login autorizado com falha no cofre, rejeição de autorização remota, 
 
 ## v0.2.4.2
 v0.2.4.2: atualizar dispositivo com cofre v0.2.2, verificar login online, contador, reabertura offline e reconexão; confirmar preservação do registro legado e reutilização da chave válida.
+
+0.4.2: testar abas fixas e formulários em ambos temas, emissão única, cancelamento/reemissão, bloqueio de estorno, PDF offline, compartilhamento e sincronização entre dispositivos. Homologação integrada pendente.

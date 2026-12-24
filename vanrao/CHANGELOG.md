@@ -71,3 +71,6 @@ Sincronização de snapshot por conta e empresa, somente dados fictícios. AES-G
 
 ## 0.4.1
 - Pagamentos, descontos, crédito e estornos; homologação integrada pendente.
+
+## 0.4.2
+- Abas fixas, formulários financeiros responsivos, recibos locais em PDF com histórico e cancelamento. Compartilhamento nativo quando suportado; impressão pelo leitor PDF. Recibos por recebimento, inclusive conjunto. Emitente informado manualmente. Dados fictícios somente.
