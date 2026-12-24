@@ -40,3 +40,7 @@ Correção da migração do cofre v0.2.2: preserva registro legado sob chave sep
 - Cadastros experimentais locais criptografados de escolas, responsáveis e alunos, busca, edição e inativação.
 - Endereço herdado e cadastro de irmãos; sem sincronização dos cadastros ainda.
 - Backups locais adiados para v0.9; simplicidade operacional como quarta premissa.
+
+## 0.3.1
+- Cadastros simplificados; CPF opcional validado, endereço estruturado, orientação de pré-requisitos e turnos locais configuráveis.
+- Endereços antigos em texto são preservados até edição; cadastros continuam locais e fictícios.

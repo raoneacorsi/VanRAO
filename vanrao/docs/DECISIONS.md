@@ -47,3 +47,6 @@ Somente contador fictício por empresa, recibos imutáveis por UUID, transação
 
 ## 0.3.0
 Simplicidade operacional é a quarta premissa. Escola previamente cadastrada; responsável 1:N alunos; endereço herdado por referência. Cadastros locais de demonstração, sem dados reais e sem sincronização remota nesta versão. Backup JSON criptografado e Excel locais adiados para v0.9, sem Google Drive; agendamento posterior. Homologação de segurança e recuperação antes de dados reais.
+
+### 0.3.1
+Turnos com identificadores estáveis e inativação sem exclusão. Endereços estruturados com Santiago/RS como padrão inicial editável. CPF opcional para recibos. Backup adiado; dados locais fictícios apenas.
