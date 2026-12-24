@@ -50,3 +50,6 @@ Simplicidade operacional é a quarta premissa. Escola previamente cadastrada; re
 
 ### 0.3.1
 Turnos com identificadores estáveis e inativação sem exclusão. Endereços estruturados com Santiago/RS como padrão inicial editável. CPF opcional para recibos. Backup adiado; dados locais fictícios apenas.
+
+### 0.3.4.2
+Separar inicialização de autenticação; manter bloqueio do painel até validação existente. Sem novas leituras ou alterações de regras.

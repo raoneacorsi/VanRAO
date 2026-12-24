@@ -62,3 +62,6 @@ Correção da migração do cofre v0.2.2: preserva registro legado sob chave sep
 
 ### v0.3.4 — experimental
 Sincronização de snapshot por conta e empresa, somente dados fictícios. AES-GCM local; Firestore recebe JSON legível sob regras restritas e TLS, não criptografia ponta a ponta. Revisão transacional, conflito bloqueia envio e preserva dados locais. Limite 600 KB; sem resolução automática. Indicador no logo. Testes reais de regras, concorrência e recuperação pendentes.
+
+## 0.3.4.2
+- Tela neutra de inicialização durante recuperação e validação da sessão; login somente quando necessário. Sem alteração de regras, dados ou política offline.
