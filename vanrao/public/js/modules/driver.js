@@ -1,0 +1,1 @@
+export function render(){return `<h1>Modo Motorista</h1><section class="panel"><h2>Prévia da interface</h2><p>As rotas e os registros de embarque ainda não estão disponíveis.</p><p class="warn">Interaja com o aplicativo somente com o veículo parado. A conferência física do veículo é indispensável.</p><a class="primary" href="#dashboard">Sair do modo motorista</a></section>`}

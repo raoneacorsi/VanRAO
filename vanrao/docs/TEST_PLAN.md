@@ -1,0 +1,30 @@
+# Plano de testes
+Todos os cenários estão pendentes; nenhuma execução nesta revisão.
+| ID | Cenário | Resultado esperado |
+|---|---|---|
+| T01 | Irmãos e famílias no mesmo endereço | Vínculos e cobranças independentes corretos |
+| T02 | Mensalidade zero, reajuste, geração repetida | Sem duplicação; histórico intacto |
+| T03 | Parcial, conjunto, adiantamento, estorno | Alocações e saldo reconciliados |
+| T04 | Recibo e cancelamento | Número único, snapshot, PDF legível |
+| T05 | Despesa geral e por van | Consolidado sem dupla contagem |
+| T06 | Embarque/ausência/desembarque/desfazer | Estado a bordo correto, alerta final |
+| T07 | Capacidade e troca de van | Aviso e histórico preservado |
+| T08 | GPS negado/impreciso, perda de internet | Fallback claro; sem ETA inventada |
+| T09 | Dois dispositivos editam mesmo registro | Conflito visível, sem perda silenciosa |
+| T10 | Reenvio de pagamento após falha | Uma única operação efetiva |
+| T11 | Anônimo e conta alheia | RLS/Storage bloqueiam acesso |
+| T12 | Chave errada e adulteração | Falha autenticada, sem sobrescrita |
+| T13 | Backup diário com falha e restauração | Último válido preservado; totais/fotos conferidos |
+| T14 | Perda de dispositivo | Recuperação com chave e sessão válidas |
+| T15 | Excel importado/exportado | Prévia, erros por linha, totais e texto seguro |
+| T16 | Atualização PWA/migração | Dados e fila preservados |
+| T17 | Mobile/PC, tema, teclado e gestos | Interface utilizável e acessível |
+| T18 | Férias/inatividade e sessão expirada | Estado claro, fila preservada |
+
+Cada versão: testes unitários de domínio, integração com banco de teste, regressão e homologação manual. Registrar ambiente, comando, resultado, evidência e pendências. Piloto com Marcos somente após segurança/backup aprovados.
+
+## Fundação e privacidade
+Validar navegação híbrida, temas, contraste, instalação PWA, logo sem deformação, ausência de dados reais e requisições privadas indevidas. Antes de produção, testar acesso restrito, exportação/exclusão de titular, bloqueio, restauração, ausência de PII em logs e envio mínimo ao roteador. Testes ainda não executados.
+
+## Execução v0.1.0
+Node --check: aprovado para todos os JS. Playwright/Chromium: navegação localhost e file bloqueada por política do ambiente (ERR_BLOCKED_BY_ADMINISTRATOR); testes de interface, instalação e offline não concluídos. Scripts em tests. Homologação em dispositivo real pendente.

@@ -1,0 +1,16 @@
+# Instruções permanentes
+- Antes de editar, ler README, requisitos, roadmap, decisões e documentos do módulo afetado.
+- Implementar somente o escopo autorizado; não remover funcionalidades, refatorar indiscriminadamente ou publicar sem autorização.
+- Separar HTML, CSS, JS e serviços por módulo; evitar monólito. Regras de negócio independentes de interface e provedor.
+- Preservar dados e compatibilidade; migrações versionadas e testadas. Nunca executar migração destrutiva sem aprovação e backup verificado.
+- Usar fixtures fictícias; nunca inserir dados reais, segredos, chave privada ou service_role no repositório ou frontend.
+- RLS e Storage privado obrigatórios antes de dados reais; testar acesso anônimo e cruzado.
+- Não alegar testes executados sem evidência. Reportar comandos, resultados, pendências e limitações.
+- Atualizar VERSION, CHANGELOG, roadmap e decisões conforme mudanças. Não marcar homologação sem aprovação do usuário.
+- Entregar pacote completo na primeira versão; nas seguintes, ZIP dos arquivos alterados e manifesto de alterações/exclusões, salvo solicitação contrária.
+- Não avançar versão sem homologação; não publicar em produção sem autorização.
+- Em caso de conflito de requisitos, registrar dúvida e pedir decisão; não assumir regra financeira irreversível.
+- Priorizar segurança física: motorista só interage parado; alerta digital não substitui inspeção física da van.
+
+## Premissas permanentes
+Privacidade: LGPD, melhor interesse das crianças, minimização e finalidade dos dados. Segurança: controle de acesso, criptografia, integridade, recuperação e testes. Economia: meta de R$ 0 recorrente, sem servidor próprio, preferir soluções simples e abertas. Privacidade e segurança prevalecem sobre economia; entre soluções igualmente seguras, escolher a mais econômica. Não usar dados reais antes da homologação de segurança e restauração.

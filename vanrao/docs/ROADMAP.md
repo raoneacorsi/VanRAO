@@ -1,0 +1,18 @@
+# Roadmap
+| Versão | Escopo | Critério de saída |
+|---|---|---|
+| 0.0 / 0.0.1 | Documentação e identidade | Aceite documental |
+| 0.1 | Fundação, PWA, interface fictícia | Navegação mobile/PC, temas, módulos isolados, instalação e execução documentadas |
+| 0.2 | Infraestrutura: IndexedDB, Supabase, Auth, RLS, criptografia, sync e backup | Isolamento, conflitos, recuperação, restauração e falhas testados |
+| 0.3 | Alunos, responsáveis, escolas | CRUD, relações e persistência |
+| 0.4 | Financeiro, recibos, despesas e exportação | Cobranças, estornos, PDF e XLSX validados |
+| 0.5 | Frota e manutenção | Indicadores e lembretes validados |
+| 0.6 | Rotas | Paradas, capacidade, trajetos e mudanças temporárias |
+| 0.7 | Modo Motorista | Embarque, ausência, desembarque, desfazer e inspeção física |
+| 0.8 | Navegação GPS e mapas | Teste em dispositivo real, perda de sinal e rota offline |
+| 0.9 | Homologação Marcos | Segurança, LGPD, regressão, importação e aceite |
+| 1.0 | Produção | Autorização explícita e recuperação comprovada |
+
+Estado: 0.0.1 documental aguardando aceite. v0.1 próxima; sem Supabase ou dados reais nesta etapa. Dividir 0.2 em incrementos testáveis se necessário. Não usar dados reais antes da homologação de segurança, privacidade e restauração.
+
+Estado atualizado: v0.1.0 implementada, aguardando homologação; não avançar para 0.2.

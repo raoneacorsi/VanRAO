@@ -1,0 +1,33 @@
+# Modelo lógico preliminar
+IDs UUID; owner_id em registros privados; created_at, updated_at, version e archived_at quando aplicável. Datas civis locais para competência/vencimento, timestamps UTC para eventos, fuso configurável. Valores monetários em centavos inteiros; BRL. Índices e constraints serão especificados em migrações.
+
+| Entidade | Campos/relacionamentos principais |
+|---|---|
+| owners | auth_user_id, configurações |
+| guardians | nome, contato, CPF opcional, endereço |
+| students | nome, foto_ref, status, escola, turno |
+| student_guardians | aluno, responsável, papel financeiro; permite irmãos e múltiplos contatos |
+| locations | endereço, lat/lon, precisão, data captura |
+| student_transport | aluno, locais ida/volta, horários, sentido, vigência |
+| schools | local, turnos/horários |
+| vehicles | placa, modelo, capacidade, km, status |
+| drivers | nome, contato opcional |
+| contracts | aluno, responsável pagador, preço, vencimento, meses, vigência, descontos |
+| charges | contrato, competência, valor original, ajustes, status derivado |
+| payments | responsável, valor, método, data, chave idempotente, status |
+| payment_allocations | pagamento, cobrança, valor aplicado |
+| credits | saldo/lançamentos vinculados ao responsável |
+| receipts | pagamento, número, snapshot, status, cancelamento |
+| expenses | categoria, veículo opcional, valor, data, recorrência |
+| fuel_logs | veículo, km, litros, custo, data |
+| maintenance | veículo, tipo, data/km, próximo vencimento |
+| routes | veículo padrão, turno, dias, sentido |
+| route_stops | rota, ordem, local, horário, tipo |
+| stop_students | parada, aluno, ação prevista |
+| trips | snapshot da rota, veículo, motorista, início/fim, status |
+| trip_events | viagem, aluno, parada, ação, timestamp, evento revertido opcional |
+| route_geometry | rota/trecho, geometria, instruções, data, provedor |
+| sync_operations | operação UUID, entidade, versão base, estado |
+| backup_manifest | versão esquema, data, integridade, contagens, status |
+
+Constraints: cobrança mensal única por contrato/competência/tipo recorrente; pagamentos idempotentes; recibo único por numeração do operador; alocações não excedem pagamento; estornos e eventos de viagem auditáveis. Evitar cascata destrutiva em histórico. Separar campos cifrados de metadados mínimos consultáveis; exposição residual deve ser documentada. Modelo não é SQL executável; revisar antes de migrar.

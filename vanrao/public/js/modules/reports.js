@@ -1,0 +1,1 @@
+export function render() { return `<h1>Relatórios</h1><p class="muted">Indicadores financeiros e operacionais</p><section class="panel"><h2>Módulo em preparação</h2><p>Esta tela faz parte da fundação visual. As operações serão implementadas nas próximas versões.</p><a class="secondary" href="#dashboard">Voltar ao início</a></section>`; }

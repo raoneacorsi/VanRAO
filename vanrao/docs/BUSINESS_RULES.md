@@ -1,0 +1,9 @@
+# Regras de negócio
+## Financeiro
+Mensalidade individual inclusive zero; irmãos podem ter valores distintos e pagamento conjunto. Endereço compartilhado não implica responsável compartilhado. Gerar cobrança por competência sem duplicação. Reajuste vale para competências futuras; histórico preservado. Pagamento parcial alocado a cobranças; antecipação/crédito contabilizado sem duplicar receita. Estorno por lançamento compensatório; recibo cancelado permanece histórico. Recibo é comprovante, não presumir equivalência a documento fiscal. Saldo de caixa = recebimentos efetivos menos despesas pagas; previsto e inadimplência separados. Rateio de despesas gerais por van não inventado: mostrar separado até regra aprovada.
+
+## Transporte
+Rota modelo gera viagem com snapshot; alterações futuras não mudam histórico. Aluno pode ter veículos diferentes na ida e volta. Parada pode agrupar famílias; confirmar cada aluno. Embarque adiciona a bordo, desembarque remove, ausência não adiciona; impedir dupla contagem e desembarque sem embarque. Desfazer gera evento compensatório. Capacidade considera passageiros a bordo. Finalização exige conferir pendências e interior fisicamente; alerta não substitui conferência. Interações manuais somente parado.
+
+## A validar com Marcos
+Cobrança em férias, proporcionalidade na entrada/saída, descontos familiares, vencimento em feriados, prioridade de alocação, adiantamentos, numeração de recibos, tratamento de despesas recorrentes, rateio por van e viagens particulares. Proposta: permitir ajuste explícito, não aplicar proporcionalidade ou desconto automaticamente sem aprovação. Ausência não altera mensalidade por padrão, a confirmar.

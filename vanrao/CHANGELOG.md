@@ -1,0 +1,10 @@
+# Histórico
+## 0.0.0 — 2026-12-24
+- Consolidação documental do escopo discutido.
+- Arquitetura e regras propostas; nenhuma implementação, integração ou teste de execução realizado.
+
+## 0.0.1 — 24/12/2026
+Revisão documental: premissas, arquitetura sem backend próprio, LGPD, identidade VanRAO, logo aprovado e roadmap reorganizado. Nenhum código funcional, infraestrutura ou publicação. Revisão aguardando aceite.
+
+## 0.1.0 — Fundação
+Interface demonstrativa, 19 telas (18 requisitos e relatórios), temas, navegação híbrida, manifesto e service worker. Sem dados reais. Homologação pendente.

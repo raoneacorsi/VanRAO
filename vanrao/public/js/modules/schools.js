@@ -1,0 +1,1 @@
+export function render() { return `<h1>Escolas</h1><p class="muted">Escolas, turnos e horários</p><section class="panel"><h2>Módulo em preparação</h2><p>Esta tela faz parte da fundação visual. As operações serão implementadas nas próximas versões.</p><a class="secondary" href="#dashboard">Voltar ao início</a></section>`; }

@@ -1,0 +1,1 @@
+export function render() { return `<h1>Importar / exportar</h1><p class="muted">Planilhas e portabilidade</p><section class="panel"><h2>Módulo em preparação</h2><p>Esta tela faz parte da fundação visual. As operações serão implementadas nas próximas versões.</p><a class="secondary" href="#dashboard">Voltar ao início</a></section>`; }

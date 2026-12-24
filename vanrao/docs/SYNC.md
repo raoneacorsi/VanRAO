@@ -1,0 +1,6 @@
+# Sincronização offline-first
+IndexedDB guarda dados locais e fila persistente. Operações recebem UUID idempotente, versão base e timestamp; gravação local e fila na mesma transação. Exibir offline, pendente, sincronizando, sincronizado ou conflito. Retentar com backoff e limite; não descartar fila em falha de autenticação.
+
+Servidor valida proprietário, constraints e versão esperada atomicamente; operações financeiras compostas precisam de transação/RPC. Repetição da mesma operação não duplica pagamento ou recibo. Pull incremental por cursor confiável do servidor, não relógio do cliente; tombstones para exclusões. Realtime é sinal de atualização, não garantia de entrega. Reconciliar após reconexão e recarga.
+
+Conflitos: não usar last-write-wins silencioso para dinheiro, contratos ou eventos de viagem. Mostrar diferenças e exigir decisão quando necessário; alterações independentes podem ser mescladas apenas com regra testada. Preservar ambas versões até resolução. Um dispositivo ativo por viagem é proposta para reduzir conflitos. Numeração offline de recibos requer estratégia de reserva ou número definitivo após sync, a decidir. Testar dois dispositivos, relógios divergentes, perda de rede, sessão expirada e migrações. Chaves e caches privados exigem política de logout e recuperação.

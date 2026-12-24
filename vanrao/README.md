@@ -1,0 +1,9 @@
+# VanRAO — v0.1.0
+Sistema privado para Marcos, inicialmente um operador com múltiplas vans. Fundação demonstrativa; nenhum serviço remoto provisionado.
+
+Leia AGENTS.md, docs/REQUIREMENTS.md e docs/ROADMAP.md. Os demais documentos especificam contratos técnicos preliminares. Nome de trabalho VanRAO; disponibilidade comercial não verificada. Idioma pt-BR, moeda BRL. Meta de custo recorrente zero, sujeita às cotas e políticas dos provedores.
+
+Execute `python -m http.server 8000 --directory public` na raiz e abra http://localhost:8000. A prévia HTML independente pode ser aberta sem servidor, mas não instala PWA. Não inserir dados reais até homologação de segurança e restauração.
+
+## Premissas permanentes
+Privacidade: LGPD, melhor interesse das crianças, minimização e finalidade dos dados. Segurança: controle de acesso, criptografia, integridade, recuperação e testes. Economia: meta de R$ 0 recorrente, sem servidor próprio, preferir soluções simples e abertas. Privacidade e segurança prevalecem sobre economia; entre soluções igualmente seguras, escolher a mais econômica. Não usar dados reais antes da homologação de segurança e restauração.
