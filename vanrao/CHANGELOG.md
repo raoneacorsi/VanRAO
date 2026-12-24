@@ -8,3 +8,6 @@ Revisão documental: premissas, arquitetura sem backend próprio, LGPD, identida
 
 ## 0.1.0 — Fundação
 Interface demonstrativa, 19 telas (18 requisitos e relatórios), temas, navegação híbrida, manifesto e service worker. Sem dados reais. Homologação pendente.
+
+## 0.1.1 — Correção PWA
+Ícones opacos sem moldura, máscara Android dedicada, URLs versionadas e renovação do cache. Visual da v0.1 aprovado provisoriamente pelo usuário; nenhuma funcionalidade de gestão adicionada. Instalação e offline no Android aguardam homologação.

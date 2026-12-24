@@ -14,3 +14,6 @@ Nome de trabalho: VanRAO. Marca comercial ainda não verificada. Centralizar nom
 Dashboard: recebido, previsto, a receber, despesas e saldo; filtros de competência/veículo. Formulários com validação, histórico, confirmação de exclusões. Modo Motorista: mapa predominante, foto/nome/endereço/escola, distância/ETA com indicação de estimativa, progresso, alunos a bordo; gesto direita embarcou/esquerda ausente e botões acessíveis, desfazer. Paradas compartilhadas mostram alunos individualmente. Voz opcional e avisos de proximidade configuráveis. Interação somente parado; não exigir olhar para tela em movimento. Estados offline, GPS negado, mapa indisponível e rota sem geometria devem ser claros. Sem dados reais em mockups.
 
 Fundação: fallback system-ui sem download de fontes; Inter ainda não empacotada. Ícones tipográficos provisórios.
+
+### Revisão 0.1.1
+Visual da fundação aprovado provisoriamente. Ícones de instalação sem moldura externa, fundo integral e máscara Android própria. Logo interno preservado. Refinamento visual posterior.

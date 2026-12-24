@@ -28,3 +28,6 @@ Validar navegação híbrida, temas, contraste, instalação PWA, logo sem defor
 
 ## Execução v0.1.0
 Node --check: aprovado para todos os JS. Playwright/Chromium: navegação localhost e file bloqueada por política do ambiente (ERR_BLOCKED_BY_ADMINISTRATOR); testes de interface, instalação e offline não concluídos. Scripts em tests. Homologação em dispositivo real pendente.
+
+### Homologação 0.1.1
+Confirmar versão em Configurações, reinstalar PWA e conferir ausência de bordas brancas; abrir online, fechar e reabrir offline. Validar navegação e tema. Não usar dados reais.
