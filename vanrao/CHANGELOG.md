@@ -1,3 +1,6 @@
+## 0.3.2
+- Abas de alunos e responsáveis, seleção inicial, exclusão com desfazer e painel local.
+
 # Histórico
 ## 0.0.0 — 2026-12-24
 - Consolidação documental do escopo discutido.
