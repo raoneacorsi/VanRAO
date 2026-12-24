@@ -10,3 +10,7 @@ Privacidade: LGPD, melhor interesse das crianças, minimização e finalidade do
 
 ## v0.2.0
 Firebase Spark / Google Auth, projeto único vanrao-52c19. GitHub Pages publica public/. Sem Analytics, Firestore bloqueado. Prévia HTML antiga e testes v0.1 são históricos.
+
+
+## v0.2.1 — autorização manual
+A lista fixa de e-mails foi substituída por autorização por UID no Firestore, administrada exclusivamente pelo console. Ver docs/AUTHORIZATION.md (ou AUTHORIZATION.md nesta pasta). Acesso online obrigatório nesta etapa; demais coleções bloqueadas. Homologação v0.2.0 aprovada pelo operador; aviso de atualização e restrições da chave pendentes.

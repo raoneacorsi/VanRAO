@@ -1,2 +1,16 @@
 rules_version = '2';
-service cloud.firestore { match /databases/{database}/documents { match /{document=**} { allow read, write: if false; } } }
+service cloud.firestore {
+ match /databases/{database}/documents {
+  function googleUser() { return request.auth != null && request.auth.token.email_verified == true && request.auth.token.firebase.sign_in_provider == 'google.com'; }
+  function grant() { return get(/databases/$(database)/documents/access/$(request.auth.uid)).data; }
+  match /access/{uid} {
+   allow get: if googleUser() && request.auth.uid == uid;
+   allow list, write: if false;
+  }
+  match /companies/{companyId} {
+   allow get: if googleUser() && grant().active == true && grant().companyId == companyId && resource.data.active == true;
+   allow list, write: if false;
+  }
+  match /{document=**} { allow read, write: if false; }
+ }
+}

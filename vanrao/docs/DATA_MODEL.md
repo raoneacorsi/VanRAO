@@ -31,3 +31,7 @@ IDs UUID; owner_id em registros privados; created_at, updated_at, version e arch
 | backup_manifest | versão esquema, data, integridade, contagens, status |
 
 Constraints: cobrança mensal única por contrato/competência/tipo recorrente; pagamentos idempotentes; recibo único por numeração do operador; alocações não excedem pagamento; estornos e eventos de viagem auditáveis. Evitar cascata destrutiva em histórico. Separar campos cifrados de metadados mínimos consultáveis; exposição residual deve ser documentada. Modelo não é SQL executável; revisar antes de migrar.
+
+
+## v0.2.1 — autorização manual
+A lista fixa de e-mails foi substituída por autorização por UID no Firestore, administrada exclusivamente pelo console. Ver docs/AUTHORIZATION.md (ou AUTHORIZATION.md nesta pasta). Acesso online obrigatório nesta etapa; demais coleções bloqueadas. Homologação v0.2.0 aprovada pelo operador; aviso de atualização e restrições da chave pendentes.

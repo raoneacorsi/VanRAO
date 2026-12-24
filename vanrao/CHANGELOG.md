@@ -14,3 +14,6 @@ Interface demonstrativa, 19 telas (18 requisitos e relatórios), temas, navegaç
 
 ## 0.2.0
 Fundação 0.1.1 homologada pelo operador (ícone e offline). Firebase Auth Google, sessão persistente, bloqueio demonstrativo por conta, atualização PWA, regras deny-all e revisão documental. Login real e atualização aguardam homologação. Offline frio pode exigir internet; nenhum dado real.
+
+## 0.2.1
+Autorização manual por UID, empresa ativa, regras mínimas e verificação online. Homologação pendente.
