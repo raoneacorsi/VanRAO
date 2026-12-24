@@ -1,0 +1,5 @@
+import assert from 'node:assert/strict';
+import {recordPayment,reversePayment,financeTotals,balance} from '../public/js/core/payments.js';
+const r={id:'m',guardianId:'g',month:'2026-12',due:'2026-12-10',cents:35000};const d={monthly:[r],guardians:[{id:'g'}],payments:[],expenses:[{date:'2026-12-24',cents:30000}]};
+const pay=(amount,ids,extra={})=>recordPayment(d,{guardianId:'g',date:'2026-12-24',method:'Pix',amount,ids,...extra},String(d.payments.length));
+pay(27000,[]);pay(15000,['m']);let v=financeTotals(d,'2026-12','2026-12-24');assert.equal(v.due,20000);assert.equal(v.overdue,20000);assert.equal(v.credit,27000);assert.equal(v.received-v.expenses,12000);pay(0,['m'],{useCredit:true});assert.equal(balance(d,r).due,0);assert.equal(financeTotals(d,'2026-12','2026-12-24').credit,7000);assert.throws(()=>reversePayment(d,'0'));reversePayment(d,'2');assert.equal(balance(d,r).due,20000);pay(0,['m'],{discount:20000});assert.equal(financeTotals(d,'2026-12','2026-12-24').net,15000);console.log('9 verificações financeiras aprovadas');

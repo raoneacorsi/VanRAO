@@ -60,3 +60,6 @@ Recibo vinculado a um recebimento positivo, com snapshot do pagador e emitente; 
 
 ## v0.4.3
 CPF obrigatório; emitente persistido; recibos automáticos para recebimentos positivos; reativação de recibos e cobranças; despesas com identificação textual da van até módulo Frota. Homologar fluxos e sincronização com dados fictícios.
+
+## 0.4.5
+Recibos acessíveis por pagamentos e mensalidades, sem aba própria. Categorias personalizadas de despesas são reutilizadas a partir do histórico, com ícone genérico. Resumo distingue competência das cobranças e caixa por data; créditos são saldo atual. Homologação integrada e segurança remota ainda pendentes.

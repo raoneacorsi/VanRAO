@@ -1,3 +1,7 @@
+## 0.4.5
+- Resumo financeiro, estados coloridos, pagamento direto, recibos vinculados e categorias visuais.
+- Testes de cálculo locais; homologação de navegador e Firebase pendente.
+
 ## 0.4.4
 - Resumo por competência, histórico geral, preenchimento monetário e estados de cobrança.
 - Validação funcional e sincronização pendentes.
