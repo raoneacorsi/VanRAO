@@ -1,0 +1,4 @@
+import assert from 'node:assert/strict';
+import {nextReceiptNumber} from '../public/js/core/receipts.js';
+import {trackFix,tripStats} from '../public/js/core/trip-metrics.js';
+const at=new Date('2026-12-25T15:00:00Z');assert.equal(nextReceiptNumber([],at),'202612001');assert.equal(nextReceiptNumber([{number:'202612001',cancelled:true}],at),'202612002');assert.equal(nextReceiptNumber([{number:'202612001'}],new Date('2027-01-01T15:00:00Z')),'202701001');assert.throws(()=>nextReceiptNumber([{number:'202612999'}],at));const s={meters:0,samples:0,last:null};trackFix(s,{lat:0,lon:0,accuracy:3},1000);trackFix(s,{lat:0,lon:.0001,accuracy:3},3000);assert(s.meters>10&&s.meters<12);trackFix(s,{lat:0,lon:.01,accuracy:3},4000);assert.equal(s.samples,1);trackFix(s,null,5000);assert.equal(s.last,null);assert.equal(tripStats({started:'2026-12-25T10:00:00Z',finished:'2026-12-25T10:30:00Z',log:[{result:'board'}]}).minutes,30);console.log('8 verificações v0.8.7 aprovadas');

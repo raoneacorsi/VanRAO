@@ -63,3 +63,6 @@ v0.2.4.2: atualizar dispositivo com cofre v0.2.2, verificar login online, contad
 
 ## v0.4.3
 CPF obrigatório; emitente persistido; recibos automáticos para recebimentos positivos; reativação de recibos e cobranças; despesas com identificação textual da van até módulo Frota. Homologar fluxos e sincronização com dados fictícios.
+
+## v0.8.7
+Recibos numerados por mês de emissão, sequência local (unicidade entre dispositivos offline pendente); ajustes de PDF e histórico por competência com ano, preservando pagamentos distintos. Histórico operacional local, filtros e distância GPS agregada estimada em primeiro plano, salva em eventos e saída explícita; interrupção abrupta pode perder trecho desde último registro. Simulação isolada. Navegação offline não alterada. Homologação móvel pendente. Próxima etapa v0.9 frota/Drivvo, v0.10 backup, v0.11 segurança, v1.0 produção.

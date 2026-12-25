@@ -227,3 +227,6 @@ Mapa raster OpenStreetMap e GPS opcional no modo motorista e em Navegação. Sem
 - Recibo A4 baseado no modelo fornecido; CNPJ, dados da empresa, logotipo e assinatura locais criptografados.
 - Recorte da linha de navegação pela projeção do GPS no percurso salvo.
 - Imagens não sincronizadas; homologação visual e em movimento pendente.
+
+## v0.8.7
+Recibos numerados por mês de emissão, sequência local (unicidade entre dispositivos offline pendente); ajustes de PDF e histórico por competência com ano, preservando pagamentos distintos. Histórico operacional local, filtros e distância GPS agregada estimada em primeiro plano, salva em eventos e saída explícita; interrupção abrupta pode perder trecho desde último registro. Simulação isolada. Navegação offline não alterada. Homologação móvel pendente. Próxima etapa v0.9 frota/Drivvo, v0.10 backup, v0.11 segurança, v1.0 produção.

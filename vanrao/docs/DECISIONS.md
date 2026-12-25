@@ -101,3 +101,6 @@ Ajustes de interface financeira, ordenação alfabética, busca uniforme, seleto
 - 0.7.10: despesas ordenadas pela data efetiva; registros antigos sem timestamp usam ordem de armazenamento. Motorista permite selecionar dia e abandonar preparação sem registros, sem alterar corrida iniciada.
 
 v0.8.0: visualizador raster próprio mínimo, sem dependência externa de JavaScript (Leaflet não disponível no ambiente de preparação). Tiles online OSM com atribuição, sem pré-download ou cache offline próprio. GPS mediante consentimento explícito; tiles revelam área aproximada ao provedor. Sem persistência de posição. Uso demonstrativo; revisar provedor e privacidade antes de uso real.
+
+## v0.8.7
+Recibos numerados por mês de emissão, sequência local (unicidade entre dispositivos offline pendente); ajustes de PDF e histórico por competência com ano, preservando pagamentos distintos. Histórico operacional local, filtros e distância GPS agregada estimada em primeiro plano, salva em eventos e saída explícita; interrupção abrupta pode perder trecho desde último registro. Simulação isolada. Navegação offline não alterada. Homologação móvel pendente. Próxima etapa v0.9 frota/Drivvo, v0.10 backup, v0.11 segurança, v1.0 produção.

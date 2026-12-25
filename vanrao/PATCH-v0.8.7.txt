@@ -1,0 +1,13 @@
+CHANGELOG.md
+VERSION
+docs/DECISIONS.md
+docs/ROADMAP.md
+docs/TEST_PLAN.md
+public/js/config.js
+public/js/core/receipts.js
+public/js/modules/driver.js
+public/js/modules/history.js
+public/sw.js
+public/js/core/trip-metrics.js
+tests/v087.mjs
+Sem exclusões.
