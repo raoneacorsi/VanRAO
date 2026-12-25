@@ -143,3 +143,6 @@ v0.7.7 — pagamento modal, reativação com proteção de saldo, cobrança What
 - Filtros compactos, valores neutros e despesas em modal.
 - Evolução anual, previsão de receitas e despesas por veículo.
 - Despesas recorrentes, previsão de custos, consumo e fechamento formal pendentes.
+
+## v0.7.9
+Ajustes de interface financeira, ordenação alfabética, busca uniforme, seletores sobrepostos, confirmação de pagamento e odômetro predefinido. Categorias existentes preservadas; criação removida. Despesas recorrentes, projeções completas, indicadores de consumo e fechamento permanecem pendentes. Homologação visual e Firebase pendentes.

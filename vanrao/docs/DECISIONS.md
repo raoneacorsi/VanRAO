@@ -94,3 +94,6 @@ Geração antecipada explícita para competências futuras, sem duplicar identif
 v0.7.7 — pagamento modal, reativação com proteção de saldo, cobrança WhatsApp com cópia, ajuste de mensalidade sem pagamento ativo, campos de abastecimento. Despesas recorrentes, previsão e métricas de consumo pendentes. Homologação de navegador e Firebase pendente.
 
 - v0.7.8: valores neutros; filtro por ícone; formulário de despesas modal; litros condicionais; previsão de receitas e evolução anual.
+
+## v0.7.9
+Ajustes de interface financeira, ordenação alfabética, busca uniforme, seletores sobrepostos, confirmação de pagamento e odômetro predefinido. Categorias existentes preservadas; criação removida. Despesas recorrentes, projeções completas, indicadores de consumo e fechamento permanecem pendentes. Homologação visual e Firebase pendentes.
