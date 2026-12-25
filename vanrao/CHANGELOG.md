@@ -200,3 +200,6 @@ Mapa raster OpenStreetMap e GPS opcional no modo motorista e em Navegação. Sem
 
 ## 0.8.2
 - Prévia de rotas OSRM em Navegação, paradas numeradas, distância e duração estimadas. Cache local criptografado por rota e coordenadas. Sem recálculo automático ou alterações no modo motorista.
+
+## v0.8.3.1
+- Modo motorista compacto em tela inteira, saída confirmada e percurso automático por destino. Reconsulta limitada por tempo e deslocamento. Homologação móvel pendente.
