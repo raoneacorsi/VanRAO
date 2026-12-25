@@ -174,3 +174,7 @@ Ajustes de interface financeira, ordenação alfabética, busca uniforme, seleto
 ## 0.7.13.1
 - Corrige contraste de excedentes, contenção da janela de despesas, categorias agrupadas e visibilidade de despesas previstas.
 - Confirma persistência local antes de fechar o formulário e seleciona a competência gravada.
+
+## 0.7.15
+- Antecipações recebidas por competência no caixa.
+- Engrenagem no cabeçalho, tema e saída em Geral. Empresa e Operação no menu Mais.
