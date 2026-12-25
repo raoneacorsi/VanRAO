@@ -114,3 +114,8 @@ Garagem configurada nos dados da empresa, partida e chegada opcionais, reordena�
 
 ## v0.7.1
 Seletores personalizados para select simples; datas e horários nativos preservados. Modo motorista: espaçamento, confirmação visual, garagem atualizada e foto opcional local cifrada (sem sincronização). Homologação pendente.
+
+## v0.7.2
+- Modo motorista: garagem fora do contador de alunos, início explícito, itinerário agrupado por escola e desembarques previstos atualizados; conferência física preservada.
+- Navegação SVG local, menu Mais sem atalhos duplicados, seleção de responsáveis e controles compactos.
+- Testes Node: itinerário, financeiro e mensalidades aprovados. Navegador local bloqueado pelo ambiente; homologação visual pendente.

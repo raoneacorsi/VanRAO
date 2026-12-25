@@ -1,0 +1,17 @@
+Arquivos alterados/adicionados:
+CHANGELOG.md
+VERSION
+tests/trip-itinerary.mjs
+public/sw.js
+docs/ROADMAP.md
+docs/DECISIONS.md
+public/css/tokens.css
+public/js/config.js
+public/js/app.js
+public/js/modules/settings.js
+public/js/modules/registry-ui.js
+public/js/modules/driver.js
+public/js/modules/routes.js
+public/js/core/icons.js
+public/js/core/trips.js
+Nenhuma exclusão.
