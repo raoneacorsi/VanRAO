@@ -76,3 +76,6 @@ Seletores personalizados para select simples; datas e horários nativos preserva
 
 ### v0.7.2
 Garagem é ponto de partida/destino, não registro de aluno. Escolas agrupadas no itinerário, registro individual preservado. Menu Mais reduzido; dados e segurança em Configurações. SVG local.
+
+### v0.7.3
+Manter geração por aluno ativo. Alterar situação não cancela cobranças existentes. Pagamento conjunto é uma transação com um recibo; estorno afeta todas as alocações e cancela o recibo atomicamente. Se houver vários recibos de pagamentos parciais, oferecer seleção nos detalhes.

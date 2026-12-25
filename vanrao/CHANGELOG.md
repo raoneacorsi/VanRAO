@@ -119,3 +119,9 @@ Seletores personalizados para select simples; datas e horários nativos preserva
 - Modo motorista: garagem fora do contador de alunos, início explícito, itinerário agrupado por escola e desembarques previstos atualizados; conferência física preservada.
 - Navegação SVG local, menu Mais sem atalhos duplicados, seleção de responsáveis e controles compactos.
 - Testes Node: itinerário, financeiro e mensalidades aprovados. Navegador local bloqueado pelo ambiente; homologação visual pendente.
+
+## 0.7.3
+- Lista de alunos com edição pela linha e interruptor ativo/inativo; preserva cobranças existentes.
+- Mensalidades com cabeçalhos de família, totais destacados e pagamento conjunto com total em aberto.
+- Recibo abre PDF diretamente quando há um único recibo ativo; múltiplos recibos ficam disponíveis nos detalhes.
+- Estorno integral de pagamento e cancelamento de recibos na mesma gravação local, inclusive pagamentos conjuntos.
