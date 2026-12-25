@@ -1,3 +1,7 @@
+## 0.8.5
+- Visão motorista orientada pelo GPS, projeção inclinada simplificada, marcador van e alternância norte.
+- Voltar no cabeçalho da seleção.
+
 ## 0.8.4
 - Assistência GPS: alertas, instruções OSRM, distância restante, direção do marcador e Wake Lock. Mapa permanece norte acima.
 
