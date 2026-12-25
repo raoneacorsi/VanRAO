@@ -1,0 +1,17 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const source=readFileSync(new URL('../public/js/core/session.js',import.meta.url),'utf8').replace(/^import .*\n/gm,'').replace("await import('../services/firebase.js')",'globalThis.mockApi');
+const tick=()=>new Promise(r=>setImmediate(r));
+const nodes=new Map(), events={}, docEvents={};let observer, locks=0, opens=0, resumes=0, authorized=true;
+globalThis.document={hidden:false,querySelector:k=>{if(!nodes.has(k))nodes.set(k,{hidden:false});return nodes.get(k)},addEventListener:(k,f)=>docEvents[k]=f};
+globalThis.window={addEventListener:(k,f)=>events[k]=f};Object.defineProperty(globalThis,'navigator',{configurable:true,value:{onLine:true}});globalThis.localStorage={getItem:()=>null};
+globalThis.mockApi={prepare:async()=>{},observe:f=>observer=f,readAccess:async()=>({grant:{companyId:'demo'},company:{}})};
+globalThis.clearOffline=async()=>{};globalThis.enableOffline=async()=>{};globalThis.unlockOffline=async()=>({scope:'["u","demo"]',issued:Date.now()});globalThis.LEASE_MS=100000;globalThis.allowed=()=>authorized;
+const timer=globalThis.setTimeout;globalThis.setTimeout=(...args)=>{const t=timer(...args);t.unref();return t};
+const {startSession}=await import('data:text/javascript;base64,'+Buffer.from(source).toString('base64'));
+await startSession({lock:()=>locks++,unlock:()=>opens++,resume:()=>resumes++});observer({uid:'u'});await tick();assert.equal(opens,1);const initialLocks=locks;
+docEvents.visibilitychange();await tick();assert.equal(opens,1);assert.equal(locks,initialLocks);assert.equal(resumes,1);
+navigator.onLine=false;events.offline();await tick();assert.equal(resumes,2);assert.equal(locks,initialLocks);
+navigator.onLine=true;events.online();await tick();assert.equal(resumes,3);assert.equal(opens,1);assert.equal(locks,initialLocks);
+authorized=false;docEvents.visibilitychange();await tick();assert.ok(locks>initialLocks);assert.equal(opens,1);assert.equal(resumes,3);
+console.log('PASS: foreground, offline, reconnect preserve session; revocation locks');

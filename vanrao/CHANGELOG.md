@@ -1,3 +1,8 @@
+## 0.8.2.1
+- Revalidação de sessão sem reconstruir a interface quando o escopo permanece autorizado.
+- Reconexão sem recarga, sincronização silenciosa e atualização explícita.
+- Recuperação de rascunhos após encerramento do processo Android ainda pendente.
+
 # v0.8.1.1
 - Localização integrada aos formulários, confirmação vinculada ao salvamento do cadastro.
 - Navegação simplificada, GPS automático, gestos de mapa independentes da rolagem.
