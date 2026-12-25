@@ -156,3 +156,6 @@ Ajustes de interface financeira, ordenação alfabética, busca uniforme, seleto
 - Despesas mensais recorrentes, registro de pagamento por competência e encerramento.
 - Resumo expansível, previsão, inadimplência, fechamento consultivo e indicadores estimados da frota.
 - Receita por veículo permanece pendente de regra de atribuição.
+
+## 0.7.12
+- Ajuste mensal ou futuro; antecipação de múltiplas competências; auditoria de créditos; virada mensal; despesas por veículo e indicadores na Frota.
