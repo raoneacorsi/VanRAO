@@ -1,3 +1,8 @@
+# v0.8.1.1
+- Localização integrada aos formulários, confirmação vinculada ao salvamento do cadastro.
+- Navegação simplificada, GPS automático, gestos de mapa independentes da rolagem.
+- Coordenadas permanecem locais; testes em dispositivo pendentes.
+
 ## 0.7.14.1
 - Frota: detalhes expansíveis, despesas vinculadas e edição no detalhe.
 - Mensalidades: remove indicação de crédito do cabeçalho, preservando saldo.
