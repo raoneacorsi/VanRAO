@@ -1,3 +1,6 @@
+## 0.8.6.1
+- Trechos OSRM por parada, indicador offline e aviso de desvio; cache antigo requer novo cálculo online.
+
 ## 0.8.6
 - Simulador GPS isolado em memória, acessível em Configurações > Dados.
 - Confirmações próprias e correção do cabeçalho.
