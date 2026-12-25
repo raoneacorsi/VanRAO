@@ -162,3 +162,7 @@ Ajustes de interface financeira, ordenação alfabética, busca uniforme, seleto
 
 ## 0.7.13
 - Créditos mensais e aplicação automática, janela compacta, previsão mensal, recorrências e categorias ampliadas.
+
+## 0.7.13.1
+- Corrige contraste de excedentes, contenção da janela de despesas, categorias agrupadas e visibilidade de despesas previstas.
+- Confirma persistência local antes de fechar o formulário e seleciona a competência gravada.
