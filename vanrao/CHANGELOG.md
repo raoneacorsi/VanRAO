@@ -159,3 +159,6 @@ Ajustes de interface financeira, ordenação alfabética, busca uniforme, seleto
 
 ## 0.7.12
 - Ajuste mensal ou futuro; antecipação de múltiplas competências; auditoria de créditos; virada mensal; despesas por veículo e indicadores na Frota.
+
+## 0.7.13
+- Créditos mensais e aplicação automática, janela compacta, previsão mensal, recorrências e categorias ampliadas.
