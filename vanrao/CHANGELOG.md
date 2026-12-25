@@ -1,3 +1,6 @@
+## 0.8.4
+- Assistência GPS: alertas, instruções OSRM, distância restante, direção do marcador e Wake Lock. Mapa permanece norte acima.
+
 ## 0.8.3
 - Mapa do motorista com GPS automático, zoom inicial 18 e máximo 19, destinos restantes e percurso previamente calculado. Distância direta ao próximo destino; ETA e recálculo ainda pendentes.
 

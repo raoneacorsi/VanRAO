@@ -1,0 +1,10 @@
+import assert from 'node:assert/strict';
+import {routeProgress,proximity,instruction} from '../public/js/core/driver-assist.js';
+const a={lat:0,lon:0},b={lat:0,lon:.002};
+assert.ok(Math.abs(routeProgress([a,b],{lat:0,lon:.001}).remaining-111.2)<1);
+assert.ok(routeProgress([a,b],{lat:.001,lon:.001}).off>100);
+assert.equal(proximity({...a,accuracy:5},a),'arrival');
+assert.equal(proximity({...a,accuracy:60},a),null);
+assert.equal(proximity({lat:0,lon:.001,accuracy:5},a),'near');
+assert.equal(instruction({maneuver:{type:'turn',modifier:'right'}}),'Vire à direita');
+console.log('6 verificações de assistência aprovadas');
