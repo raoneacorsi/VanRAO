@@ -1,3 +1,6 @@
+## 0.8.3
+- Mapa do motorista com GPS automático, zoom inicial 18 e máximo 19, destinos restantes e percurso previamente calculado. Distância direta ao próximo destino; ETA e recálculo ainda pendentes.
+
 ## 0.8.2.1
 - Revalidação de sessão sem reconstruir a interface quando o escopo permanece autorizado.
 - Reconexão sem recarga, sincronização silenciosa e atualização explícita.
