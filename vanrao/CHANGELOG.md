@@ -203,3 +203,6 @@ Mapa raster OpenStreetMap e GPS opcional no modo motorista e em Navegação. Sem
 
 ## v0.8.3.1
 - Modo motorista compacto em tela inteira, saída confirmada e percurso automático por destino. Reconsulta limitada por tempo e deslocamento. Homologação móvel pendente.
+
+## 0.8.3.2
+- Seleção sem GPS, retomada e abandono confirmado; cabeçalho compacto, ações maiores e transições.
