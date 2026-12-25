@@ -1,3 +1,9 @@
+## 0.8.6
+- Simulador GPS isolado em memória, acessível em Configurações > Dados.
+- Confirmações próprias e correção do cabeçalho.
+- Preparação de percurso e aproveitamento local da geometria quando disponível.
+- Homologação Android e offline pendente.
+
 ## 0.8.5
 - Visão motorista orientada pelo GPS, projeção inclinada simplificada, marcador van e alternância norte.
 - Voltar no cabeçalho da seleção.
