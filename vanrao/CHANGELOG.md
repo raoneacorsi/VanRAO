@@ -1,3 +1,7 @@
+## 0.7.14.1
+- Frota: detalhes expansíveis, despesas vinculadas e edição no detalhe.
+- Mensalidades: remove indicação de crédito do cabeçalho, preservando saldo.
+
 ## v0.7.14
 - Saldo parcial e detalhes por pagamento; crédito compartilhado por responsável.
 - Atualização de cobranças futuras após edição do cadastro, preservando ajustes manuais e recibos. Reduções abaixo do valor já liquidado exigem regularização prévia.
