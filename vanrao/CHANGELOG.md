@@ -1,3 +1,7 @@
+## v0.7.14
+- Saldo parcial e detalhes por pagamento; crédito compartilhado por responsável.
+- Atualização de cobranças futuras após edição do cadastro, preservando ajustes manuais e recibos. Reduções abaixo do valor já liquidado exigem regularização prévia.
+
 ## 0.6.2
 - Captura de ponteiro na lista estável durante reordenação.
 - Cobrança conjunta por responsável e compartilhamento Pix/transferência.
