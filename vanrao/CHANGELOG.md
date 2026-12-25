@@ -1,3 +1,9 @@
+## 0.5.1
+- Atalho para prévia do modo motorista no Início.
+- Detalhes de mensalidades com textos e largura distribuída.
+- Correção de largura de observações e espaçamento dos formulários; cabeçalho financeiro em fluxo normal.
+- Configurações em quatro abas, mantendo os controles existentes.
+
 ## 0.4.5
 - Resumo financeiro, estados coloridos, pagamento direto, recibos vinculados e categorias visuais.
 - Testes de cálculo locais; homologação de navegador e Firebase pendente.
