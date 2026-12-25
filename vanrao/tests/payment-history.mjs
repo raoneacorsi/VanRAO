@@ -1,0 +1,12 @@
+import assert from 'node:assert/strict';
+import {historyEntries,renderCollections,financeHeader} from '../public/js/modules/payments.js';
+const d={guardians:[{id:'g',name:'João'}],monthly:[{id:'a',studentName:'Carlos'},{id:'b',studentName:'Maria'}],receipts:[],payments:[{id:'1',guardianId:'g',date:'2026-12-01',allocations:[{id:'a'}]},{id:'2',guardianId:'g',date:'2026-12-02',allocations:[{id:'b'}],voided:true},{id:'3',guardianId:'g',date:'2027-01-01',allocations:[]}]};
+assert.deepEqual(historyEntries(d,'2026-12').map(x=>x.p.id),['2','1']);
+assert.equal(historyEntries(d,'2026-12','joao').length,2);
+assert.equal(historyEntries(d,'2026-12','Carlos').length,1);
+assert.equal(historyEntries(d,'2026-12','Carlos')[0].students,'Carlos');
+assert.equal(historyEntries(d,'2026-12')[0].p.voided,true);
+assert.equal(historyEntries(d,'2027-01').length,1);
+assert.ok(!renderCollections().includes('addPayment'));
+assert.ok(financeHeader().indexOf('Despesas')<financeHeader().indexOf('Histórico'));
+console.log('8 verificações de histórico aprovadas');

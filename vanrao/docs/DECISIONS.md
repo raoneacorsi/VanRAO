@@ -82,3 +82,6 @@ Manter geração por aluno ativo. Alterar situação não cancela cobranças exi
 
 ## v0.7.4
 - Desembarques de alunos ausentes avançados automaticamente, sem visita à escola quando não há desembarques previstos. Rota original preservada; desfazer remove registros automáticos associados. Homologação móvel pendente. GPS v0.8 inicialmente limitado a Santiago–RS e arredores necessários.
+
+## v0.7.5
+Histórico de recebimentos após Despesas; filtro por data de pagamento e busca por responsável/aluno vinculado à transação; cartões compactos, SVG e estornos identificados. Entrada de pagamentos pelas mensalidades; recibos e estornos preservados. Homologação visual pendente.
