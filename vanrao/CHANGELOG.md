@@ -181,3 +181,6 @@ Ajustes de interface financeira, ordenação alfabética, busca uniforme, seleto
 
 ## v0.8.0
 Mapa raster OpenStreetMap e GPS opcional no modo motorista e em Navegação. Sem armazenamento de coordenadas, roteamento ou alterações Firebase. Homologação em dispositivo pendente.
+
+## 0.8.1
+- Geocodificação manual, confirmação de destinos e coordenadas no cofre local; contagem no planejamento.
