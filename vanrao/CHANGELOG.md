@@ -1,3 +1,7 @@
+## 0.6.2
+- Captura de ponteiro na lista estável durante reordenação.
+- Cobrança conjunta por responsável e compartilhamento Pix/transferência.
+
 ## 0.5.1
 - Atalho para prévia do modo motorista no Início.
 - Detalhes de mensalidades com textos e largura distribuída.
