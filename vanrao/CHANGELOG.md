@@ -222,3 +222,8 @@ Mapa raster OpenStreetMap e GPS opcional no modo motorista e em Navegação. Sem
 
 ## 0.8.3.2
 - Seleção sem GPS, retomada e abandono confirmado; cabeçalho compacto, ações maiores e transições.
+
+## v0.8.6.2
+- Recibo A4 baseado no modelo fornecido; CNPJ, dados da empresa, logotipo e assinatura locais criptografados.
+- Recorte da linha de navegação pela projeção do GPS no percurso salvo.
+- Imagens não sincronizadas; homologação visual e em movimento pendente.
