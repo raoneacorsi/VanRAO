@@ -146,3 +146,8 @@ v0.7.7 — pagamento modal, reativação com proteção de saldo, cobrança What
 
 ## v0.7.9
 Ajustes de interface financeira, ordenação alfabética, busca uniforme, seletores sobrepostos, confirmação de pagamento e odômetro predefinido. Categorias existentes preservadas; criação removida. Despesas recorrentes, projeções completas, indicadores de consumo e fechamento permanecem pendentes. Homologação visual e Firebase pendentes.
+
+## 0.7.10
+- Histórico de despesas por data decrescente, desempate por cadastro.
+- Motorista: seleção de dia, leitura atualizada antes de preparar corrida e retorno à seleção antes de registrar paradas. Corridas iniciadas preservadas.
+- Pendentes: despesas recorrentes, previsão de despesas, indicadores de consumo, resultado por veículo, inadimplência e fechamento.
