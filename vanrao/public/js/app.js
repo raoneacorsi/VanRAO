@@ -1,3 +1,4 @@
+import './core/select-ui.js';
 import {competence} from './core/monthly.js';
 import {createRegistry} from './core/registry.js';
 import {bindRegistry} from './modules/registry-ui.js';

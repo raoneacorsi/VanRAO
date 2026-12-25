@@ -69,3 +69,7 @@ Paradas derivadas dos cadastros, agrupadas por endereço e ação. Sentido misto
 
 ## v0.6.1
 Garagem configurada nos dados da empresa, partida e chegada opcionais, reordenação durante arraste com animação, sem setas visuais ou desfazer ordem. Teclado preservado no puxador. Homologação móvel pendente.
+
+
+## v0.7.1
+Seletores personalizados para select simples; datas e horários nativos preservados. Modo motorista: espaçamento, confirmação visual, garagem atualizada e foto opcional local cifrada (sem sincronização). Homologação pendente.

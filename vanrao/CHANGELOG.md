@@ -110,3 +110,7 @@ Garagem configurada nos dados da empresa, partida e chegada opcionais, reordena�
 
 ## 0.7.0
 - Modo motorista: execução local criptografada, presença, lotação, recuperação e histórico. Voz opcional e gestos de embarque. Fotos e sincronização de viagens pendentes; GPS posterior.
+
+
+## v0.7.1
+Seletores personalizados para select simples; datas e horários nativos preservados. Modo motorista: espaçamento, confirmação visual, garagem atualizada e foto opcional local cifrada (sem sincronização). Homologação pendente.
