@@ -39,3 +39,6 @@ Somente contador fictício por empresa, recibos imutáveis por UUID, transação
 Atualização: v0.3 cadastros; v0.4 financeiro; v0.5 frota; v0.6 rotas; v0.7 motorista; v0.8 GPS; v0.9 backups locais e Excel; v0.10 homologação geral; v1.0 produção. Sincronização dos cadastros pendente após v0.3.0.
 
 - v0.3.4.2: refinamento de inicialização da sessão; homologação no celular pendente.
+
+## v0.6.0
+Cadastro e ordenação de rotas implementados; homologação pendente. Exceções temporárias e execução ficam para a próxima etapa.

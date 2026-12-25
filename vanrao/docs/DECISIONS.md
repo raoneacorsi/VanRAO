@@ -63,3 +63,6 @@ CPF obrigatório; emitente persistido; recibos automáticos para recebimentos po
 
 ## 0.4.5
 Recibos acessíveis por pagamentos e mensalidades, sem aba própria. Categorias personalizadas de despesas são reutilizadas a partir do histórico, com ícone genérico. Resumo distingue competência das cobranças e caixa por data; créditos são saldo atual. Homologação integrada e segurança remota ainda pendentes.
+
+## Rotas v0.6.0
+Paradas derivadas dos cadastros, agrupadas por endereço e ação. Sentido misto usa ida por padrão, volta para alunos exclusivamente de volta. Lotação conservadora considerando todos os alunos selecionados.

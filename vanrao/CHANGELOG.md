@@ -96,3 +96,7 @@ CPF obrigatório; emitente persistido; recibos automáticos para recebimentos po
 ## 0.5.0
 - Frota, manutenção, edição e exclusão reversível de despesas, observações, competência compartilhada e geração automática do mês atual.
 - Receita individual por veículo pendente de vínculo operacional; sem geração retroativa automática.
+
+## v0.6.0
+- Rotas persistentes, seleção de alunos, agrupamento por endereço, ordenação por arraste e setas, validação de lotação e duplicação.
+- GPS, execução e exceções temporárias permanecem pendentes.
