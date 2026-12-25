@@ -86,3 +86,7 @@ Sincronização de snapshot por conta e empresa, somente dados fictícios. AES-G
 
 ## v0.4.3
 CPF obrigatório; emitente persistido; recibos automáticos para recebimentos positivos; reativação de recibos e cobranças; despesas com identificação textual da van até módulo Frota. Homologar fluxos e sincronização com dados fictícios.
+
+## 0.5.0
+- Frota, manutenção, edição e exclusão reversível de despesas, observações, competência compartilhada e geração automática do mês atual.
+- Receita individual por veículo pendente de vínculo operacional; sem geração retroativa automática.
