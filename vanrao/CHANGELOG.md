@@ -138,3 +138,8 @@ Geração antecipada explícita para competências futuras, sem duplicar identif
 
 
 v0.7.7 — pagamento modal, reativação com proteção de saldo, cobrança WhatsApp com cópia, ajuste de mensalidade sem pagamento ativo, campos de abastecimento. Despesas recorrentes, previsão e métricas de consumo pendentes. Homologação de navegador e Firebase pendente.
+
+## 0.7.8
+- Filtros compactos, valores neutros e despesas em modal.
+- Evolução anual, previsão de receitas e despesas por veículo.
+- Despesas recorrentes, previsão de custos, consumo e fechamento formal pendentes.
