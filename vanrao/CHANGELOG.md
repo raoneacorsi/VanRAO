@@ -151,3 +151,8 @@ Ajustes de interface financeira, ordenação alfabética, busca uniforme, seleto
 - Histórico de despesas por data decrescente, desempate por cadastro.
 - Motorista: seleção de dia, leitura atualizada antes de preparar corrida e retorno à seleção antes de registrar paradas. Corridas iniciadas preservadas.
 - Pendentes: despesas recorrentes, previsão de despesas, indicadores de consumo, resultado por veículo, inadimplência e fechamento.
+
+## 0.7.11
+- Despesas mensais recorrentes, registro de pagamento por competência e encerramento.
+- Resumo expansível, previsão, inadimplência, fechamento consultivo e indicadores estimados da frota.
+- Receita por veículo permanece pendente de regra de atribuição.
