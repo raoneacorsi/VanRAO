@@ -51,3 +51,6 @@ Garagem configurada nos dados da empresa, partida e chegada opcionais, reordena�
 Seletores personalizados para select simples; datas e horários nativos preservados. Modo motorista: espaçamento, confirmação visual, garagem atualizada e foto opcional local cifrada (sem sincronização). Homologação pendente.
 
 - v0.7.2: refinamento de motorista e navegação; aguardando homologação visual e integrada.
+
+## v0.7.4
+- Desembarques de alunos ausentes avançados automaticamente, sem visita à escola quando não há desembarques previstos. Rota original preservada; desfazer remove registros automáticos associados. Homologação móvel pendente. GPS v0.8 inicialmente limitado a Santiago–RS e arredores necessários.

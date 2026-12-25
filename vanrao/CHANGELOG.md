@@ -125,3 +125,6 @@ Seletores personalizados para select simples; datas e horários nativos preserva
 - Mensalidades com cabeçalhos de família, totais destacados e pagamento conjunto com total em aberto.
 - Recibo abre PDF diretamente quando há um único recibo ativo; múltiplos recibos ficam disponíveis nos detalhes.
 - Estorno integral de pagamento e cancelamento de recibos na mesma gravação local, inclusive pagamentos conjuntos.
+
+## v0.7.4
+- Desembarques de alunos ausentes avançados automaticamente, sem visita à escola quando não há desembarques previstos. Rota original preservada; desfazer remove registros automáticos associados. Homologação móvel pendente. GPS v0.8 inicialmente limitado a Santiago–RS e arredores necessários.

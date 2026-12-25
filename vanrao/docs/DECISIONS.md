@@ -79,3 +79,6 @@ Garagem é ponto de partida/destino, não registro de aluno. Escolas agrupadas n
 
 ### v0.7.3
 Manter geração por aluno ativo. Alterar situação não cancela cobranças existentes. Pagamento conjunto é uma transação com um recibo; estorno afeta todas as alocações e cancela o recibo atomicamente. Se houver vários recibos de pagamentos parciais, oferecer seleção nos detalhes.
+
+## v0.7.4
+- Desembarques de alunos ausentes avançados automaticamente, sem visita à escola quando não há desembarques previstos. Rota original preservada; desfazer remove registros automáticos associados. Homologação móvel pendente. GPS v0.8 inicialmente limitado a Santiago–RS e arredores necessários.
