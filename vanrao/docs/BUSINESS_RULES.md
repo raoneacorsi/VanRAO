@@ -13,3 +13,7 @@ Geração manual somente na competência atual, valor integral cadastrado, inclu
 
 ### Pagamentos 0.4.1
 Valores em centavos; alocação por vencimento; excedente vira crédito do responsável. Estorno preserva registro e bloqueia saldo de crédito negativo. Atualizar todos os dispositivos antes de usar.
+
+
+## v0.7.6
+Geração antecipada explícita para competências futuras, sem duplicar identificadores competência/aluno; geração automática atual preservada. Previsão não altera caixa. Filtros e pesquisa nas mensalidades; cobrança agrupada por responsável com saldo pendente e abertura manual do WhatsApp, rodapé “Mensagem gerada automaticamente.”. Cobranças emitidas não mudam automaticamente quando o aluno é inativado. Homologação móvel e sincronização pendentes.

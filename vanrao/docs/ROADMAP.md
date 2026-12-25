@@ -57,3 +57,7 @@ Seletores personalizados para select simples; datas e horários nativos preserva
 
 ## v0.7.5
 Histórico de recebimentos após Despesas; filtro por data de pagamento e busca por responsável/aluno vinculado à transação; cartões compactos, SVG e estornos identificados. Entrada de pagamentos pelas mensalidades; recibos e estornos preservados. Homologação visual pendente.
+
+
+## v0.7.6
+Geração antecipada explícita para competências futuras, sem duplicar identificadores competência/aluno; geração automática atual preservada. Previsão não altera caixa. Filtros e pesquisa nas mensalidades; cobrança agrupada por responsável com saldo pendente e abertura manual do WhatsApp, rodapé “Mensagem gerada automaticamente.”. Cobranças emitidas não mudam automaticamente quando o aluno é inativado. Homologação móvel e sincronização pendentes.

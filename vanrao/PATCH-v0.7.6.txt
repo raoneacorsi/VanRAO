@@ -1,0 +1,14 @@
+Arquivos alterados/adicionados:
+VERSION
+CHANGELOG.md
+docs/ROADMAP.md
+docs/DECISIONS.md
+docs/BUSINESS_RULES.md
+public/js/config.js
+public/sw.js
+public/js/core/monthly.js
+public/js/modules/monthly.js
+public/js/modules/payments.js
+public/css/tokens.css
+tests/future-billing.mjs
+Nenhuma exclusão.
