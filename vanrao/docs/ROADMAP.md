@@ -42,3 +42,6 @@ Atualização: v0.3 cadastros; v0.4 financeiro; v0.5 frota; v0.6 rotas; v0.7 mot
 
 ## v0.6.0
 Cadastro e ordenação de rotas implementados; homologação pendente. Exceções temporárias e execução ficam para a próxima etapa.
+
+## v0.6.1
+Garagem configurada nos dados da empresa, partida e chegada opcionais, reordenação durante arraste com animação, sem setas visuais ou desfazer ordem. Teclado preservado no puxador. Homologação móvel pendente.

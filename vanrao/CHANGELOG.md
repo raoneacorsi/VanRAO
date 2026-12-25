@@ -100,3 +100,6 @@ CPF obrigatório; emitente persistido; recibos automáticos para recebimentos po
 ## v0.6.0
 - Rotas persistentes, seleção de alunos, agrupamento por endereço, ordenação por arraste e setas, validação de lotação e duplicação.
 - GPS, execução e exceções temporárias permanecem pendentes.
+
+## v0.6.1
+Garagem configurada nos dados da empresa, partida e chegada opcionais, reordenação durante arraste com animação, sem setas visuais ou desfazer ordem. Teclado preservado no puxador. Homologação móvel pendente.

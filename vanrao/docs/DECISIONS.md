@@ -66,3 +66,6 @@ Recibos acessíveis por pagamentos e mensalidades, sem aba própria. Categorias 
 
 ## Rotas v0.6.0
 Paradas derivadas dos cadastros, agrupadas por endereço e ação. Sentido misto usa ida por padrão, volta para alunos exclusivamente de volta. Lotação conservadora considerando todos os alunos selecionados.
+
+## v0.6.1
+Garagem configurada nos dados da empresa, partida e chegada opcionais, reordenação durante arraste com animação, sem setas visuais ou desfazer ordem. Teclado preservado no puxador. Homologação móvel pendente.
