@@ -107,3 +107,6 @@ CPF obrigatório; emitente persistido; recibos automáticos para recebimentos po
 
 ## v0.6.1
 Garagem configurada nos dados da empresa, partida e chegada opcionais, reordenação durante arraste com animação, sem setas visuais ou desfazer ordem. Teclado preservado no puxador. Homologação móvel pendente.
+
+## 0.7.0
+- Modo motorista: execução local criptografada, presença, lotação, recuperação e histórico. Voz opcional e gestos de embarque. Fotos e sincronização de viagens pendentes; GPS posterior.
