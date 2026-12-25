@@ -1,0 +1,16 @@
+v0.7.7 — pagamento modal, reativação com proteção de saldo, cobrança WhatsApp com cópia, ajuste de mensalidade sem pagamento ativo, campos de abastecimento. Despesas recorrentes, previsão e métricas de consumo pendentes. Homologação de navegador e Firebase pendente.
+Arquivos alterados:
+CHANGELOG.md
+VERSION
+docs/DECISIONS.md
+docs/ROADMAP.md
+tests/reactivation.mjs
+public/sw.js
+public/css/tokens.css
+public/js/config.js
+public/js/modules/monthly.js
+public/js/modules/payments.js
+public/js/modules/expenses.js
+public/js/core/registry.js
+public/js/core/payments.js
+Nenhuma exclusão.

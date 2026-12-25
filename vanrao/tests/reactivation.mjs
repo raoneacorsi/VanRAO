@@ -1,0 +1,3 @@
+import assert from 'node:assert/strict';
+import {recordPayment,reversePayment,reactivatePayment,balance} from '../public/js/core/payments.js';
+const d={guardians:[{id:'g'}],monthly:[{id:'m',guardianId:'g',cents:10000}],payments:[]};const input={guardianId:'g',date:'2026-12-25',method:'Pix',amount:10000,ids:['m']};recordPayment(d,input,'p');reversePayment(d,'p');assert.equal(balance(d,d.monthly[0]).due,10000);reactivatePayment(d,'p');assert.equal(balance(d,d.monthly[0]).due,0);reversePayment(d,'p');recordPayment(d,input,'q');assert.throws(()=>reactivatePayment(d,'p'));assert.equal(d.payments[0].voided,true);console.log('4 verificações de reativação aprovadas');
