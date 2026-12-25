@@ -189,3 +189,6 @@ Mapa raster OpenStreetMap e GPS opcional no modo motorista e em Navegação. Sem
 
 ## 0.8.1
 - Geocodificação manual, confirmação de destinos e coordenadas no cofre local; contagem no planejamento.
+
+## 0.8.2
+- Prévia de rotas OSRM em Navegação, paradas numeradas, distância e duração estimadas. Cache local criptografado por rota e coordenadas. Sem recálculo automático ou alterações no modo motorista.
