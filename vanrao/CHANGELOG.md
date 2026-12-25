@@ -178,3 +178,6 @@ Ajustes de interface financeira, ordenação alfabética, busca uniforme, seleto
 ## 0.7.15
 - Antecipações recebidas por competência no caixa.
 - Engrenagem no cabeçalho, tema e saída em Geral. Empresa e Operação no menu Mais.
+
+## v0.8.0
+Mapa raster OpenStreetMap e GPS opcional no modo motorista e em Navegação. Sem armazenamento de coordenadas, roteamento ou alterações Firebase. Homologação em dispositivo pendente.

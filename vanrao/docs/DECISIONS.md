@@ -99,3 +99,5 @@ v0.7.7 — pagamento modal, reativação com proteção de saldo, cobrança What
 Ajustes de interface financeira, ordenação alfabética, busca uniforme, seletores sobrepostos, confirmação de pagamento e odômetro predefinido. Categorias existentes preservadas; criação removida. Despesas recorrentes, projeções completas, indicadores de consumo e fechamento permanecem pendentes. Homologação visual e Firebase pendentes.
 
 - 0.7.10: despesas ordenadas pela data efetiva; registros antigos sem timestamp usam ordem de armazenamento. Motorista permite selecionar dia e abandonar preparação sem registros, sem alterar corrida iniciada.
+
+v0.8.0: visualizador raster próprio mínimo, sem dependência externa de JavaScript (Leaflet não disponível no ambiente de preparação). Tiles online OSM com atribuição, sem pré-download ou cache offline próprio. GPS mediante consentimento explícito; tiles revelam área aproximada ao provedor. Sem persistência de posição. Uso demonstrativo; revisar provedor e privacidade antes de uso real.

@@ -1,1 +1,2 @@
-export function render() { return `<h1>Navegação</h1><p class="muted">GPS e mapas</p><section class="panel"><h2>Módulo em preparação</h2><p>Esta tela faz parte da fundação visual. As operações serão implementadas nas próximas versões.</p><a class="secondary" href="#dashboard">Voltar ao início</a></section>`; }
+import {mapMarkup} from '../core/gps-map.js';
+export function render(){return '<h1>Navegação</h1>'+mapMarkup()+'<a class="secondary" href="#driver">Modo motorista</a>'; }
