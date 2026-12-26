@@ -255,3 +255,7 @@ Recibos numerados por mês de emissão, sequência local (unicidade entre dispos
 
 ## v0.9.3
 Odômetro em diálogo exclusivo com histórico; pneus por posição, rodízio, sulco, recapagem, retirada e despesas vinculadas ou criadas atomicamente. Dados no registro existente; homologação móvel e segurança remota pendentes.
+
+## 0.9.4.1
+- Revisões programadas e componentes personalizados; integração de novos serviços com despesas.
+- Despesas vinculadas têm alterações operacionais bloqueadas até existir fluxo de correção.
