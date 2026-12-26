@@ -74,3 +74,6 @@ v0.8.0: mapa e localização em primeiro plano; homologação pendente. Coordena
 
 ## v0.8.7
 Recibos numerados por mês de emissão, sequência local (unicidade entre dispositivos offline pendente); ajustes de PDF e histórico por competência com ano, preservando pagamentos distintos. Histórico operacional local, filtros e distância GPS agregada estimada em primeiro plano, salva em eventos e saída explícita; interrupção abrupta pode perder trecho desde último registro. Simulação isolada. Navegação offline não alterada. Homologação móvel pendente. Próxima etapa v0.9 frota/Drivvo, v0.10 backup, v0.11 segurança, v1.0 produção.
+
+## Roadmap vigente v0.9.0
+0.9.0 estrutura da frota; 0.9.1 abastecimentos; 0.9.2 manutenção; 0.9.3 pneus; 0.9.4 documentação; 0.9.5 indicadores; 0.9.6 Drivvo; 0.9.7 homologação da frota; 0.10 backup local e Excel; 0.11 segurança e homologação geral; 1.0 produção.

@@ -1,0 +1,18 @@
+Base: v0.8.7 reconstruída dos patches. Sem exclusões.
+CHANGELOG.md
+VERSION
+docs/DECISIONS.md
+docs/ROADMAP.md
+public/css/tokens.css
+public/index.html
+public/js/app.js
+public/js/config.js
+public/js/core/receipts.js
+public/js/core/session.js
+public/js/core/vault.js
+public/js/modules/dashboard.js
+public/js/modules/registry-ui.js
+public/js/modules/settings.js
+public/js/modules/vehicles.js
+public/sw.js
+tests/v090.mjs

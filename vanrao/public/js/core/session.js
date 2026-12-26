@@ -28,7 +28,7 @@ export async function startSession({unlock,lock,resume=()=>{}}) {
   if(ticket!==epoch)return;
   if(!allowed(user,grant,company)){await clearOffline().catch(()=>{});if(ticket===epoch){gate();retry.hidden=false;showAuth('Aguardando liberação pelo administrador.');}return;}
   let lease=null,localError='';
-  try{await enableOffline(user.uid,grant.companyId);lease=await unlockOffline();}catch(e){localError=e?.code||e?.message||'erro local';await clearOffline().catch(()=>{});}
+  try{await enableOffline(user.uid,grant.companyId,user.displayName||"");lease=await unlockOffline();}catch(e){localError=e?.code||e?.message||'erro local';await clearOffline().catch(()=>{});}
   if(ticket!==epoch||localStorage.getItem(pending))return;
   try{openPanel(lease,api,localError);if(lease)expiry(lease);}catch(e){gate();showAuth('Falha ao abrir painel: '+(e?.name||'erro'));}
  }

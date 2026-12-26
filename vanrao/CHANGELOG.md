@@ -1,3 +1,9 @@
+## 0.9.0
+- Frota organizada por veículo e sete abas; reutiliza despesas, abastecimentos, manutenção e indicadores existentes. Pneus ainda sem cadastro.
+- Saudação pelo nome autenticado, inclusive na autorização offline renovada; remoção dos avisos demonstrativos gerais.
+- Área reservada à assinatura no PDF, sem sobreposição com referências.
+- Dados reais proibidos até homologação de segurança e recuperação. GPS offline inalterado.
+
 ## 0.8.6.1
 - Trechos OSRM por parada, indicador offline e aviso de desvio; cache antigo requer novo cálculo online.
 

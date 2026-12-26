@@ -104,3 +104,6 @@ v0.8.0: visualizador raster próprio mínimo, sem dependência externa de JavaSc
 
 ## v0.8.7
 Recibos numerados por mês de emissão, sequência local (unicidade entre dispositivos offline pendente); ajustes de PDF e histórico por competência com ano, preservando pagamentos distintos. Histórico operacional local, filtros e distância GPS agregada estimada em primeiro plano, salva em eventos e saída explícita; interrupção abrupta pode perder trecho desde último registro. Simulação isolada. Navegação offline não alterada. Homologação móvel pendente. Próxima etapa v0.9 frota/Drivvo, v0.10 backup, v0.11 segurança, v1.0 produção.
+
+## v0.9.0
+Abas por veículo reutilizam registros existentes, sem duplicar lançamentos. Nome da conta na autorização local cifrada, sem envio adicional. Remoção de avisos demonstrativos não autoriza dados reais. Assinatura JPEG preservada em área exclusiva; GPS offline permanece pendente.
