@@ -32,3 +32,10 @@ V0.2.1 aprovada funcionalmente pelo operador. Cofre IndexedDB e autorização of
 Abertura automática online após autorização Firebase; offline por sete dias desde última validação online bem-sucedida. Chave AES-GCM não exportável armazenada com autorização cifrada no IndexedDB; sem senha local. Cofre anterior não é migrado (somente dados fictícios); primeira abertura online obrigatória. Logout remove autorização e agenda signOut se offline. Não protege contra acesso ao dispositivo desbloqueado, XSS, manipulação de relógio ou armazenamento. Testar multiabas, expiração, logout, revogação e IndexedDB real antes de dados reais. Nenhuma mudança nas regras Firebase.
 
 Quarta premissa: simplicidade operacional, sem reduzir privacidade ou segurança. Backups locais JSON criptografado e Excel ao final, sem Google Drive.
+
+## Padrão permanente de Clean Code (v0.12)
+- DRY, KISS, YAGNI e responsabilidade única; nomes explícitos, funções coesas e constantes nomeadas. Evitar abstrações sem benefício demonstrável.
+- Comentários explicam por que, invariantes, limites, decisões de segurança e regras de negócio; não repetir o código.
+- Separar formatação de mudanças comportamentais; preservar contratos, visual, dados, compatibilidade e cotas. Não remover código sem evidência de ausência de consumidores (inclusive eventos, imports dinâmicos e cache).
+- Centralizar regras financeiras e criptográficas somente após testes de equivalência. Não enfraquecer testes para obter aprovação. Registrar baseline, comandos, falhas e limitações.
+- Refatoração incremental, sem migração destrutiva nem publicação automática; segurança e privacidade prevalecem.

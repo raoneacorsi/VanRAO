@@ -171,3 +171,6 @@ Compactação gzip antes de AES-GCM para snapshots grandes; envelope externo e r
 
 ## v0.11.7.3.2 — diagnóstico de capacidade
 Medição local sem gravações adicionais, tamanho bruto por grupo e estimativa de envelope. Armazenamento remoto permanece monolítico; migração modular e regras exigem homologação isolada antes de publicação. Contadores de imagens existentes não equivalem ao faturamento total.
+
+## v0.12 — Refatoração e consolidação
+0.12.0 triagem e baseline; 0.12.1 refatoração e investigação de falhas; 0.12.2 padronização e documentação; 0.12.3 arquitetura Firebase; 0.12.4 armazenamento modular cifrado; 0.12.5 migração controlada; 0.12.6 regressão. GPS offline, auditoria de segurança e homologação final continuam obrigatórios antes de v1.0. Ver CODE_AUDIT.md. Nenhuma migração ou alteração de regras em 0.12.0.

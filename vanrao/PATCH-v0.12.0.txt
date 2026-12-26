@@ -1,0 +1,1 @@
+Arquivos alterados: VERSION, AGENTS.md, CHANGELOG.md, docs/ROADMAP.md, docs/DECISIONS.md, docs/CODE_AUDIT.md, docs/audit-baseline.txt, public/js/config.js, public/sw.js. Exclusões: nenhuma.

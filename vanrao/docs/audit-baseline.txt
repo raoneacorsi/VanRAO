@@ -1,0 +1,95 @@
+=== auth-policy.mjs.log ===
+PASS: 9 access cases
+=== backup-format.mjs.log ===
+backup-format: 10 assertions passed
+=== backup-recovery.mjs.log ===
+recovery: 5 assertions passed
+=== company-crypto.mjs.log ===
+10 assertions passed
+=== driver-assist.mjs.log ===
+6 verificações de assistência aprovadas
+=== driver-map.mjs.log ===
+Driver map tests passed
+=== expense-order.mjs.log ===
+Ordenação de despesas aprovada
+=== finance-policy.mjs.log ===
+9 verificações financeiras aprovadas
+=== future-billing.mjs.log ===
+18 verificações de antecipação, filtros e cobrança aprovadas
+=== future-student-update.mjs.log ===
+7 assertions passed
+=== gps-map.mjs.log ===
+6 verificações de mapa aprovadas
+=== joint-receipt.mjs.log ===
+11 verificações de pagamento conjunto e recibo aprovadas
+=== mandatory-migration.mjs.log ===
+PASS: migration, interruption, concurrent revision, recovery, repeated activation and new account (mock transaction)
+=== monthly-policy.mjs.log ===
+8 verificações de mensalidades aprovadas
+=== payment-history.mjs.log ===
+8 verificações de histórico aprovadas
+=== photo-cache.mjs.log ===
+PASS: legacy, delta, inclusive boundary, empty, rollback and invalid id
+PASS: epoch bootstrap, skip, delta, rollback, invalid
+=== photo-sync.mjs.log ===
+PASS: upload, ciphertext, recovery, replacement, deletion, conflict preservation
+=== preview_smoke.py.log ===
+playwright._impl._errors.Error: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at file:///tmp/van-audit/vanrao/fixtures/preview.html
+=== reactivation.mjs.log ===
+4 verificações de reativação aprovadas
+=== registry-merge.mjs.log ===
+4 tests passed
+5 manual resolution tests passed
+7 expanded merge tests passed
+=== registry-revision.mjs.log ===
+8 cenários de reconciliação aprovados
+=== registry-sizing.mjs.log ===
+8 verificações aprovadas
+=== remote-crypto.mjs.log ===
+Testes de transporte, legado e compactação aprovados
+=== restore-integrity.mjs.log ===
+restore-integrity: 11 checks passed
+=== route-map.mjs.log ===
+Route map tests passed
+=== security-hardening.mjs.log ===
+PASS: 6 security hardening checks
+=== session-display.mjs.log ===
+AssertionError [ERR_ASSERTION]: authorized
+    at file:///tmp/van-audit/vanrao/tests/session-display.mjs:17:63 {
+=== session-resume.mjs.log ===
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+    at file:///tmp/van-audit/vanrao/tests/session-resume.mjs:12:120 {
+=== smoke.py.log ===
+playwright._impl._errors.Error: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:8765/
+=== sync-policy.mjs.log ===
+5 policy checks passed
+=== trip-itinerary.mjs.log ===
+9 verificações de itinerário aprovadas
+Cenários de ausência e desfazer aprovados
+=== trip-sync.mjs.log ===
+13 trip sync checks passed
+=== v0713.mjs.log ===
+9 novos testes aprovados
+=== v0715.mjs.log ===
+PASS: antecipações e separação de configurações
+=== v087.mjs.log ===
+8 verificações v0.8.7 aprovadas
+=== v090.mjs.log ===
+TypeError: document.querySelector(...).after is not a function
+    at file:///tmp/van-audit/vanrao/tests/v090.mjs:9:318
+=== v091.mjs.log ===
+TypeError: document.querySelector(...).after is not a function
+    at file:///tmp/van-audit/vanrao/tests/v091.mjs:5:1
+=== v092.mjs.log ===
+TypeError: document.querySelector(...).after is not a function
+    at file:///tmp/van-audit/vanrao/tests/v092.mjs:5:1
+=== v093.mjs.log ===
+v0.9.3: odômetro, pneus, rodízio, estepe, sulco e vínculo financeiro aprovados
+=== v094.mjs.log ===
+TypeError: Cannot read properties of undefined (reading 'split')
+    at file:///tmp/van-audit/vanrao/public/js/modules/documents.js:4:1416
+    at file:///tmp/van-audit/vanrao/tests/v094.mjs:5:457
+=== v0944.mjs.log ===
+6 assertions passed
+=== vault-policy.mjs.log ===
+PASS: 7 crypto/context/lease checks
