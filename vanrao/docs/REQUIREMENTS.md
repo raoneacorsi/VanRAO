@@ -18,7 +18,7 @@ Todos os módulos abaixo compõem o escopo pretendido, não funcionalidades impl
 | RF13 | Histórico | Viagens, presenças/ausências, horários, duração, distância, médias por parada, utilização de vans, relatório diário. |
 | RF14 | Painel | Previsto, recebido, pendente, atrasado, despesas, saldo de caixa, resultados mensal/anual por van e consolidado, gráficos e comparações. |
 | RF15 | Importação/exportação | Excel existente mediante mapeamento e prévia, exportação de cadastros e finanças, PDF, XLSX, exportação integral. |
-| RF16 | Backups | Diário remoto criptografado, integridade, versões, restauração, falhas visíveis, Excel local sem criptografia. Retenção proposta de 30 dias; backup manual e pré-operação crítica a validar. |
+| RF16 | Backups | Manual local criptografado, integridade, versões, restauração, falhas visíveis, Excel local sem criptografia; lembretes futuros. |
 | RF17 | Segurança | Login Google, Firebase Spark gratuito, IndexedDB, criptografia local de dados sensíveis, chaves nos dispositivos, recuperação, Security Rules, offline, conflitos, estado da sincronização, adaptador de armazenamento. |
 | RF18 | Configurações | Dados do transportador, logo, recibos, voz, proximidade, backups, tema, dispositivos, navegação. |
 

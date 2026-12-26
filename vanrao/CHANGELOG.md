@@ -1,3 +1,8 @@
+# v0.10.0
+- Fundação de backup local: contrato versionado em memória e inventário somente leitura.
+- Exportação, criptografia portátil e restauração ainda indisponíveis.
+- Documentação alinhada à decisão sem Google Drive.
+
 # v0.9.6.4
 - Pneus: instalação, rodízio por pares e outros; classificação explícita na importação.
 - Alertas de documentos, revisões e componentes (30 dias / 1000 km).

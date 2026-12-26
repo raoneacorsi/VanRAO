@@ -1,5 +1,5 @@
 # Arquitetura proposta
-PWA modular HTML/CSS/JavaScript (ES modules), IndexedDB local, Firebase Spark (Authentication/Firestore) remoto, Google Drive para backup, Leaflet e fonte cartográfica compatível com uso pretendido, OSRM ou adaptador de roteamento. jsPDF e biblioteca XLSX a selecionar e fixar versões. GitHub Pages via Actions; repositório atualmente público. Sem servidor próprio como objetivo, mas jobs confiáveis podem exigir função hospedada ou scheduler externo.
+PWA modular HTML/CSS/JavaScript (ES modules), IndexedDB local, Firebase Spark (Authentication/Firestore) remoto, arquivos locais criptografados para backup, Leaflet e fonte cartográfica compatível com uso pretendido, OSRM ou adaptador de roteamento. jsPDF e biblioteca XLSX a selecionar e fixar versões. GitHub Pages via Actions; repositório atualmente público. Sem servidor próprio como objetivo, mas jobs confiáveis podem exigir função hospedada ou scheduler externo.
 
 ## Camadas
 UI → serviços de domínio → repositórios → adaptadores IndexedDB/Firestore. Serviços de criptografia, sync, backup, GPS, mapas e exportação independentes. Interface de repositório proposta: get/list/create/update/archive, transações de domínio, change feed e versões. Não fingir que todos os provedores oferecem transações equivalentes.

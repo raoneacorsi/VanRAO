@@ -1,15 +1,14 @@
-# Backups e recuperação
-Decisão: backup remoto diário apenas como rotina programada, JSON criptografado no Google Drive; Excel sem criptografia para celular e PC. Retenção de 30 dias é proposta, não aprovada. Backup manual/pré-operação crítica é proteção adicional a validar, não outra periodicidade.
+# Backups e recuperação — v0.10.0
+Decisão vigente: somente arquivos locais, sem Google Drive, sem backend adicional. Backup manual inicialmente; lembretes em etapa posterior. Nenhum dado real antes da homologação de segurança e recuperação.
 
-## Remoto
-Snapshot consistente de registros já cifrados e metadados necessários, incluindo fotos cifradas ou pacote complementar referenciado. Manifesto com data UTC, versão do esquema, contagens, hashes e referências; autenticar manifesto. Rotina na primeira abertura diária, sujeita a autorização Drive e conexão; execução com app fechado não garantida. Não fornecer chave de dados ao job. Se metadados precisarem de envelope externo, usar mecanismo de criptografia de backup independente (por exemplo chave pública), a validar. Não chamar snapshot de completo se fotos ou alterações pendentes faltarem. Registrar sucesso/falha, repetir com limite, não apagar último backup válido. Provedor/scheduler, cotas e autorização Drive ainda pendentes.
+## Contrato de formato
+O snapshot interno usa `format: vanrao-backup`, `schema: 1`, `createdAt` UTC e `data`. A lista explícita de coleções e objetos está em `public/js/core/backup-format.js`. Inclui cadastros, financeiro, recibos, frota (incluindo estruturas internas dos veículos), viagens, rotas, fotos, arte e geolocalização. A leitura é do registro local autorizado, inclusive alterações ainda não sincronizadas. Campos de negócio desconhecidos bloqueiam a preparação em vez de serem descartados. `_sync`, credenciais, chaves, sessões, filas fictícias e preferências do dispositivo não integram o snapshot. O inventário conta registros, não comprova integridade nem completude entre dispositivos.
 
-## Excel
-Exportação explícita em XLSX, sem criptografia, abas de alunos, responsáveis, escolas, veículos, contratos, cobranças, pagamentos, despesas, rotas, presenças e resumo. Neutralizar fórmulas vindas de texto do usuário. Não incluir chaves/tokens. Avisar sobre dados pessoais. PWA não garante gravação automática em ambos dispositivos fechados; oferecer download manual e lembrete diário ao abrir, se aprovado. Excel é legível independentemente do app, não substitui snapshot integral.
+## Próximas etapas
+- 0.10.1: envelope JSON cifrado AES-256-GCM com chave derivada de senha de recuperação independente, salt e IV aleatórios, parâmetros versionados, autenticação dos metadados e testes de adulteração. Nunca exportar snapshot em claro.
+- 0.10.2: validar versão, estrutura, vínculos, totais e imagens; prévia e confirmação; restauração atômica, estratégia de conflitos e sincronização antes de substituir dados. Não restaurar metadados de sincronização antigos.
+- 0.10.3: Excel local não criptografado, aviso explícito, neutralização de fórmulas; não serve como backup integral.
+- 0.10.4: histórico e lembretes locais; não prometer execução com PWA fechada.
+- 0.10.5: teste de recuperação em outro dispositivo, offline, senha incorreta, corrupção, perda de aparelho e dados pendentes. RPO/RTO a medir.
 
-## Restauração
-Validar integridade e chave; restaurar primeiro em ambiente isolado; verificar esquema, contagens, relações, totais, fotos e amostra de histórico; obter autorização antes de substituir produção. Testar perda de celular e restauração com chave de recuperação. Registrar data do último backup válido e alterações locais ainda não sincronizadas. RPO alvo 24h para dados sincronizados; RTO a medir, não garantido.
-
-
-## Revisão v0.2.0
-Firebase Spark, projeto único vanrao-52c19; sem Staging, Storage, Functions ou Analytics no app. GitHub Pages ativo. Autorização local provisória apenas para demonstração; Firestore deny-all. Fotos futuras comprimidas e cifradas em documentos separados, sujeitas a limites. Região Firestore a confirmar. Nenhum dado real.
+Nesta versão somente inventário e contrato em memória; não há geração, download, restauração ou alteração de dados. Criptografia remota do Firebase permanece na v0.11.
