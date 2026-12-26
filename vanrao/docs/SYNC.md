@@ -25,3 +25,7 @@ Sincronização por documento, restrita a demo e conta autorizada, AES-GCM com c
 
 ### v0.11.7.2
 Campo opcional trips no snapshot cifrado, somente viagens encerradas; ausência em snapshots legados não apaga histórico local. União por ID, divergência bloqueia, corrida ativa com mesmo ID bloqueia. Não sincroniza corrida ativa nem cache GPS. Nenhuma alteração de regras. Limite de 600000 bytes do envelope permanece. Atualizar todos os clientes; versões anteriores podem omitir histórico. Testar restauração e conflitos em Firebase antes de dados reais.
+
+
+## v0.11.7.3.1 — correção emergencial
+Compactação gzip antes de AES-GCM para snapshots grandes; envelope externo e regras inalterados. Leitura legada preservada, limite de expansão 8 MiB. Atualizar todos os dispositivos antes de sincronizar: clientes antigos não leem o novo conteúdo. Sem migração destrutiva. Limite remoto de 600000 bytes permanece; segmentação modular e homologação integrada pendentes. Não usar dados reais.

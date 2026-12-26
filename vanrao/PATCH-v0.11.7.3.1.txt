@@ -1,0 +1,1 @@
+Arquivos alterados: VERSION, CHANGELOG.md, docs/{ROADMAP,DECISIONS,SYNC,BACKUP}.md, public/js/core/{registry,remote-crypto}.js, public/js/config.js, public/sw.js, tests/remote-crypto.mjs. Nenhuma exclusão. Correção emergencial; segmentação pendente.
