@@ -236,3 +236,9 @@ Mapa raster OpenStreetMap e GPS opcional no modo motorista e em Navegação. Sem
 
 ## v0.8.7
 Recibos numerados por mês de emissão, sequência local (unicidade entre dispositivos offline pendente); ajustes de PDF e histórico por competência com ano, preservando pagamentos distintos. Histórico operacional local, filtros e distância GPS agregada estimada em primeiro plano, salva em eventos e saída explícita; interrupção abrupta pode perder trecho desde último registro. Simulação isolada. Navegação offline não alterada. Homologação móvel pendente. Próxima etapa v0.9 frota/Drivvo, v0.10 backup, v0.11 segurança, v1.0 produção.
+
+## 0.9.1
+- Frota: cabeçalho com foto local criptografada e placa responsiva; oito atalhos em grade.
+- Despesas: filtro por categoria e competência, total pago separado de previsões.
+- Abastecimento: acesso direto ao lançamento financeiro, combustível, posto e preço por litro.
+- Quilometragem: registros de despesas e distância GPS agregada por período; histórico manual dedicado ainda pendente.

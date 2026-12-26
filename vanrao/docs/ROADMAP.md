@@ -77,3 +77,6 @@ Recibos numerados por mês de emissão, sequência local (unicidade entre dispos
 
 ## Roadmap vigente v0.9.0
 0.9.0 estrutura da frota; 0.9.1 abastecimentos; 0.9.2 manutenção; 0.9.3 pneus; 0.9.4 documentação; 0.9.5 indicadores; 0.9.6 Drivvo; 0.9.7 homologação da frota; 0.10 backup local e Excel; 0.11 segurança e homologação geral; 1.0 produção.
+
+### v0.9.1
+Grade da frota, fotos locais, filtro de despesas, abastecimento integrado e consulta inicial de quilometragem. Homologar no celular; ampliar histórico manual e indicadores em etapas posteriores.

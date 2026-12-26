@@ -38,3 +38,5 @@ Migração v0.2.4.2: o cofre legado protegido por senha é arquivado sem exclus�
 
 ### v0.3.4 — experimental
 Sincronização de snapshot por conta e empresa, somente dados fictícios. AES-GCM local; Firestore recebe JSON legível sob regras restritas e TLS, não criptografia ponta a ponta. Revisão transacional, conflito bloqueia envio e preserva dados locais. Limite 600 KB; sem resolução automática. Indicador no logo. Testes reais de regras, concorrência e recuperação pendentes.
+
+v0.9.1: fotos dos veículos em `vehiclePhotos` no cofre local AES-GCM, excluídas da lista de coleções sincronizadas. Não usar dados reais até homologação.
