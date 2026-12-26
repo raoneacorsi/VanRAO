@@ -328,3 +328,7 @@ Restauração local com prévia, cópia de segurança anterior e confirmação; 
 - Ativação manual restrita a demo; migração transacional do documento existente, chave recuperável e persistência local não exportável.
 - Regras propostas bloqueiam retorno ao formato antigo; publicar e testar em emulador antes de ativar.
 - Fotos e histórico local ainda não sincronizados; homologação integrada pendente.
+
+
+## v0.11.4.1 — revisão após migração
+Reconciliação sob bloqueio local somente quando a revisão remota cifrada e autenticada é exatamente a próxima e o conteúdo decifrado coincide byte a byte com a base local. Operação pendente preservada com nova revisão e ID; conflitos reais continuam bloqueados. Sem alteração das regras. Homologação Firebase e recuperação pendentes.
