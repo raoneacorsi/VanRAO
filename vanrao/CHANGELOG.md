@@ -313,3 +313,6 @@ Exportação local JSON com AES-256-GCM, PBKDF2-SHA256 (600.000 iterações), sa
 
 ## 0.10.5
 Restauração local com prévia, cópia de segurança anterior e confirmação; exportação XLSX local; histórico e lembretes na tela de backups. Homologação em dispositivos pendente.
+
+## v0.11.0
+- Primitivas de chave por empresa e recuperação autenticada, testes sintéticos e documentação. Sem ativação remota.
