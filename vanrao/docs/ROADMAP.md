@@ -132,3 +132,6 @@ Bloqueio de entrada até chave disponível; criação cifrada e conversão trans
 
 ### 0.11.7.1
 Instrumentação de desempenho entregue; homologação no navegador pendente. Sincronização de histórico operacional, restauração integrada, migração Marcos e regras definitivas continuam pendentes.
+
+### v0.11.7.2
+Sincronização de viagens encerradas implementada; validar dois dispositivos, viagens simultâneas, interrupção offline, fotos e recuperação. Atualizar todos os clientes antes de testar: versões antigas podem omitir o campo de histórico. Migração Marcos, regras definitivas, restauração integrada e segurança continuam pendentes.

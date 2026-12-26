@@ -22,3 +22,6 @@ Janela de conflito sem JSON, com campos divergentes. Mesclagem conservadora de n
 
 ## v0.11.5 — imagens criptografadas (experimental)
 Sincronização por documento, restrita a demo e conta autorizada, AES-GCM com contexto por imagem e revisão. Fotos de alunos e veículos, logo, assinatura e arte histórica dos recibos. Exclusão lógica cifrada; conflito de imagem bloqueado, sem resolução manual. Leitura integral da coleção por sincronização: avaliar custo e limites antes de produção. Regras novas requerem homologação em emulador e publicação manual. Não usar dados reais.
+
+### v0.11.7.2
+Campo opcional trips no snapshot cifrado, somente viagens encerradas; ausência em snapshots legados não apaga histórico local. União por ID, divergência bloqueia, corrida ativa com mesmo ID bloqueia. Não sincroniza corrida ativa nem cache GPS. Nenhuma alteração de regras. Limite de 600000 bytes do envelope permanece. Atualizar todos os clientes; versões anteriores podem omitir histórico. Testar restauração e conflitos em Firebase antes de dados reais.

@@ -372,3 +372,6 @@ Bloqueio de entrada até chave disponível; criação cifrada e conversão trans
 - Diagnóstico do último ciclo online: duração total, etapa de cadastro e etapa de imagens, em milissegundos. Métricas voláteis, sem consultas adicionais ou dados pessoais.
 - Testes locais de finanças, backup, conflitos, migração simulada e imagens executados com Node 22.
 - Histórico remoto de viagens adiado: exige migração compatível entre dispositivos e política de conflitos para viagens ativas. GPS permanece local. Sem alteração das regras.
+
+## v0.11.7.2
+Histórico encerrado no snapshot remoto cifrado existente, união por ID e bloqueio de divergências; viagens ativas e cache GPS locais. Restauração preserva histórico encerrado existente. Testes unitários de histórico, merge, fotos, cache, revisão, backup e métricas executados; homologação real pendente.

@@ -1,0 +1,8 @@
+// Completed trips are immutable snapshots. Active trips and GPS caches stay local.
+const canonical=x=>Array.isArray(x)?x.map(canonical):x&&typeof x==='object'?Object.fromEntries(Object.keys(x).sort().map(k=>[k,canonical(x[k])])):x;
+const equal=(a,b)=>JSON.stringify(canonical(a))===JSON.stringify(canonical(b));
+export function completedTrips(rows=[]){if(!Array.isArray(rows))throw Error('Histórico inválido.');return rows.filter(t=>t.finished&&!t.deleted);}
+function index(rows){const m=new Map();for(const t of rows){if(!t||typeof t.id!=='string'||!t.id||!t.finished||!Array.isArray(t.events)||!Array.isArray(t.log)||m.has(t.id))throw Error('Histórico remoto inválido.');m.set(t.id,t);}return m;}
+export function mergeCompletedTrips(...lists){const out=new Map();for(const rows of lists){for(const [id,t] of index(rows)){if(out.has(id)&&!equal(out.get(id),t))throw Error('Conflito entre dispositivos: histórico de viagem preservado.');out.set(id,t);}}return [...out.values()].sort((a,b)=>a.id.localeCompare(b.id));}
+export function applyCompletedTrips(local,remote){const active=local.filter(t=>!t.finished);const done=mergeCompletedTrips(completedTrips(local),remote);if(active.some(t=>done.some(d=>d.id===t.id)))throw Error('Conflito entre dispositivos: viagem ativa preservada.');return [...active,...done];}
+export function registryPayload(data){const out=Object.fromEntries(['schools','guardians','students','turns','monthly','payments','receipts','expenses','issuers','vehicles','maintenance','routes'].map(k=>[k,data[k]]));const trips=mergeCompletedTrips(completedTrips(data.trips));if(trips.length)out.trips=trips;return JSON.stringify(out);}

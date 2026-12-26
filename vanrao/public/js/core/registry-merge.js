@@ -1,3 +1,4 @@
+import {mergeCompletedTrips} from './trip-sync.js';
 // Conservative three-way merge: independent registry changes only.
 const keys=['schools','guardians','students','turns','monthly','payments','receipts','expenses','issuers','vehicles','maintenance','routes'];
 const canonical=x=>Array.isArray(x)?x.map(canonical):x&&typeof x==='object'?Object.fromEntries(Object.keys(x).sort().map(k=>[k,canonical(x[k])])):x;
@@ -13,7 +14,7 @@ export function mergeRegistry(base,local,remote,choices=null,conflicts=[]){
  for(const s of out.students)if(!s.deleted&&(!ids('schools',s.school)||!ids('guardians',s.guardian)||!ids('turns',s.turn)))return null;
  for(const k of ['vehicles','turns']){const field=k==='vehicles'?'plate':'name';const vals=out[k].map(x=>String(x[field]??'').trim().toUpperCase());if(vals.some(x=>!x)||new Set(vals).size!==vals.length)return null;}
  for(const v of out.vehicles)if(!v.name?.trim()||!Number.isInteger(v.capacity)||v.capacity<1||!Number.isFinite(v.odometer)||v.odometer<0)return null;
- return out;}catch{return null;}
+ const trips=mergeCompletedTrips(b.trips??[],l.trips??[],r.trips??[]);if(trips.length)out.trips=trips;return out;}catch{return null;}
 }
 
 export function conflictPreview(base,local,remote){const conflicts=[];const choices=new Proxy({}, {get:()=> 'local'});const candidate=mergeRegistry(base,local,remote,choices,conflicts);return candidate&&conflicts.length?conflicts:null;}

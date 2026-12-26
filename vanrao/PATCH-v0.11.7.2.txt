@@ -1,0 +1,3 @@
+Base: v0.11.7.1. Sem exclusões. Sem alteração de regras Firebase.
+Arquivos: VERSION, CHANGELOG.md, docs/{ROADMAP,DECISIONS,SYNC}.md, public/js/core/{trip-sync,registry,registry-merge}.js, public/js/{app,config}.js, public/js/modules/history.js, public/sw.js, tests/trip-sync.mjs, este manifesto.
+Testes Node 22: trip-sync (13), registry-merge (16), photo-sync, photo-cache, registry-revision (8), backup-format (10), v087 (8), sintaxe dos JS alterados. Não executado navegador/Firebase real/emulador. Atualizar todos os dispositivos antes de testar. Sem dados reais.

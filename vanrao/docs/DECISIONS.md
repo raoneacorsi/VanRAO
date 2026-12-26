@@ -156,3 +156,6 @@ Bloqueio de entrada até chave disponível; criação cifrada e conversão trans
 
 ### 0.11.7.1 — Medição antes de otimizar
 Medir duração das etapas existentes sem alterar frequência de consultas, criptografia ou persistência. Métricas em memória não distinguem latência de rede de criptografia isoladamente. Manter GPS local; não sincronizar viagens ativas sem política de concorrência e migração validada.
+
+### v0.11.7.2
+Histórico encerrado imutável, união por ID sem apagar registros; divergência bloqueia. Viagens em andamento, coordenadas/cache GPS e simulação permanecem locais (distância agregada registrada no histórico pode sincronizar). Sem nova coleção ou consulta dedicada. Limite do envelope existente permanece; segmentação futura se necessário. Restauração não apaga histórico encerrado existente. Clientes antigos podem omitir o campo cifrado; atualizar todos antes da homologação. Não há garantia de exclusão/retificação remota de histórico nesta etapa.
