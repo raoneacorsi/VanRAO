@@ -306,3 +306,7 @@ Odômetro em diálogo exclusivo com histórico; pneus por posição, rodízio, s
 
 ## v0.9.6.5
 Rodízio gráfico com trocas sequenciais e valor opcional; consumo por odômetros de abastecimentos no período, excluindo litros do primeiro; indicadores veiculares e gráficos; expansão mensal e cabeçalhos compactos. Validar rodízio por toque e arraste, histórico e consumo com dados fictícios.
+
+
+## v0.10.1
+Exportação local JSON com AES-256-GCM, PBKDF2-SHA256 (600.000 iterações), salt e IV aleatórios, senha exclusiva mínima de 12 caracteres não persistida. Cabeçalho autenticado. Restauração permanece pendente. Configurações em menu vertical; diagnóstico separado.

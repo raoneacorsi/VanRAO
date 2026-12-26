@@ -89,3 +89,7 @@ Documentação administrativa, alertas, renovação e pagamentos vinculados; pne
 
 ## Roadmap vigente a partir de 0.10.0
 0.9.6.5 aprovada visualmente; homologação funcional da frota permanece pendente. 0.10.0 contrato e inventário; 0.10.1 exportação cifrada; 0.10.2 restauração; 0.10.3 Excel; 0.10.4 lembretes; 0.10.5 recuperação; 0.11 segurança e homologação; 1.0 produção autorizada.
+
+
+## v0.10.1
+Exportação local JSON com AES-256-GCM, PBKDF2-SHA256 (600.000 iterações), salt e IV aleatórios, senha exclusiva mínima de 12 caracteres não persistida. Cabeçalho autenticado. Restauração permanece pendente. Configurações em menu vertical; diagnóstico separado.

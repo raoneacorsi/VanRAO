@@ -12,3 +12,7 @@ O snapshot interno usa `format: vanrao-backup`, `schema: 1`, `createdAt` UTC e `
 - 0.10.5: teste de recuperação em outro dispositivo, offline, senha incorreta, corrupção, perda de aparelho e dados pendentes. RPO/RTO a medir.
 
 Nesta versão somente inventário e contrato em memória; não há geração, download, restauração ou alteração de dados. Criptografia remota do Firebase permanece na v0.11.
+
+
+## v0.10.1
+Exportação local JSON com AES-256-GCM, PBKDF2-SHA256 (600.000 iterações), salt e IV aleatórios, senha exclusiva mínima de 12 caracteres não persistida. Cabeçalho autenticado. Restauração permanece pendente. Configurações em menu vertical; diagnóstico separado.
