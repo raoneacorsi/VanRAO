@@ -283,3 +283,6 @@ Odômetro em diálogo exclusivo com histórico; pneus por posição, rodízio, s
 
 ## v0.9.6
 - Importador Drivvo CSV em Configurações > Dados; prévia, classificação editável, deduplicação por ocorrência e gravação em lote. Corrige compressPhoto. Homologação de interface e segurança pendentes.
+
+## v0.9.6.1
+- Corrige aditivos importados, odômetro, histórico de pneus, gráficos de despesas e identificação de vans inativas.
