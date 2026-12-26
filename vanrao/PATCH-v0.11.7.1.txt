@@ -1,0 +1,3 @@
+Base: 0.11.7.0. Sem exclusões e sem alterações Firestore.
+Arquivos: VERSION, CHANGELOG.md, docs/ROADMAP.md, docs/DECISIONS.md, public/js/config.js, public/sw.js, public/js/core/registry.js, public/js/modules/security.js.
+Testes executados: node --experimental-default-type=module tests/{finance-policy,backup-recovery,registry-merge,mandatory-migration,photo-sync}.mjs (individualmente); sintaxe registry.js e security.js. Todos passaram. Integração Firebase/navegador pendente. Histórico remoto não implementado.

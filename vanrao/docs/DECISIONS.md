@@ -153,3 +153,6 @@ Manter escopo demo e regras de acesso atuais; não ampliar criptografia a outras
 
 ## v0.11.7.0 — candidato de migração obrigatória
 Bloqueio de entrada até chave disponível; criação cifrada e conversão transacional do registro legado; fotos para todas as empresas. Regras propostas rejeitam gravações abertas. NÃO publicar antes de backup verificado, testes de migração e regras no emulador. Dados locais não sincronizados (incluindo histórico operacional e cache GPS) permanecem no cofre local; cobertura remota integral ainda pendente.
+
+### 0.11.7.1 — Medição antes de otimizar
+Medir duração das etapas existentes sem alterar frequência de consultas, criptografia ou persistência. Métricas em memória não distinguem latência de rede de criptografia isoladamente. Manter GPS local; não sincronizar viagens ativas sem política de concorrência e migração validada.

@@ -367,3 +367,8 @@ Validação de envelope e chave local, sessão fail-closed sem cofre, regras de 
 
 ## v0.11.7.0 — candidato de migração obrigatória
 Bloqueio de entrada até chave disponível; criação cifrada e conversão transacional do registro legado; fotos para todas as empresas. Regras propostas rejeitam gravações abertas. NÃO publicar antes de backup verificado, testes de migração e regras no emulador. Dados locais não sincronizados (incluindo histórico operacional e cache GPS) permanecem no cofre local; cobertura remota integral ainda pendente.
+
+## 0.11.7.1 — Instrumentação de desempenho
+- Diagnóstico do último ciclo online: duração total, etapa de cadastro e etapa de imagens, em milissegundos. Métricas voláteis, sem consultas adicionais ou dados pessoais.
+- Testes locais de finanças, backup, conflitos, migração simulada e imagens executados com Node 22.
+- Histórico remoto de viagens adiado: exige migração compatível entre dispositivos e política de conflitos para viagens ativas. GPS permanece local. Sem alteração das regras.
