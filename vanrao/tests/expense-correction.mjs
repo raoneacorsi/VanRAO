@@ -1,0 +1,13 @@
+import assert from 'node:assert/strict';
+import {expenseHasOperationalLink,checkExpenseCorrection} from '../public/js/core/expense-correction.js';
+const old={id:'x',componentNames:'Disco',date:'2026-12-01',cancelled:false};
+const data={maintenance:[{history:[{expenseId:'x'}]}],vehicles:[]};
+assert.equal(expenseHasOperationalLink(data,old),true);
+assert.throws(()=>checkExpenseCorrection(data,old,{...old,cancelled:true},false));
+assert.doesNotThrow(()=>checkExpenseCorrection(data,old,{...old,cancelled:true},true));
+assert.doesNotThrow(()=>checkExpenseCorrection(data,{...old,cancelled:true},old,true));
+assert.throws(()=>checkExpenseCorrection(data,old,{...old,date:'2026-12-02'},true));
+assert.equal(expenseHasOperationalLink(data,{id:'y'}),false);
+assert.doesNotThrow(()=>checkExpenseCorrection(data,{id:'y'},{id:'y',cancelled:true},false));
+assert.equal(data.maintenance[0].history[0].expenseId,'x');
+console.log('8 assertions passed');

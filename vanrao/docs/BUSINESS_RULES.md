@@ -38,3 +38,6 @@ Rodízio gráfico com trocas sequenciais e valor opcional; consumo por odômetro
 
 ## v0.12.2 — Conciliação de mensalidades
 Conciliação de novas mensalidades intactas por ID aluno/competência; diferenças somente de createdAt preservam a versão remota. Alterações em cobranças existentes, pagamentos, recibos e outros conflitos protegidos permanecem bloqueadas. GZIP quando reduz o conteúdo preparado, inclusive registros pequenos; leitura legada mantida. Sem alteração de regras. Testes integrados e recuperação real pendentes. Refatoração geral permanece no roadmap.
+
+## v0.12.2.3 — Exclusão financeira de despesas vinculadas
+Permite cancelar e desfazer lançamento financeiro vinculado mediante confirmação explícita, preservando histórico operacional legado, pois não há snapshot anterior confiável. Não reconstrói serviços, componentes ou revisões; correção operacional integral pendente. Fluxo único no modal e lista, sem alteração de regras. Testes unitários de correção, ordenação e indicadores executados; navegador pendente.

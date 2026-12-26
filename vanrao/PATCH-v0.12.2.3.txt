@@ -1,0 +1,1 @@
+v0.12.2.3: exclusão financeira vinculada com confirmação; histórico operacional preservado. Sem exclusões de arquivos.

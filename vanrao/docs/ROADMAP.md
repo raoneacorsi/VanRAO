@@ -160,3 +160,6 @@ Comparação local de base, estado atual e remoto por módulo, contagens e nomes
 
 ## v0.12.2.2 — Recuperação explícita de conflito
 Descarte local mediante backup criptografado atual conferido, confirmação textual e revisão remota estável. Imagens baixadas sem gravação remota. Caches locais descartados; viagem ativa bloqueia operação. Conciliação automática existente mantida; resolução financeira complexa e homologação em navegador pendentes.
+
+## v0.12.2.3 — Exclusão financeira de despesas vinculadas
+Permite cancelar e desfazer lançamento financeiro vinculado mediante confirmação explícita, preservando histórico operacional legado, pois não há snapshot anterior confiável. Não reconstrói serviços, componentes ou revisões; correção operacional integral pendente. Fluxo único no modal e lista, sem alteração de regras. Testes unitários de correção, ordenação e indicadores executados; navegador pendente.
