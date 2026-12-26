@@ -1,3 +1,8 @@
+## v0.9.4
+- Pneus: formulário financeiro compartilhado e diagrama de quilometragem.
+- Documentação por veículo, renovações, pagamentos vinculados e alertas.
+- Anexos e parcelamento estruturado pendentes.
+
 ## 0.9.2
 - Frota: lista compacta e tela individual, sem sobreposição.
 - Despesas: veículo padrão, Diesel S10 e seleção de postos existentes.

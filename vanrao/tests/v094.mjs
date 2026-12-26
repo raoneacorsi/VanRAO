@@ -1,0 +1,5 @@
+import assert from 'node:assert/strict';
+import {status,documentsPanel} from '../public/js/modules/documents.js';
+import {tiresPanel} from '../public/js/modules/tires.js';
+assert.equal(status({due:'2026-01-01'},'2026-01-02'),'Vencido');assert.equal(status({due:'2026-01-20'},'2026-01-02'),'A vencer');assert.equal(status({due:'2026-04-01'},'2026-01-02'),'Em dia');assert.equal(status({closed:true}),'Encerrado');
+const v={id:'v',odometer:1200,documents:[{id:'d',name:'Teste',type:'IPVA'}]};const d={expenses:[{id:'e',vehicleId:'v',category:'Pneus',tireAction:'install',tirePositions:'DE,DD',odometer:1000,date:'2026-01-01',cents:10000},{vehicleId:'v',category:'Pneus',tireAction:'service',odometer:1150,date:'2026-02-01',cents:1000},{vehicleId:'v',category:'IPVA',documentId:'d',cents:12300}]};assert.equal((tiresPanel(v,d).match(/200 km/g)||[]).length,2);assert.match(documentsPanel(v,d),/123,00/);d.expenses[0].cancelled=true;assert.doesNotMatch(tiresPanel(v,d),/200 km/);console.log('v0.9.4: status, pneus agrupados, cancelamento e pagamento vinculado OK');

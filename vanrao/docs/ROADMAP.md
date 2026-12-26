@@ -83,3 +83,6 @@ Grade da frota, fotos locais, filtro de despesas, abastecimento integrado e cons
 
 ## v0.9.3
 Odômetro em diálogo exclusivo com histórico; pneus por posição, rodízio, sulco, recapagem, retirada e despesas vinculadas ou criadas atomicamente. Dados no registro existente; homologação móvel e segurança remota pendentes.
+
+### v0.9.4
+Documentação administrativa, alertas, renovação e pagamentos vinculados; pneus via despesa única. Anexos e parcelamento estruturado pendentes.
