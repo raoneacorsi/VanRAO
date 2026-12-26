@@ -88,3 +88,17 @@ body.driver-mode:has(.trip-full){overflow:hidden;height:100dvh}body.driver-mode:
 .fleet-record{display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;text-align:left;margin:6px 0;padding:10px;white-space:normal}.fleet-record small{display:block;font-weight:400}.fleet-detail .fleet-body h3{margin:16px 0 8px}.fleet-detail .fleet-body .fleet-line{margin:4px 0;padding:8px 0}.maint-section-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px}.fleet-detail .maint-actions{gap:8px}.fleet-detail .fleet-body p{margin:8px 0}
 
 .fleet-due-home{margin-top:16px!important}.maint-section-head{flex-wrap:nowrap!important;gap:8px}.maint-section-head h3{flex:1;min-width:0}.maint-section-head button{flex:0 0 40px;width:40px;padding:4px;font-size:22px}.expense-modal .maint-check{display:flex;align-items:center;gap:8px}.expense-modal .maint-check input{width:auto;min-height:0;margin:0}.expense-modal #maintenanceSchedule[hidden]{display:none!important}
+
+/* Fleet: shared compact list rhythm, scoped to vehicle detail. */
+.fleet-detail .fleet-body{gap:6px;padding:12px 10px}
+.fleet-detail .fleet-body h3{margin:18px 0 6px}
+.fleet-detail .fleet-body .fleet-record,.fleet-detail .fleet-body .fleet-line{border:0;border-bottom:1px solid var(--line);border-radius:0;background:transparent;box-shadow:none;margin:0;padding:10px 2px;color:var(--text);min-height:44px;align-items:center}
+.fleet-detail .fleet-record>span,.fleet-detail .fleet-line>span{min-width:0;overflow-wrap:anywhere}
+.fleet-detail .fleet-record>strong,.fleet-detail .fleet-line>strong{flex-shrink:0;text-align:right}
+.fleet-detail .fleet-record small,.fleet-detail .fleet-line small{color:var(--muted);margin-top:3px}
+.fleet-detail .fleet-record:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.fleet-detail .fleet-doc-row{display:grid!important;grid-template-columns:minmax(0,1fr) auto;gap:8px}
+.fleet-detail .fleet-doc-row .fleet-record{border:0;min-width:0}
+.fleet-doc-row>div{display:grid;gap:4px}.fleet-doc-row>div button{padding:6px 9px;font-size:.82rem;min-height:36px}
+.fleet-result{background:#102b46;color:white;border-radius:8px;padding:16px;display:grid;gap:8px}.fleet-result>strong{font-size:1.6rem}.fleet-result>div{font-size:.85rem}
+.fleet-kpis>div{border:1px solid var(--line);border-radius:8px;padding:10px;min-width:0}.fleet-kpis strong{overflow-wrap:anywhere}.fleet-cost-row progress{width:100%;height:8px;accent-color:var(--accent)}.fleet-cost-row .fleet-line{border:0!important;min-height:0!important;padding:4px 0!important}

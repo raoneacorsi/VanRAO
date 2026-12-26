@@ -1,3 +1,7 @@
+## v0.9.5
+- Frota: listas compactas, datas brasileiras, documentos e pneus padronizados.
+- Indicadores de custos reais e receita atribuída por competência estimada pelas rotas atuais.
+
 ## v0.9.4.5
 - Consumo estimado por litros abastecidos e distância.
 - Programação de revisão no registro de despesa, sem classificação preventiva/corretiva.
