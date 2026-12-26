@@ -1,0 +1,1 @@
+Experimental. Publicar regras correspondentes antes de instalar. Sem exclusões de arquivos. Teste unitário de imagens executado; Firebase, regras, navegador, restauração e custo não homologados. Conflitos de imagem bloqueados; exclusões usam tombstones. Não liberar dados reais.
