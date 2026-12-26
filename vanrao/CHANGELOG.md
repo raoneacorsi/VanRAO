@@ -346,3 +346,6 @@ Comparação de envelope independente da ordem dos campos; diagnóstico de códi
 
 ## v0.11.4.5
 Resolução manual experimental de edições concorrentes de escolas/responsáveis, com revalidação da base e indicador amarelo. Exclusões, alterações financeiras e demais módulos continuam bloqueados. Homologação pendente.
+
+## v0.11.4.6
+Janela de conflito sem JSON, com campos divergentes. Mesclagem conservadora de novos alunos, turnos e veículos e edições simples independentes; validação de referências, nomes de turnos e placas. Alterações financeiras, rotas, exclusões, inativações e conflitos manuais fora de escolas/responsáveis continuam bloqueados. Homologação integrada pendente.

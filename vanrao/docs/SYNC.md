@@ -15,3 +15,6 @@ Somente contador fictício por empresa, recibos imutáveis por UUID, transação
 
 ### v0.3.4 — experimental
 Sincronização de snapshot por conta e empresa, somente dados fictícios. AES-GCM local; Firestore recebe JSON legível sob regras restritas e TLS, não criptografia ponta a ponta. Revisão transacional, conflito bloqueia envio e preserva dados locais. Limite 600 KB; sem resolução automática. Indicador no logo. Testes reais de regras, concorrência e recuperação pendentes.
+
+## v0.11.4.6
+Janela de conflito sem JSON, com campos divergentes. Mesclagem conservadora de novos alunos, turnos e veículos e edições simples independentes; validação de referências, nomes de turnos e placas. Alterações financeiras, rotas, exclusões, inativações e conflitos manuais fora de escolas/responsáveis continuam bloqueados. Homologação integrada pendente.
