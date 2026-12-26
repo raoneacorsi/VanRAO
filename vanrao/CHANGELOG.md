@@ -280,3 +280,6 @@ Odômetro em diálogo exclusivo com histórico; pneus por posição, rodízio, s
 ## 0.9.4.1
 - Revisões programadas e componentes personalizados; integração de novos serviços com despesas.
 - Despesas vinculadas têm alterações operacionais bloqueadas até existir fluxo de correção.
+
+## v0.9.6
+- Importador Drivvo CSV em Configurações > Dados; prévia, classificação editável, deduplicação por ocorrência e gravação em lote. Corrige compressPhoto. Homologação de interface e segurança pendentes.
