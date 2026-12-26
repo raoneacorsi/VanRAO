@@ -1,0 +1,15 @@
+import assert from 'node:assert/strict';
+import {validate} from '../public/js/core/registry.js';
+import {recordPayment} from '../public/js/core/payments.js';
+import {issueReceipt,receiptPDF} from '../public/js/core/receipts.js';
+const g={id:'g',name:'Teste',phone:'555',active:true};
+const d={guardians:[g,{id:'other',cpf:'52998224725'}],students:[],monthly:[{id:'m',guardianId:'g',studentName:'Aluno',month:'2026-12',due:'2026-12-10',cents:1000}],payments:[],receipts:[],expenses:[]};
+for(const cpf of [undefined,'','  ','11144477735']) assert.doesNotThrow(()=>validate('guardians',{...g,cpf},d));
+for(const cpf of ['123','529.982.247-25']) assert.throws(()=>validate('guardians',{...g,cpf},d),/CPF/);
+const p=recordPayment(d,{guardianId:'g',date:'2026-12-10',method:'Pix',amount:1000,ids:['m']},'p');
+const r=issueReceipt(d,p.id,{name:'Emitente',cnpj:'11222333000181'},'r');
+assert.equal(r.cpf,'');assert.equal(r.amount,1000);
+const pdf=new TextDecoder().decode(receiptPDF(r));assert.ok(pdf.startsWith('%PDF-1.4'));assert.ok(!pdf.includes('CPF/ C.I'));
+assert.ok(new TextDecoder().decode(receiptPDF({...r,cpf:'11144477735'})).includes('CPF/ C.I'));
+assert.ok(!new TextDecoder().decode(receiptPDF({...r,layout:1})).includes('CPF:'));
+console.log('12 verificações CPF opcional aprovadas');

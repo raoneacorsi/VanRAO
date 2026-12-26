@@ -1,3 +1,6 @@
+## CPF do responsável (v0.12.1)
+CPF opcional; quando informado, validar e impedir duplicidade. Permitir recebimentos e recibos sem CPF, omitindo o campo no PDF. Preservar snapshots anteriores.
+
 # Regras de negócio
 ## Financeiro
 Mensalidade individual inclusive zero; irmãos podem ter valores distintos e pagamento conjunto. Endereço compartilhado não implica responsável compartilhado. Gerar cobrança por competência sem duplicação. Reajuste vale para competências futuras; histórico preservado. Pagamento parcial alocado a cobranças; antecipação/crédito contabilizado sem duplicar receita. Estorno por lançamento compensatório; recibo cancelado permanece histórico. Recibo é comprovante, não presumir equivalência a documento fiscal. Saldo de caixa = recebimentos efetivos menos despesas pagas; previsto e inadimplência separados. Rateio de despesas gerais por van não inventado: mostrar separado até regra aprovada.

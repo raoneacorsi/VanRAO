@@ -1,3 +1,6 @@
+# v0.12.1
+- CPF opcional para responsáveis, inclusive aluno responsável por si; validação e unicidade quando informado. Pagamento e recibo sem CPF; snapshots anteriores preservados. Refatoração geral pendente.
+
 # v0.12.0
 - Triagem estática, baseline de testes e padrão Clean Code; sem mudanças funcionais ou regras.
 - Auditoria detalhada e homologação pendentes.

@@ -3,7 +3,7 @@ Todos os módulos abaixo compõem o escopo pretendido, não funcionalidades impl
 
 | ID | Módulo | Requisitos |
 |---|---|---|
-| RF01 | Responsáveis | Nome, CPF quando necessário, telefone/WhatsApp, endereço, observações, vários alunos, histórico financeiro familiar. |
+| RF01 | Responsáveis | Nome, CPF opcional, validado quando informado, telefone/WhatsApp, endereço, observações, vários alunos, histórico financeiro familiar. |
 | RF02 | Alunos | Nome, foto opcional, escola, turno, horários, endereços e GPS de ida/volta, irmãos, famílias distintas no mesmo endereço, mensalidade variável ou zero, ativo/inativo, histórico. |
 | RF03 | Escolas | Nome, endereço, coordenadas, turnos, horários e alunos vinculados. |
 | RF04 | Frota | Múltiplas vans, placa, modelo, marca, ano, capacidade de passageiros, motorista responsável, km, situação, rotas e ocupação. |
