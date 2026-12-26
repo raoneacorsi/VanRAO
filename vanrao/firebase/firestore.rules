@@ -37,7 +37,7 @@ service cloud.firestore {
    function photoAccess() { return c == 'demo' && member(c) && request.auth.uid == uid && get(/databases/$(database)/documents/companies/$(c)/registryDemo/$(uid)).data.keyEnvelope.keyId is string; }
    function validPhoto(base) {
     let e = request.resource.data.envelope;
-    return id.matches('^[a-f0-9]{64}$') && request.resource.data.keys().hasOnly(['revision','envelope']) && request.resource.data.revision is int && request.resource.data.revision == base + 1 && e is map && e.keys().hasOnly(['v','keyId','iv','ciphertext']) && e.v == 1 && e.keyId == get(/databases/$(database)/documents/companies/$(c)/registryDemo/$(uid)).data.keyEnvelope.keyId && e.iv is string && e.iv.matches('^[A-Za-z0-9+/]{16}$') && e.ciphertext is string && e.ciphertext.size() <= 130000 && e.ciphertext.matches('^[A-Za-z0-9+/=]+$');
+    return id.matches('^[a-f0-9]{64}$') && request.resource.data.keys().hasOnly(['revision','envelope','updatedAt']) && request.resource.data.updatedAt == request.time && request.resource.data.revision is int && request.resource.data.revision == base + 1 && e is map && e.keys().hasOnly(['v','keyId','iv','ciphertext']) && e.v == 1 && e.keyId == get(/databases/$(database)/documents/companies/$(c)/registryDemo/$(uid)).data.keyEnvelope.keyId && e.iv is string && e.iv.matches('^[A-Za-z0-9+/]{16}$') && e.ciphertext is string && e.ciphertext.size() <= 130000 && e.ciphertext.matches('^[A-Za-z0-9+/=]+$');
    }
    allow get, list: if photoAccess();
    allow create: if photoAccess() && validPhoto(0);

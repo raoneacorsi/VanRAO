@@ -6,7 +6,7 @@ export const OBJECTS=Object.freeze(['photos','vehiclePhotos','companyArt','recei
 const plain=x=>x!==null&&typeof x==='object'&&!Array.isArray(x)&&[Object.prototype,null].includes(Object.getPrototypeOf(x));
 export function prepareSnapshot(data,now=new Date()){
  if(!plain(data))throw Error('Dados locais inválidos.');
- const unknown=Object.keys(data).filter(k=>!COLLECTIONS.includes(k)&&!OBJECTS.includes(k)&&k!=='_sync');
+ const unknown=Object.keys(data).filter(k=>!COLLECTIONS.includes(k)&&!OBJECTS.includes(k)&&!['_sync','_photoSync','_photoCache','_photoStats'].includes(k));
  if(unknown.length)throw Error('Estrutura de dados não reconhecida; revisão necessária.');
  const payload={};
  for(const k of COLLECTIONS){if(!Array.isArray(data[k]))throw Error('Coleção ausente ou inválida: '+k);payload[k]=data[k];}

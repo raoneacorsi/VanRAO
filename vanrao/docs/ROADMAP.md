@@ -115,3 +115,7 @@ Janela de conflito sem JSON, com campos divergentes. Mesclagem conservadora de n
 
 ## v0.11.5 — imagens criptografadas (experimental)
 Sincronização por documento, restrita a demo e conta autorizada, AES-GCM com contexto por imagem e revisão. Fotos de alunos e veículos, logo, assinatura e arte histórica dos recibos. Exclusão lógica cifrada; conflito de imagem bloqueado, sem resolução manual. Leitura integral da coleção por sincronização: avaliar custo e limites antes de produção. Regras novas requerem homologação em emulador e publicação manual. Não usar dados reais.
+
+
+## v0.11.5.1 — leitura incremental de imagens
+Primeira leitura integral inclui documentos legados; depois consulta por updatedAt de servidor, com fronteira inclusiva para não perder empates. Cache de envelopes no cofre local, sem novo listener. Regras exigem updatedAt em toda gravação nova; versões antigas não podem gravar fotos. Publicar regras antes do patch. Diagnóstico conta documentos retornados e gravações confirmadas, não faturamento (consulta vazia, regras e transações também podem custar leituras). Conflitos continuam bloqueados; resolução manual pendente. Backup exclui metadados internos de sincronização. Homologação integrada e restauração pendentes; somente demo.

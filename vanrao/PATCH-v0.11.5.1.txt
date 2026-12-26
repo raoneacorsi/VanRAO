@@ -1,0 +1,1 @@
+Base: v0.11.5. Publicar regras novas antes do patch. Atualizar todos os dispositivos: versões antigas não podem gravar imagens. Sem exclusões de arquivos. Primeira consulta integral; demais incrementais, fronteira inclusiva. Conflitos preservados, resolução manual pendente. Testes locais: photo-cache, photo-sync, sintaxe; emulador e faturamento real pendentes.

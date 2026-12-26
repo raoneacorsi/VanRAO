@@ -32,5 +32,17 @@ export async function activateRegistry(company,uid,password){const {f,db,ref}=aw
 export async function readRegistry(company,uid){const h=await rawRegistry(company,uid);return h.keyEnvelope?(await codecFor(company,uid,h)).decode(h):h;}
 export async function commitRegistry(company,uid,op){const {f,db,ref}=await registryRef(company,uid);const h=await rawRegistry(company,uid);const codec=h.keyEnvelope?await codecFor(company,uid,h):null;const decoded=codec?await codec.decode(h):h;if(decoded.lastOp===op.id&&decoded.revision===op.base+1&&decoded.payload===op.payload)return 'duplicate';if(h.revision!==op.base)throw syncFailure('revision-mismatch');const encoded=codec?await codec.encode(op):op;return f.runTransaction(db,async t=>{const old=(await t.get(ref)).data()||{revision:0};if(old.revision!==h.revision||old.lastOp!==h.lastOp||old.payload!==h.payload||!sameEnvelope(old.keyEnvelope,h.keyEnvelope))throw syncFailure('transaction-head-changed');t.set(ref,{revision:op.base+1,lastOp:op.id,payload:encoded.payload,...(h.keyEnvelope?{keyEnvelope:h.keyEnvelope}:{})});return 'created';});}
 
-// Experimental: only encrypted demo accounts; images never sent in clear text.
-export async function synchronizePhotos(company,uid,data,check){if(company!=='demo')return;const h=await rawRegistry(company,uid);if(!h.keyEnvelope)return;const keyId=h.keyEnvelope.keyId,key=await getRemoteKey(company,uid,keyId);if(!key)throw Error('Recupere a chave antes de sincronizar imagens.');const {f,db,ref}=await registryRef(company,uid);const col=f.collection(ref,'photos');const snap=await f.getDocsFromServer(col);const remote=snap.docs.map(d=>[d.id,d.data()]);const {syncPhotos}=await import('../core/photo-sync.js');await syncPhotos({data,remote,key,company,uid,keyId,check,write:async(id,base,next)=>{check();await f.runTransaction(db,async t=>{const parent=(await t.get(ref)).data();const target=f.doc(col,id),old=(await t.get(target)).data();if(parent?.keyEnvelope?.keyId!==keyId||(old?.revision||0)!==base)throw syncFailure('transaction-head-changed');check();t.set(target,next);});}});}
+// Incremental photo reads; legacy documents are included in the initial full scan.
+export async function synchronizePhotos(company,uid,data,check,head){
+ if(company!=='demo')return;const h=head||await rawRegistry(company,uid);if(!h.keyEnvelope)return;
+ const keyId=h.keyEnvelope.keyId,key=await getRemoteKey(company,uid,keyId);if(!key)throw Error('Recupere a chave antes de sincronizar imagens.');
+ const {f,db,ref}=await registryRef(company,uid),col=f.collection(ref,'photos');
+ const {mergePhotoCache}=await import('../core/photo-cache.js');
+ const old=data._photoCache?.keyId===keyId?data._photoCache:null;
+ const cursor=old?.cursor;const query=old?(cursor?f.query(col,f.where('updatedAt','>=',new f.Timestamp(cursor.seconds,cursor.nanoseconds))):f.query(col,f.orderBy('updatedAt'))):col;
+ const snap=await f.getDocsFromServer(query);check();
+ const cache=mergePhotoCache(old,keyId,snap.docs.map(d=>{const x=d.data();return [d.id,{revision:x.revision,envelope:x.envelope},x.updatedAt?{seconds:x.updatedAt.seconds,nanoseconds:x.updatedAt.nanoseconds}:null];}));
+ const {syncPhotos}=await import('../core/photo-sync.js');let writes=0;
+ await syncPhotos({data,remote:Object.entries(cache.docs),key,company,uid,keyId,check,write:async(id,base,next)=>{check();await f.runTransaction(db,async t=>{const parent=(await t.get(ref)).data();const target=f.doc(col,id),previous=(await t.get(target)).data();if(parent?.keyEnvelope?.keyId!==keyId||(previous?.revision||0)!==base)throw syncFailure('transaction-head-changed');check();t.set(target,{...next,updatedAt:f.serverTimestamp()});});cache.docs[id]=next;writes++;}});
+ check();data._photoCache=cache;data._photoStats={reads:snap.size,writes,initial:!old};
+}
