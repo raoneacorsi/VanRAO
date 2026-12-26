@@ -23,3 +23,6 @@ Odômetro em diálogo exclusivo com histórico; pneus por posição, rodízio, s
 
 ### Contratos de alunos (v0.9.6.2)
 Término opcional; último mês inclusive. Após o mês final, inativar no processamento mensal local. Cancelar cobranças posteriores sem pagamentos vinculados; preservar as demais para conferência. Renovação permite reativação.
+
+### Importação e exclusão de frota
+Registros importados seguem as mesmas regras dos manuais; origem serve à rastreabilidade. Conflitos cronológicos são informados e não importados. Veículos com histórico ou vínculos não podem ser excluídos; inativar é preferível.

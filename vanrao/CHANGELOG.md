@@ -1,3 +1,6 @@
+## v0.9.6.3
+- Remove botão de irmão; validação cronológica de odômetro; exclusão protegida de veículo sem vínculos; leitura de posições de pneus.
+
 ## v0.9.5
 - Frota: listas compactas, datas brasileiras, documentos e pneus padronizados.
 - Indicadores de custos reais e receita atribuída por competência estimada pelas rotas atuais.
