@@ -11,3 +11,6 @@ Chave AES-256 aleatória por empresa, importada como CryptoKey não exportável.
 - Limite atual 600000 caracteres; base64 cresce aproximadamente 33%, mais envelope. Medir bytes e limites Firestore; particionar registros e fotos, evitar duplicação e listeners desnecessários. Não enviar dados reais até homologação.
 - Testar recuperação em dispositivo independente, perda de senha, adulteração, concorrência, offline, revogação, regras e rollback. Backup de dados e recuperação de chave são mecanismos distintos.
 - Ameaças residuais: XSS, dispositivo desbloqueado, código hospedado adulterado, senha fraca, metadados, perda da chave. Sem promessa de E2EE auditada. Sem backend adicional ou Blaze.
+
+## v0.11.1 — Transporte criptografado experimental
+Adaptador de registro com AES-GCM, contexto empresa/UID/revisão e operação autenticada, sem fallback para texto claro. Não conectado ao fluxo ativo: migração, provisionamento/recuperação da chave, regras e testes de concorrência são pré-requisitos. Limite de 600000 bytes do envelope; registros maiores são rejeitados. Metadados de revisão e operação permanecem visíveis. Não usar dados reais.

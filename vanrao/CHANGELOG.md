@@ -320,3 +320,6 @@ Restauração local com prévia, cópia de segurança anterior e confirmação; 
 
 ## v0.11.0
 - Primitivas de chave por empresa e recuperação autenticada, testes sintéticos e documentação. Sem ativação remota.
+
+## 0.11.1
+- Adaptador experimental de transporte criptografado, isolado da sincronização ativa; testes locais.
