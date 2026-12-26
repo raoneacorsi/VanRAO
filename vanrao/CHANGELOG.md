@@ -336,3 +336,7 @@ Reconciliação sob bloqueio local somente quando a revisão remota cifrada e au
 
 ## v0.11.4.2 — diagnóstico
 Diagnóstico manual somente leitura em Segurança: revisões, presença da pendência/base, resultado de leitura autenticada e comparações booleanas. Sem exposição de conteúdo, chaves ou identificadores. Nenhuma alteração na reconciliação ou nas regras. Homologação integrada pendente.
+
+
+### v0.11.4.3
+Comparação de envelope independente da ordem dos campos; diagnóstico de código de falha de sincronização em memória. Sem alteração das regras. Homologação Firebase pendente.
