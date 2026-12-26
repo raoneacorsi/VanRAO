@@ -363,3 +363,7 @@ Marcador photoEpoch no registro principal, atualizado atomicamente com cada imag
 
 ## v0.11.6
 Validação de envelope e chave local, sessão fail-closed sem cofre, regras de formato reforçadas. Inclui arquivo de contrato de backup ausente no ZIP-base, recuperado do patch v0.11.5.1.
+
+
+## v0.11.7.0 — candidato de migração obrigatória
+Bloqueio de entrada até chave disponível; criação cifrada e conversão transacional do registro legado; fotos para todas as empresas. Regras propostas rejeitam gravações abertas. NÃO publicar antes de backup verificado, testes de migração e regras no emulador. Dados locais não sincronizados (incluindo histórico operacional e cache GPS) permanecem no cofre local; cobertura remota integral ainda pendente.

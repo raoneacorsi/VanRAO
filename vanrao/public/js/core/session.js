@@ -1,3 +1,4 @@
+import {getRemoteKey} from './remote-key-store.js';
 import {enableOffline,unlockOffline,clearOffline,LEASE_MS} from './vault.js';
 import {allowed} from './access.js';
 export async function startSession({unlock,lock,resume=()=>{}}) {
@@ -9,8 +10,8 @@ export async function startSession({unlock,lock,resume=()=>{}}) {
  function showAuth(s){loading.hidden=true;authGate.hidden=false;message(s);}
  const openPanel=(lease,service,error)=>{if(activeLease&&lease&&activeLease.scope===lease.scope){activeLease=lease;resume(lease,service);return;}if(activeLease)gate();unlock(lease,service,error);activeLease=lease;loading.hidden=true;};
  function expiry(lease){clearTimeout(timer);timer=setTimeout(()=>{++epoch;gate();showAuth('Autorização expirada. Conecte-se.');},Math.max(0,lease.issued+LEASE_MS-Date.now()));}
- function gate(){clearTimeout(timer);activeLease=null;lock();login.hidden=!!user||!navigator.onLine;retry.hidden=!navigator.onLine||!user;leave.hidden=false;showLoading();}
- async function offline(){const ticket=++epoch;if(!activeLease)gate();try{if(localStorage.getItem(pending))throw Error();const lease=await unlockOffline();if(ticket!==epoch||navigator.onLine)return;openPanel(lease,null);expiry(lease);}catch{if(ticket===epoch){gate();showAuth('Conecte-se para autorizar o acesso.');}}}
+ function gate(){document.querySelector("#mandatoryCrypto").hidden=true;clearTimeout(timer);activeLease=null;lock();login.hidden=!!user||!navigator.onLine;retry.hidden=!navigator.onLine||!user;leave.hidden=false;showLoading();}
+ async function offline(){const ticket=++epoch;if(!activeLease)gate();try{if(localStorage.getItem(pending))throw Error();const lease=await unlockOffline();const [uid,company]=JSON.parse(lease.scope);if(!lease.remoteKeyId||!await getRemoteKey(company,uid,lease.remoteKeyId))throw Error('Criptografia obrigatória');if(ticket!==epoch||navigator.onLine)return;openPanel(lease,null);expiry(lease);}catch{if(ticket===epoch){gate();showAuth('Conecte-se para autorizar o acesso.');}}}
  async function verifyOnce(){
   if(!navigator.onLine)return offline();
   const ticket=++epoch;if(!activeLease)gate();
@@ -28,8 +29,13 @@ export async function startSession({unlock,lock,resume=()=>{}}) {
   }
   if(ticket!==epoch)return;
   if(!allowed(user,grant,company)){await clearOffline().catch(()=>{});if(ticket===epoch){gate();retry.hidden=false;showAuth('Aguardando liberação pelo administrador.');}return;}
+  let cryptoState;
+  try{cryptoState=await api.cryptoStatus(grant.companyId,verifiedUid);}catch(e){gate();showAuth('Não foi possível verificar a criptografia.');retry.hidden=false;return;}
+  if(ticket!==epoch)return;
+  if(!cryptoState.ready){gate();await clearOffline();if(ticket!==epoch)return;showAuth(cryptoState.active?'Recupere sua chave para continuar.':'Crie a senha de recuperação obrigatória.');retry.hidden=false;const form=document.querySelector('#mandatoryCrypto');form.hidden=false;form.elements.confirmation.parentElement.hidden=cryptoState.active;form.elements.confirmation.required=!cryptoState.active;form.elements.ack.parentElement.hidden=cryptoState.active;form.elements.ack.required=!cryptoState.active;form.onsubmit=async e=>{e.preventDefault();if(ticket!==epoch||user?.uid!==verifiedUid)return;const button=form.querySelector('button');button.disabled=true;try{const password=form.elements.password.value;if(cryptoState.active)await api.recoverRegistry(grant.companyId,verifiedUid,password);else{if(password!==form.elements.confirmation.value||!form.elements.ack.checked)throw Error('Confirme a senha e o backup.');await api.activateRegistry(grant.companyId,verifiedUid,password);}form.reset();form.hidden=true;await verify();}catch(e){message('Não foi possível concluir: '+(e.message||'erro'));}finally{button.disabled=false;}};return;}
+  document.querySelector('#mandatoryCrypto').hidden=true;
   let lease=null,localError='';
-  try{await enableOffline(verifiedUid,grant.companyId,user.displayName||"");lease=await unlockOffline();if(ticket!==epoch||user?.uid!==verifiedUid||localStorage.getItem(pending)){await clearOffline();return;}if(lease.scope!==JSON.stringify([verifiedUid,grant.companyId]))throw Error("Escopo local inválido");}catch(e){localError=e?.code||e?.message||'erro local';await clearOffline().catch(()=>{});}
+  try{await enableOffline(verifiedUid,grant.companyId,user.displayName||"",cryptoState.keyId);lease=await unlockOffline();if(ticket!==epoch||user?.uid!==verifiedUid||localStorage.getItem(pending)){await clearOffline();return;}if(lease.scope!==JSON.stringify([verifiedUid,grant.companyId]))throw Error("Escopo local inválido");}catch(e){localError=e?.code||e?.message||'erro local';await clearOffline().catch(()=>{});}
   if(ticket!==epoch||localStorage.getItem(pending))return;
   if(!lease){gate();showAuth("Cofre local indisponível. Tente novamente.");return;}
   try{openPanel(lease,api,localError);if(lease)expiry(lease);}catch(e){gate();showAuth('Falha ao abrir painel: '+(e?.name||'erro'));}

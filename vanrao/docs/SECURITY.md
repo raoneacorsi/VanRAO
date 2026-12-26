@@ -46,3 +46,7 @@ Fundação experimental de criptografia por empresa, isolada da sincronização.
 
 ## v0.11.6 — reforço parcial e homologação pendente
 Validação estrita dos campos dos envelopes, parâmetros PBKDF2 e chaves locais não exportáveis; sessão não abre sem cofre válido e descarta autorização criada durante troca de sessão. Regras reforçam formato do envelope de recuperação, sem ampliar acesso nem alterar photoEpoch. A criptografia remota continua restrita à empresa demo; não inserir dados reais em outras empresas. A autorização offline continua por sete dias; revogação imediata offline não é possível. Chaves persistentes não protegem contra XSS ou acesso ao dispositivo desbloqueado. Regras não autenticam ciphertext; cliente verifica AES-GCM. Antes de liberar: emulador com contas anônima, revogada, outro UID/empresa, alteração de envelope, rollback, gravação de foto sem marcador e marcador sem foto; testes integrados de concorrência, restauração e integridade financeira. Não foi executado emulador nesta entrega.
+
+
+## v0.11.7.0 — candidato de migração obrigatória
+Bloqueio de entrada até chave disponível; criação cifrada e conversão transacional do registro legado; fotos para todas as empresas. Regras propostas rejeitam gravações abertas. NÃO publicar antes de backup verificado, testes de migração e regras no emulador. Dados locais não sincronizados (incluindo histórico operacional e cache GPS) permanecem no cofre local; cobertura remota integral ainda pendente.

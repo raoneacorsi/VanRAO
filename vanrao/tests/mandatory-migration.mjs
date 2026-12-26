@@ -1,0 +1,15 @@
+import assert from 'node:assert/strict';
+import {readFile} from 'node:fs/promises';
+import {createCompanyKey,recoverCompanyKey} from '../public/js/core/company-crypto.js';
+import {encryptedRegistryCodec} from '../public/js/core/remote-crypto.js';
+const source=await readFile(new URL('../public/js/services/firebase.js',import.meta.url),'utf8');
+const body=source.slice(source.indexOf('export async function activateRegistry('),source.indexOf('export async function readRegistry(')).replace('export async function','async function');
+const password='synthetic password 123';
+const original={revision:7,lastOp:crypto.randomUUID(),payload:JSON.stringify({schools:[{id:'fake',name:'Synthetic'}],vehicles:[]})};
+let head=structuredClone(original), fail=false, race=false;const keys=new Map();
+const f={runTransaction:async(_db,fn)=>{let next;await fn({get:async()=>({data:()=>race?{...head,revision:head.revision+1}:head}),set:(_ref,v)=>{next=v;}});if(fail)throw Error('interrupted');head=next;}};
+const activate=new Function('registryRef','rawRegistry','createCompanyKey','recoverCompanyKey','encryptedRegistryCodec','saveRemoteKey',body+';return activateRegistry;')(async()=>({f,db:{},ref:{}}),async()=>structuredClone(head),createCompanyKey,recoverCompanyKey,encryptedRegistryCodec,async(c,u,k,key)=>keys.set(k,key));
+fail=true;await assert.rejects(activate('synthetic-company','fake-uid',password));assert.deepEqual(head,original);
+fail=false;race=true;await assert.rejects(activate('synthetic-company','fake-uid',password));assert.deepEqual(head,original);
+race=false;await activate('synthetic-company','fake-uid',password);assert.equal(head.revision,8);assert(!head.payload.includes('Synthetic'));const key=await recoverCompanyKey('synthetic-company',password,head.keyEnvelope);assert.equal((await encryptedRegistryCodec({key,company:'synthetic-company',uid:'fake-uid',keyId:head.keyEnvelope.keyId}).decode(head)).payload,original.payload);await assert.rejects(activate('synthetic-company','fake-uid',password));
+head={revision:0};await activate('new-company','fake-uid',password);assert.equal(head.revision,1);assert(head.keyEnvelope);console.log('PASS: migration, interruption, concurrent revision, recovery, repeated activation and new account (mock transaction)');

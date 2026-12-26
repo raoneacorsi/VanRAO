@@ -1,0 +1,5 @@
+VanRAO 0.11.7.0 — pacote para homologação, não liberado para dados reais.
+Base: 0.11.6. Sem exclusões de arquivos.
+Antes de publicar: backup local criptografado verificado de cada conta; sincronização sem pendências; testar regras no emulador com contas fictícias. Não publicar regras nem app isoladamente em produção sem janela de migração. As regras propostas aceitam criação cifrada e conversão de registro legado, mas não gravações abertas. Contas antigas poderão ficar bloqueadas até atualização.
+Testes locais executados: mandatory-migration (transação simulada, não Firebase), company-crypto, remote-crypto, security-hardening, photo-cache, photo-sync, backup-recovery e node --check nos módulos alterados. Todos passaram.
+Pendências: regras no emulador, migração real ponta a ponta incluindo fotos, dados locais pendentes, isolamento, restauração e regressão. Histórico operacional e cache GPS continuam locais cifrados. Não há garantia de apagamento de cópias históricas do provedor. Metadados técnicos não são cifrados pelo app.
