@@ -4,3 +4,7 @@ Não ativar em produção antes de homologar as regras no emulador. A migração
 
 ## v0.11.4.1 — revisão após migração
 Reconciliação sob bloqueio local somente quando a revisão remota cifrada e autenticada é exatamente a próxima e o conteúdo decifrado coincide byte a byte com a base local. Operação pendente preservada com nova revisão e ID; conflitos reais continuam bloqueados. Sem alteração das regras. Homologação Firebase e recuperação pendentes.
+
+
+## v0.11.4.2 — diagnóstico
+Diagnóstico manual somente leitura em Segurança: revisões, presença da pendência/base, resultado de leitura autenticada e comparações booleanas. Sem exposição de conteúdo, chaves ou identificadores. Nenhuma alteração na reconciliação ou nas regras. Homologação integrada pendente.
