@@ -159,3 +159,7 @@ Medir duração das etapas existentes sem alterar frequência de consultas, crip
 
 ### v0.11.7.2
 Histórico encerrado imutável, união por ID sem apagar registros; divergência bloqueia. Viagens em andamento, coordenadas/cache GPS e simulação permanecem locais (distância agregada registrada no histórico pode sincronizar). Sem nova coleção ou consulta dedicada. Limite do envelope existente permanece; segmentação futura se necessário. Restauração não apaga histórico encerrado existente. Clientes antigos podem omitir o campo cifrado; atualizar todos antes da homologação. Não há garantia de exclusão/retificação remota de histórico nesta etapa.
+
+
+## v0.11.7.3
+Backups novos vinculados à conta e empresa dentro do conteúdo cifrado; antigos sem origem exigem conferência manual. Restauração exige selecionar a cópia de segurança recém-baixada e bloqueia alteração ou perda de pagamentos e recibos existentes, inclusive arte histórica. Valida vínculos financeiros e tamanho estimado do envelope. Não altera regras Firebase. Homologação real e restauração integrada pendentes; usar somente dados fictícios.

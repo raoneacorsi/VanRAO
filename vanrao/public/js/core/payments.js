@@ -1,6 +1,7 @@
 export const balance=(d,r)=>{let paid=0,discount=0;for(const p of d.payments||[])if(!p.voided)for(const a of p.allocations||[])if(a.id===r.id){paid+=a.paid||0;discount+=a.discount||0;}return {paid,discount,due:r.cancelled?0:Math.max(0,r.cents-paid-discount)};};
 export const credit=(d,g)=>(d.payments||[]).filter(p=>!p.voided&&p.guardianId===g).reduce((n,p)=>n+p.amount-p.allocations.reduce((s,a)=>s+a.paid,0),0);
 export function recordPayment(d,input,id=crypto.randomUUID()){
+ if(d.payments.some(p=>p.id===id))throw Error('Identificador de pagamento já utilizado.');
  const {guardianId,date,method,amount,discount=0,ids=[],useCredit=false}=input;
  if(!d.guardians.some(g=>g.id===guardianId)||!/^\d{4}-\d{2}-\d{2}$/.test(date)||!Number.isFinite(Date.parse(date))||!['Pix','Dinheiro','Transferência','Outros','Crédito','Ajuste'].includes(method)||![amount,discount].every(n=>Number.isSafeInteger(n)&&n>=0)||(!amount&&!discount&&!useCredit))throw Error('Confira os dados do pagamento.');
  const rows=[...new Set(ids)].map(id=>d.monthly.find(r=>r.id===id));if(rows.some(r=>!r||r.cancelled||r.guardianId!==guardianId))throw Error('Mensalidade inválida.');

@@ -135,3 +135,7 @@ Instrumentação de desempenho entregue; homologação no navegador pendente. Si
 
 ### v0.11.7.2
 Sincronização de viagens encerradas implementada; validar dois dispositivos, viagens simultâneas, interrupção offline, fotos e recuperação. Atualizar todos os clientes antes de testar: versões antigas podem omitir o campo de histórico. Migração Marcos, regras definitivas, restauração integrada e segurança continuam pendentes.
+
+
+## v0.11.7.3
+Backups novos vinculados à conta e empresa dentro do conteúdo cifrado; antigos sem origem exigem conferência manual. Restauração exige selecionar a cópia de segurança recém-baixada e bloqueia alteração ou perda de pagamentos e recibos existentes, inclusive arte histórica. Valida vínculos financeiros e tamanho estimado do envelope. Não altera regras Firebase. Homologação real e restauração integrada pendentes; usar somente dados fictícios.

@@ -19,3 +19,7 @@ Exportação local JSON com AES-256-GCM, PBKDF2-SHA256 (600.000 iterações), sa
 
 ### 0.10.5
 Restauração substitui o registro local em uma transação sob bloqueio e preserva metadados de sincronização atuais; conflitos remotos seguem a política existente. Conferir empresa de origem e download da cópia anterior antes de confirmar. Excel não criptografado, sem imagens/mapas, não restaurável. Histórico e lembretes são locais ao navegador, não confirmam download e aparecem na tela de backups. Testar apenas dados fictícios até homologação integrada.
+
+
+## v0.11.7.3
+Backups novos vinculados à conta e empresa dentro do conteúdo cifrado; antigos sem origem exigem conferência manual. Restauração exige selecionar a cópia de segurança recém-baixada e bloqueia alteração ou perda de pagamentos e recibos existentes, inclusive arte histórica. Valida vínculos financeiros e tamanho estimado do envelope. Não altera regras Firebase. Homologação real e restauração integrada pendentes; usar somente dados fictícios.

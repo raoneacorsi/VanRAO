@@ -1,0 +1,6 @@
+import assert from 'node:assert/strict';
+import {prepareSnapshot,validateSnapshot,bindBackup,checkBackupOwner,checkFinancialRestore,COLLECTIONS} from '../public/js/core/backup-format.js';
+import {recordPayment} from '../public/js/core/payments.js';
+const d=Object.fromEntries(COLLECTIONS.map(k=>[k,[]]));d.monthly=[{id:'m',guardianId:'g'}];d.payments=[{id:'p',guardianId:'g',amount:100,allocations:[{id:'m',paid:100,discount:0}]}];d.receipts=[{id:'r',paymentId:'p',amount:100,number:'202612001'}];d.receiptArt={r:{logo:'fixture'}};
+const s=validateSnapshot(bindBackup(prepareSnapshot(d),'demo'));assert.equal(checkBackupOwner(s,'demo'),true);assert.throws(()=>checkBackupOwner(s,'other'));assert.equal(checkBackupOwner(prepareSnapshot(d),'demo'),false);assert.doesNotThrow(()=>checkFinancialRestore(d,s.data));
+for(const mutate of [x=>x.payments=[],x=>x.receipts=[],x=>x.receiptArt={},x=>x.payments[0].allocations.push(x.payments[0].allocations[0]),x=>x.receipts.push({...x.receipts[0],id:'r2'}),x=>x.payments[0].amount=200]){const x=structuredClone(s.data);mutate(x);assert.throws(()=>checkFinancialRestore(d,x));}assert.throws(()=>recordPayment(d,{},'p'),/já utilizado/);console.log('restore-integrity: 11 checks passed');

@@ -375,3 +375,7 @@ Bloqueio de entrada até chave disponível; criação cifrada e conversão trans
 
 ## v0.11.7.2
 Histórico encerrado no snapshot remoto cifrado existente, união por ID e bloqueio de divergências; viagens ativas e cache GPS locais. Restauração preserva histórico encerrado existente. Testes unitários de histórico, merge, fotos, cache, revisão, backup e métricas executados; homologação real pendente.
+
+
+## v0.11.7.3
+Backups novos vinculados à conta e empresa dentro do conteúdo cifrado; antigos sem origem exigem conferência manual. Restauração exige selecionar a cópia de segurança recém-baixada e bloqueia alteração ou perda de pagamentos e recibos existentes, inclusive arte histórica. Valida vínculos financeiros e tamanho estimado do envelope. Não altera regras Firebase. Homologação real e restauração integrada pendentes; usar somente dados fictícios.
