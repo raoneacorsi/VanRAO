@@ -1,0 +1,1 @@
+VanRAO v0.11.5.2 — requer regras correspondentes. Feche ambientes antigos antes de publicar. Testes unitários de cache e sintaxe aprovados; regras e integração não homologadas.

@@ -10,3 +10,11 @@ export function mergePhotoCache(old,keyId,rows){
  }
  return {keyId,docs,cursor};
 }
+
+// Old caches lack a trusted epoch: bootstrap once with a complete read.
+export function photoReadPlan(old,epoch){
+ const remote=epoch??0;
+ if(!Number.isSafeInteger(remote)||remote<0)throw Error('Revisão de imagens inválida.');
+ if(!old||!Number.isSafeInteger(old.epoch)||old.epoch>remote)return 'full';
+ return old.epoch===remote?'skip':'delta';
+}

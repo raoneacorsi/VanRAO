@@ -119,3 +119,6 @@ Sincronização por documento, restrita a demo e conta autorizada, AES-GCM com c
 
 ## v0.11.5.1 — leitura incremental de imagens
 Primeira leitura integral inclui documentos legados; depois consulta por updatedAt de servidor, com fronteira inclusiva para não perder empates. Cache de envelopes no cofre local, sem novo listener. Regras exigem updatedAt em toda gravação nova; versões antigas não podem gravar fotos. Publicar regras antes do patch. Diagnóstico conta documentos retornados e gravações confirmadas, não faturamento (consulta vazia, regras e transações também podem custar leituras). Conflitos continuam bloqueados; resolução manual pendente. Backup exclui metadados internos de sincronização. Homologação integrada e restauração pendentes; somente demo.
+
+## v0.11.5.2
+Marcador photoEpoch no registro principal, atualizado atomicamente com cada imagem; cache legado faz leitura integral uma vez. Sem alteração do marcador, não consulta a coleção. Regras exigem atualização conjunta. Homologação Firebase pendente.
