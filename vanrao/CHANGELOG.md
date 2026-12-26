@@ -1,3 +1,8 @@
+## v0.9.4.5
+- Consumo estimado por litros abastecidos e distância.
+- Programação de revisão no registro de despesa, sem classificação preventiva/corretiva.
+- Ajustes de apresentação de componentes e vencimentos.
+
 ## v0.9.4.4
 - Monitoramento opcional de componentes, vínculo de revisão recorrente e bloqueio de cadastro duplicado.
 - Documentos clicáveis e revisão dos indicadores de frota.
