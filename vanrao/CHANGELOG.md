@@ -286,3 +286,8 @@ Odômetro em diálogo exclusivo com histórico; pneus por posição, rodízio, s
 
 ## v0.9.6.1
 - Corrige aditivos importados, odômetro, histórico de pneus, gráficos de despesas e identificação de vans inativas.
+
+## v0.9.6.2
+- Cadastros em seções, ordenação visual ativos/inativos.
+- Término opcional de contrato por competência; preserva pagamentos e histórico.
+- Controle visual de pneus com posições confirmadas e odômetro histórico.

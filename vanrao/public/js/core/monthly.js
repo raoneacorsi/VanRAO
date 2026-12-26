@@ -3,7 +3,7 @@ export function planMonthly(data,month,now=new Date()){
  if(!/^\d{4}-(0[1-9]|1[0-2])$/.test(month)||month<competence(now))throw Error('Gere cobranças somente para o mês atual ou futuro.');
  const [y,m]=month.split('-').map(Number),last=new Date(y,m,0).getDate(),end=`${month}-${last}`;
  const existing=new Set((data.monthly||[]).map(x=>x.id));
- return data.students.filter(s=>s.active&&!s.deleted&&s.start&&s.start<=end&&!existing.has(`${month}:${s.id}`)).map(s=>{
+ return data.students.filter(s=>s.active&&!s.deleted&&s.start&&s.start<=end&&(!s.contractEnd||month<=s.contractEnd.slice(0,7))&&!existing.has(`${month}:${s.id}`)).map(s=>{
  const g=data.guardians.find(x=>x.id===s.guardian&&x.active&&!x.deleted);if(!g)throw Error('Responsável inválido: '+s.name);
  if(!Number.isSafeInteger(s.cents)||s.cents<0||!Number.isInteger(s.due)||s.due<1||s.due>31)throw Error('Confira valor e vencimento: '+s.name);
  const cents=s.free?0:s.cents;return {id:`${month}:${s.id}`,month,studentId:s.id,studentName:s.name,guardianId:g.id,guardianName:g.name,cents,due:`${month}-${String(Math.min(s.due,last)).padStart(2,'0')}`,status:cents===0?'exempt':'open',createdAt:now.toISOString()};});
@@ -28,3 +28,5 @@ export function updateFutureCharges(data,old,next,month=competence(),approved=fa
  }
  for(const {r,cents,due} of changes){if(r.cents===cents&&r.due===due)continue;(r.events??=[]).push({action:'student-update',previous:r.cents,previousDue:r.due,at:new Date().toISOString()});r.cents=cents;r.due=due;r.status=cents?'open':'exempt';}
 }
+
+export function enforceContracts(data,month=competence()){let changed=0;for(const s of data.students){if(s.deleted)continue;const end=s.contractEnd?.slice(0,7)||"9999-12";if(s.active&&month>end){s.active=false;s.rev=(s.rev||0)+1;changed++;}for(const r of data.monthly){if(r.studentId!==s.id)continue;if(r.month<=end){if(s.active&&r.cancelled&&r.month>=month&&r.events?.at(-1)?.action==='contract-end'){r.cancelled=false;r.events.push({action:'contract-renewal',at:new Date().toISOString()});changed++;}continue;}if(r.cancelled)continue;const paid=data.payments.some(p=>!p.voided&&(p.allocations||[]).some(a=>a.id===r.id));if(paid)continue;r.cancelled=true;(r.events??=[]).push({action:'contract-end',at:new Date().toISOString()});changed++;}}return changed;}

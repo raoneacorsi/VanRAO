@@ -20,3 +20,6 @@ Geração antecipada explícita para competências futuras, sem duplicar identif
 
 ## v0.9.3
 Odômetro em diálogo exclusivo com histórico; pneus por posição, rodízio, sulco, recapagem, retirada e despesas vinculadas ou criadas atomicamente. Dados no registro existente; homologação móvel e segurança remota pendentes.
+
+### Contratos de alunos (v0.9.6.2)
+Término opcional; último mês inclusive. Após o mês final, inativar no processamento mensal local. Cancelar cobranças posteriores sem pagamentos vinculados; preservar as demais para conferência. Renovação permite reativação.
