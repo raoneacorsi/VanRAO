@@ -1,3 +1,6 @@
+## 0.9.4.3
+- Manutenção na própria aba, modais compartilhados, histórico clicável e odômetro compacto.
+
 # v0.9.4.2
 - Revisões com campos condicionais e recorrência; reprogramação por componente substituído.
 - Modais e botões de manutenção padronizados; Frota no rodapé e Rotas e navegação no menu Mais.
