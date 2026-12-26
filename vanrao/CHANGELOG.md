@@ -1,3 +1,7 @@
+## v0.9.4.4
+- Monitoramento opcional de componentes, vínculo de revisão recorrente e bloqueio de cadastro duplicado.
+- Documentos clicáveis e revisão dos indicadores de frota.
+
 ## 0.9.4.3
 - Manutenção na própria aba, modais compartilhados, histórico clicável e odômetro compacto.
 
