@@ -323,3 +323,8 @@ Restauração local com prévia, cópia de segurança anterior e confirmação; 
 
 ## 0.11.1
 - Adaptador experimental de transporte criptografado, isolado da sincronização ativa; testes locais.
+
+## 0.11.4 — integração experimental da criptografia de cadastros
+- Ativação manual restrita a demo; migração transacional do documento existente, chave recuperável e persistência local não exportável.
+- Regras propostas bloqueiam retorno ao formato antigo; publicar e testar em emulador antes de ativar.
+- Fotos e histórico local ainda não sincronizados; homologação integrada pendente.
