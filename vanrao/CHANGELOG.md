@@ -1,3 +1,7 @@
+# v0.11.0.1
+- Importador Drivvo: campos de pneus exclusivos da categoria, grupos recolhidos, busca e diagnóstico de pendências antes da gravação.
+- Sem alterações na criptografia ou Firebase.
+
 # v0.10.0
 - Fundação de backup local: contrato versionado em memória e inventário somente leitura.
 - Exportação, criptografia portátil e restauração ainda indisponíveis.
