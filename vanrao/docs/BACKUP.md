@@ -16,3 +16,6 @@ Nesta versão somente inventário e contrato em memória; não há geração, do
 
 ## v0.10.1
 Exportação local JSON com AES-256-GCM, PBKDF2-SHA256 (600.000 iterações), salt e IV aleatórios, senha exclusiva mínima de 12 caracteres não persistida. Cabeçalho autenticado. Restauração permanece pendente. Configurações em menu vertical; diagnóstico separado.
+
+### 0.10.5
+Restauração substitui o registro local em uma transação sob bloqueio e preserva metadados de sincronização atuais; conflitos remotos seguem a política existente. Conferir empresa de origem e download da cópia anterior antes de confirmar. Excel não criptografado, sem imagens/mapas, não restaurável. Histórico e lembretes são locais ao navegador, não confirmam download e aparecem na tela de backups. Testar apenas dados fictícios até homologação integrada.

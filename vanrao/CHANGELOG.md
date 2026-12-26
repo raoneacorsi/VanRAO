@@ -310,3 +310,6 @@ Rodízio gráfico com trocas sequenciais e valor opcional; consumo por odômetro
 
 ## v0.10.1
 Exportação local JSON com AES-256-GCM, PBKDF2-SHA256 (600.000 iterações), salt e IV aleatórios, senha exclusiva mínima de 12 caracteres não persistida. Cabeçalho autenticado. Restauração permanece pendente. Configurações em menu vertical; diagnóstico separado.
+
+## 0.10.5
+Restauração local com prévia, cópia de segurança anterior e confirmação; exportação XLSX local; histórico e lembretes na tela de backups. Homologação em dispositivos pendente.
