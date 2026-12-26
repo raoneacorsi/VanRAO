@@ -298,3 +298,6 @@ Odômetro em diálogo exclusivo com histórico; pneus por posição, rodízio, s
 - Cadastros em seções, ordenação visual ativos/inativos.
 - Término opcional de contrato por competência; preserva pagamentos e histórico.
 - Controle visual de pneus com posições confirmadas e odômetro histórico.
+
+## v0.9.6.5
+Rodízio gráfico com trocas sequenciais e valor opcional; consumo por odômetros de abastecimentos no período, excluindo litros do primeiro; indicadores veiculares e gráficos; expansão mensal e cabeçalhos compactos. Validar rodízio por toque e arraste, histórico e consumo com dados fictícios.

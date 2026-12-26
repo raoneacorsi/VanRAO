@@ -29,3 +29,6 @@ Registros importados seguem as mesmas regras dos manuais; origem serve à rastre
 
 ### Pneus e alertas
 Instalação reinicia a distância; rodízio troca posições preservando distância; outros não alteram distância. Alertas ativos a 30 dias ou 1000 km, sem duplicar componente vinculado a revisão.
+
+## v0.9.6.5
+Rodízio gráfico com trocas sequenciais e valor opcional; consumo por odômetros de abastecimentos no período, excluindo litros do primeiro; indicadores veiculares e gráficos; expansão mensal e cabeçalhos compactos. Validar rodízio por toque e arraste, histórico e consumo com dados fictícios.
