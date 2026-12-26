@@ -105,3 +105,6 @@ Diagnóstico manual somente leitura em Segurança: revisões, presença da pend�
 
 ### v0.11.4.3
 Comparação de envelope independente da ordem dos campos; diagnóstico de código de falha de sincronização em memória. Sem alteração das regras. Homologação Firebase pendente.
+
+## v0.11.4.5
+Resolução manual experimental de edições concorrentes de escolas/responsáveis, com revalidação da base e indicador amarelo. Exclusões, alterações financeiras e demais módulos continuam bloqueados. Homologação pendente.

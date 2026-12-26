@@ -1,0 +1,1 @@
+Arquivos alterados: VERSION, CHANGELOG.md, docs/DECISIONS.md, docs/ROADMAP.md, public/sw.js, public/js/config.js, public/js/app.js, public/js/core/registry.js, public/js/core/registry-merge.js, public/css/tokens.css, tests/registry-merge.mjs. Sem exclusões.

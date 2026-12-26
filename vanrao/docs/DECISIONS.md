@@ -129,3 +129,6 @@ Comparação de envelope independente da ordem dos campos; diagnóstico de códi
 
 ### v0.11.4.4
 Mesclagem automática limitada a escolas e responsáveis sem exclusões/inativações concorrentes ou alterações nas demais coleções. Resolução manual e validação integrada pendentes.
+
+## v0.11.4.5
+Resolução manual experimental de edições concorrentes de escolas/responsáveis, com revalidação da base e indicador amarelo. Exclusões, alterações financeiras e demais módulos continuam bloqueados. Homologação pendente.
