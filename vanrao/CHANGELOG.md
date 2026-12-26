@@ -1,3 +1,8 @@
+## 0.9.2
+- Frota: lista compacta e tela individual, sem sobreposição.
+- Despesas: veículo padrão, Diesel S10 e seleção de postos existentes.
+- Manutenção: despesas vinculadas exibidas diretamente, classificação preventiva/corretiva e oficina; lembretes existentes preservados.
+
 ## 0.9.0
 - Frota organizada por veículo e sete abas; reutiliza despesas, abastecimentos, manutenção e indicadores existentes. Pneus ainda sem cadastro.
 - Saudação pelo nome autenticado, inclusive na autorização offline renovada; remoção dos avisos demonstrativos gerais.
