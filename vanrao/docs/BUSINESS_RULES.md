@@ -26,3 +26,6 @@ Término opcional; último mês inclusive. Após o mês final, inativar no proce
 
 ### Importação e exclusão de frota
 Registros importados seguem as mesmas regras dos manuais; origem serve à rastreabilidade. Conflitos cronológicos são informados e não importados. Veículos com histórico ou vínculos não podem ser excluídos; inativar é preferível.
+
+### Pneus e alertas
+Instalação reinicia a distância; rodízio troca posições preservando distância; outros não alteram distância. Alertas ativos a 30 dias ou 1000 km, sem duplicar componente vinculado a revisão.

@@ -1,3 +1,7 @@
+# v0.9.6.4
+- Pneus: instalação, rodízio por pares e outros; classificação explícita na importação.
+- Alertas de documentos, revisões e componentes (30 dias / 1000 km).
+
 ## v0.9.6.3
 - Remove botão de irmão; validação cronológica de odômetro; exclusão protegida de veículo sem vínculos; leitura de posições de pneus.
 
