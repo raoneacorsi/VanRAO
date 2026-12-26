@@ -80,3 +80,6 @@ Recibos numerados por mês de emissão, sequência local (unicidade entre dispos
 
 ### v0.9.1
 Grade da frota, fotos locais, filtro de despesas, abastecimento integrado e consulta inicial de quilometragem. Homologar no celular; ampliar histórico manual e indicadores em etapas posteriores.
+
+## v0.9.3
+Odômetro em diálogo exclusivo com histórico; pneus por posição, rodízio, sulco, recapagem, retirada e despesas vinculadas ou criadas atomicamente. Dados no registro existente; homologação móvel e segurança remota pendentes.

@@ -247,3 +247,6 @@ Recibos numerados por mês de emissão, sequência local (unicidade entre dispos
 - Despesas: filtro por categoria e competência, total pago separado de previsões.
 - Abastecimento: acesso direto ao lançamento financeiro, combustível, posto e preço por litro.
 - Quilometragem: registros de despesas e distância GPS agregada por período; histórico manual dedicado ainda pendente.
+
+## v0.9.3
+Odômetro em diálogo exclusivo com histórico; pneus por posição, rodízio, sulco, recapagem, retirada e despesas vinculadas ou criadas atomicamente. Dados no registro existente; homologação móvel e segurança remota pendentes.

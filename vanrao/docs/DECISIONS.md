@@ -107,3 +107,6 @@ Recibos numerados por mês de emissão, sequência local (unicidade entre dispos
 
 ## v0.9.0
 Abas por veículo reutilizam registros existentes, sem duplicar lançamentos. Nome da conta na autorização local cifrada, sem envio adicional. Remoção de avisos demonstrativos não autoriza dados reais. Assinatura JPEG preservada em área exclusiva; GPS offline permanece pendente.
+
+## v0.9.3
+Odômetro em diálogo exclusivo com histórico; pneus por posição, rodízio, sulco, recapagem, retirada e despesas vinculadas ou criadas atomicamente. Dados no registro existente; homologação móvel e segurança remota pendentes.
