@@ -1,3 +1,8 @@
+# v0.9.4.2
+- Revisões com campos condicionais e recorrência; reprogramação por componente substituído.
+- Modais e botões de manutenção padronizados; Frota no rodapé e Rotas e navegação no menu Mais.
+- Sem despesas previstas.
+
 ## v0.9.4
 - Pneus: formulário financeiro compartilhado e diagrama de quilometragem.
 - Documentação por veículo, renovações, pagamentos vinculados e alertas.
