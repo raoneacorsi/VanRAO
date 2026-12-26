@@ -153,3 +153,6 @@ Medição local sem gravações adicionais, tamanho bruto por grupo e estimativa
 
 ## v0.12.2 — Conciliação de mensalidades
 Conciliação de novas mensalidades intactas por ID aluno/competência; diferenças somente de createdAt preservam a versão remota. Alterações em cobranças existentes, pagamentos, recibos e outros conflitos protegidos permanecem bloqueadas. GZIP quando reduz o conteúdo preparado, inclusive registros pequenos; leitura legada mantida. Sem alteração de regras. Testes integrados e recuperação real pendentes. Refatoração geral permanece no roadmap.
+
+## v0.12.2.1 — Diagnóstico de conflitos
+Comparação local de base, estado atual e remoto por módulo, contagens e nomes de campos permitidos, sem valores ou IDs. Indicador de conflito protegido abre Segurança. Não altera dados, regras ou política de conciliação. Recuperação real pendente.
