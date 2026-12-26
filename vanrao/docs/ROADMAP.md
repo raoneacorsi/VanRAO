@@ -156,3 +156,7 @@ Conciliação de novas mensalidades intactas por ID aluno/competência; diferen�
 
 ## v0.12.2.1 — Diagnóstico de conflitos
 Comparação local de base, estado atual e remoto por módulo, contagens e nomes de campos permitidos, sem valores ou IDs. Indicador de conflito protegido abre Segurança. Não altera dados, regras ou política de conciliação. Recuperação real pendente.
+
+
+## v0.12.2.2 — Recuperação explícita de conflito
+Descarte local mediante backup criptografado atual conferido, confirmação textual e revisão remota estável. Imagens baixadas sem gravação remota. Caches locais descartados; viagem ativa bloqueia operação. Conciliação automática existente mantida; resolução financeira complexa e homologação em navegador pendentes.
