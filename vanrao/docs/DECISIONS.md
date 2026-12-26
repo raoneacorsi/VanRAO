@@ -146,3 +146,6 @@ Primeira leitura integral inclui documentos legados; depois consulta por updated
 
 ## v0.11.5.2
 Marcador photoEpoch no registro principal, atualizado atomicamente com cada imagem; cache legado faz leitura integral uma vez. Sem alteração do marcador, não consulta a coleção. Regras exigem atualização conjunta. Homologação Firebase pendente.
+
+## v0.11.6
+Manter escopo demo e regras de acesso atuais; não ampliar criptografia a outras empresas antes da homologação. Preservar cache incremental e prazo offline.

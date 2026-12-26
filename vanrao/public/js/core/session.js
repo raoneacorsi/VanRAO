@@ -16,9 +16,10 @@ export async function startSession({unlock,lock,resume=()=>{}}) {
   const ticket=++epoch;if(!activeLease)gate();
   if(!user){gate();await clearOffline().catch(()=>{});if(ticket===epoch)showAuth('Entre com sua conta Google.');return;}
   retry.hidden=true;message('Verificando autorização…');
+  const verifiedUid=user.uid;
   let grant,company;
   for(let attempt=0;attempt<4;attempt++){
-   try{({grant,company}=await api.readAccess(user.uid));break;}catch(e){
+   try{({grant,company}=await api.readAccess(verifiedUid));break;}catch(e){
     if(ticket!==epoch)return;
     const denied=['permission-denied','unauthenticated'].includes(e?.code);
     if(denied||attempt===3){if(denied)await clearOffline().catch(()=>{});if(ticket===epoch){gate();retry.hidden=false;showAuth('Falha na autorização Firebase: '+(e?.code||e?.name||'erro'));}return;}
@@ -28,8 +29,9 @@ export async function startSession({unlock,lock,resume=()=>{}}) {
   if(ticket!==epoch)return;
   if(!allowed(user,grant,company)){await clearOffline().catch(()=>{});if(ticket===epoch){gate();retry.hidden=false;showAuth('Aguardando liberação pelo administrador.');}return;}
   let lease=null,localError='';
-  try{await enableOffline(user.uid,grant.companyId,user.displayName||"");lease=await unlockOffline();}catch(e){localError=e?.code||e?.message||'erro local';await clearOffline().catch(()=>{});}
+  try{await enableOffline(verifiedUid,grant.companyId,user.displayName||"");lease=await unlockOffline();if(ticket!==epoch||user?.uid!==verifiedUid||localStorage.getItem(pending)){await clearOffline();return;}if(lease.scope!==JSON.stringify([verifiedUid,grant.companyId]))throw Error("Escopo local inválido");}catch(e){localError=e?.code||e?.message||'erro local';await clearOffline().catch(()=>{});}
   if(ticket!==epoch||localStorage.getItem(pending))return;
+  if(!lease){gate();showAuth("Cofre local indisponível. Tente novamente.");return;}
   try{openPanel(lease,api,localError);if(lease)expiry(lease);}catch(e){gate();showAuth('Falha ao abrir painel: '+(e?.name||'erro'));}
  }
  async function verify(){

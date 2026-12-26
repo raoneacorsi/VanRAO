@@ -43,3 +43,6 @@ v0.9.1: fotos dos veículos em `vehiclePhotos` no cofre local AES-GCM, excluída
 
 ## v0.11.0
 Fundação experimental de criptografia por empresa, isolada da sincronização. Ver COMPANY_CRYPTO.md. Sem mudança de regras ou dados remotos.
+
+## v0.11.6 — reforço parcial e homologação pendente
+Validação estrita dos campos dos envelopes, parâmetros PBKDF2 e chaves locais não exportáveis; sessão não abre sem cofre válido e descarta autorização criada durante troca de sessão. Regras reforçam formato do envelope de recuperação, sem ampliar acesso nem alterar photoEpoch. A criptografia remota continua restrita à empresa demo; não inserir dados reais em outras empresas. A autorização offline continua por sete dias; revogação imediata offline não é possível. Chaves persistentes não protegem contra XSS ou acesso ao dispositivo desbloqueado. Regras não autenticam ciphertext; cliente verifica AES-GCM. Antes de liberar: emulador com contas anônima, revogada, outro UID/empresa, alteração de envelope, rollback, gravação de foto sem marcador e marcador sem foto; testes integrados de concorrência, restauração e integridade financeira. Não foi executado emulador nesta entrega.

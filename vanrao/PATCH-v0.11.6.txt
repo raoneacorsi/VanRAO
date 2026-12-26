@@ -1,0 +1,1 @@
+v0.11.6 — patch incremental; sem exclusões. Regras propostas precisam de emulador antes de publicação.

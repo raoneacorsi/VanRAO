@@ -1,0 +1,11 @@
+import assert from 'node:assert/strict';
+import {createCompanyKey,recoverCompanyKey,encryptCompanyRecord,decryptCompanyRecord} from '../public/js/core/company-crypto.js';
+import {validKey} from '../public/js/core/vault.js';
+const p='synthetic password 123', {key,envelope}=await createCompanyKey('demo',p);
+assert(validKey(key));assert(!validKey(await crypto.subtle.generateKey({name:'AES-GCM',length:256},true,['encrypt','decrypt'])));
+await assert.rejects(recoverCompanyKey('demo',p,{...envelope,extra:'unexpected'}));
+await assert.rejects(recoverCompanyKey('demo',p,{...envelope,iterations:1}));
+const args=['demo',envelope.keyId,'registryDemo/test',1];const e=await encryptCompanyRecord(key,...args,{synthetic:true});
+await assert.rejects(decryptCompanyRecord(key,...args,{...e,extra:true}));
+assert.deepEqual(await decryptCompanyRecord(key,...args,e),{synthetic:true});
+console.log('PASS: 6 security hardening checks');
