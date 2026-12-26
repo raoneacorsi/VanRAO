@@ -394,3 +394,6 @@ Compactação gzip antes de AES-GCM para snapshots grandes; envelope externo e r
 
 ## v0.11.7.3.2 — diagnóstico de capacidade
 Medição local sem gravações adicionais, tamanho bruto por grupo e estimativa de envelope. Armazenamento remoto permanece monolítico; migração modular e regras exigem homologação isolada antes de publicação. Contadores de imagens existentes não equivalem ao faturamento total.
+
+## v0.12.2 — Conciliação de mensalidades
+Conciliação de novas mensalidades intactas por ID aluno/competência; diferenças somente de createdAt preservam a versão remota. Alterações em cobranças existentes, pagamentos, recibos e outros conflitos protegidos permanecem bloqueadas. GZIP quando reduz o conteúdo preparado, inclusive registros pequenos; leitura legada mantida. Sem alteração de regras. Testes integrados e recuperação real pendentes. Refatoração geral permanece no roadmap.

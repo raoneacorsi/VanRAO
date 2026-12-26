@@ -177,3 +177,6 @@ Medição local sem gravações adicionais, tamanho bruto por grupo e estimativa
 
 ## v0.12.1 — CPF opcional
 CPF do responsável não é requisito de cadastro ou recebimento; validar e impedir duplicidade quando informado. Recibos novos omitem CPF ausente; sem migração ou alteração de regras Firebase.
+
+## v0.12.2 — Conciliação de mensalidades
+Conciliação de novas mensalidades intactas por ID aluno/competência; diferenças somente de createdAt preservam a versão remota. Alterações em cobranças existentes, pagamentos, recibos e outros conflitos protegidos permanecem bloqueadas. GZIP quando reduz o conteúdo preparado, inclusive registros pequenos; leitura legada mantida. Sem alteração de regras. Testes integrados e recuperação real pendentes. Refatoração geral permanece no roadmap.

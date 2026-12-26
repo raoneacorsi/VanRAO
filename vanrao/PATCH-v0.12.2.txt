@@ -1,0 +1,1 @@
+Arquivos alterados: VERSION, CHANGELOG.md, docs/{ROADMAP,DECISIONS,SYNC,BUSINESS_RULES}.md, public/sw.js, public/js/config.js, public/js/core/{registry-merge,remote-crypto}.js, tests/concurrent-monthly.mjs. Nenhuma exclusão.

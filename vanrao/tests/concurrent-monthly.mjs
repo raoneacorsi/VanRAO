@@ -1,0 +1,17 @@
+import assert from 'node:assert/strict';
+import {mergeRegistry} from '../public/js/core/registry-merge.js';
+import {planMonthly} from '../public/js/core/monthly.js';
+const base=Object.fromEntries('schools guardians students turns monthly payments receipts expenses issuers vehicles maintenance routes'.split(' ').map(k=>[k,[]]));
+base.schools=[{id:'s'}];base.guardians=[{id:'g',name:'Teste',active:true}];base.turns=[{id:'t',name:'Manhã'}];base.students=['a','b'].map(id=>({id,name:id,school:'s',guardian:'g',turn:'t',active:true,start:'2026-01-01',cents:10000,due:10}));
+const l=structuredClone(base),r=structuredClone(base);l.monthly=planMonthly(l,'2027-02',new Date('2026-12-26T12:00:00Z'));r.monthly=planMonthly(r,'2027-02',new Date('2026-12-26T13:00:00Z'));
+const merge=()=>mergeRegistry(...[base,l,r].map(JSON.stringify));
+assert.deepEqual(merge().monthly,r.monthly);
+const all=structuredClone(r.monthly);r.monthly=[all[1]];l.monthly=[l.monthly[0]];assert.equal(merge().monthly.length,2);
+r.monthly=all;r.monthly[0].cents++;assert.equal(merge(),null);r.monthly[0].cents--;
+r.payments.push({id:'p'});assert.equal(merge(),null);r.payments=[];
+l.monthly[0].events=[];assert.equal(merge(),null);delete l.monthly[0].events;
+l.monthly.push(l.monthly[0]);assert.equal(merge(),null);l.monthly.pop();
+base.monthly=[structuredClone(all[0])];assert.equal(merge(),null);
+console.log('7 concurrent monthly checks passed');
+import {packRegistry,unpackRegistry} from '../public/js/core/remote-crypto.js';
+const payload=JSON.stringify({rows:Array.from({length:100},()=>({name:'Fictício',amount:1234}))});const packed=await packRegistry('test',payload);assert.equal(packed.encoding,'gzip-base64-v1');assert.equal(await unpackRegistry(packed),payload);assert.equal(await unpackRegistry({id:'test',payload}),payload);console.log('3 compression checks passed');

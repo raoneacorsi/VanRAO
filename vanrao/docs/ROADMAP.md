@@ -150,3 +150,6 @@ Medição local sem gravações adicionais, tamanho bruto por grupo e estimativa
 
 ## v0.12 — Refatoração e consolidação
 0.12.0 triagem e baseline; 0.12.1 CPF opcional (ajuste pontual); refatoração e investigação de falhas ainda pendentes; 0.12.2 padronização e documentação; 0.12.3 arquitetura Firebase; 0.12.4 armazenamento modular cifrado; 0.12.5 migração controlada; 0.12.6 regressão. GPS offline, auditoria de segurança e homologação final continuam obrigatórios antes de v1.0. Ver CODE_AUDIT.md. Nenhuma migração ou alteração de regras em 0.12.0.
+
+## v0.12.2 — Conciliação de mensalidades
+Conciliação de novas mensalidades intactas por ID aluno/competência; diferenças somente de createdAt preservam a versão remota. Alterações em cobranças existentes, pagamentos, recibos e outros conflitos protegidos permanecem bloqueadas. GZIP quando reduz o conteúdo preparado, inclusive registros pequenos; leitura legada mantida. Sem alteração de regras. Testes integrados e recuperação real pendentes. Refatoração geral permanece no roadmap.
