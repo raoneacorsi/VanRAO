@@ -1,3 +1,9 @@
+# Instruções vigentes — v0.12.2.4
+- Desenvolvimento local na branch desenvolvimento/v1.0; main e produção preservadas.
+- Ambiente de testes exclusivo demo-vanrao, dados fictícios, rede externa bloqueada nos testes de navegador.
+- Executar npm test antes de propor publicação. Publicação exige autorização expressa.
+- Roadmap vigente no início de docs/ROADMAP.md; políticas abaixo conservam decisões históricas.
+
 # Instruções permanentes
 - Antes de editar, ler README, requisitos, roadmap, decisões e documentos do módulo afetado.
 - Implementar somente o escopo autorizado; não remover funcionalidades, refatorar indiscriminadamente ou publicar sem autorização.

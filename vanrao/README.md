@@ -1,3 +1,14 @@
+# VanRAO — v0.12.2.4 (desenvolvimento)
+
+PWA de transporte escolar, versão operacional preservada em main (0.12.2.3). Aplicação estática em public; Firebase Auth/Firestore, IndexedDB e Web Crypto.
+
+## Testes no Windows
+Instale Node 22, Java 21 e Firebase CLI 15.37.0 se ausentes. Na pasta vanrao execute `npm ci`, `npx playwright install chromium`, `npm test`. `npm run test:unit`, `npm run test:browser`, `npm run test:rules` executam suítes separadas. `npm run emulators` inicia Auth/Firestore local em demo-vanrao. Não abrir produção para testar. Consulte docs/TEST_PLAN.md.
+
+Registro desta etapa: [CONSOLIDATION-v0.12.2.4.md](docs/CONSOLIDATION-v0.12.2.4.md).
+
+## Histórico
+
 # VanRAO — v0.1.1
 Sistema privado para Marcos, inicialmente um operador com múltiplas vans. Fundação demonstrativa; nenhum serviço remoto provisionado.
 

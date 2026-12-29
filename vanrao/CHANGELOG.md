@@ -1,3 +1,7 @@
+# v0.12.2.4 — Consolidação técnica
+- Ambiente local de testes, projeto fictício demo-vanrao, documentação e publicação manual condicionada a testes.
+- Defeitos funcionais conhecidos preservados para correção posterior.
+
 # v0.12.1
 - CPF opcional para responsáveis, inclusive aluno responsável por si; validação e unicidade quando informado. Pagamento e recibo sem CPF; snapshots anteriores preservados. Refatoração geral pendente.
 

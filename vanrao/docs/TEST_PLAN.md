@@ -1,3 +1,13 @@
+# Plano vigente — v0.12.2.4
+
+Na pasta vanrao: npm ci; npx playwright install chromium; npm test. Suítes unitária, navegador e emulador podem ser iniciadas separadamente conforme README. Cada script é executado em processo próprio com timeout. Testes de navegador em contexto isolado, HTTP local e bloqueio de rede externa; regras usam demo-vanrao e endereços loopback. As minutas históricas abaixo permanecem como requisitos de homologação.
+
+Defeitos conhecidos P01, P03 e P17 têm reproduções explícitas em known-defects.mjs; sua aprovação confirma a reprodução, não a correção. Os testes de sessão e frota devem manter as verificações históricas com fixtures atualizadas. A prévia histórica não comprova homologação da PWA autenticada, GPS real, modo tablet ou restauração.
+
+Registro de execução: [CONSOLIDATION-v0.12.2.4.md](CONSOLIDATION-v0.12.2.4.md).
+
+## Histórico de cenários
+
 # Plano de testes
 Todos os cenários estão pendentes; nenhuma execução nesta revisão.
 | ID | Cenário | Resultado esperado |

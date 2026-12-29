@@ -1,0 +1,34 @@
+import assert from 'node:assert/strict';
+import {createCompanyKey} from '../../public/js/core/company-crypto.js';
+import {encryptedRegistryCodec} from '../../public/js/core/remote-crypto.js';
+const host=process.env.FIRESTORE_EMULATOR_HOST;
+assert.equal(host,'127.0.0.1:8085');
+assert.equal(process.env.GCLOUD_PROJECT,'demo-vanrao');
+const base=`http://${host}/v1/projects/demo-vanrao/databases/(default)/documents`;
+const token=uid=>[Buffer.from(JSON.stringify({alg:'none',typ:'JWT'})).toString('base64url'),Buffer.from(JSON.stringify({sub:uid,user_id:uid,aud:'demo-vanrao',iss:'https://securetoken.google.com/demo-vanrao',iat:Math.floor(Date.now()/1000),exp:Math.floor(Date.now()/1000)+3600,email_verified:true,firebase:{sign_in_provider:'google.com'}})).toString('base64url'),''].join('.');
+async function request(path,method='GET',auth,fields){return fetch(`${base}/${path}`,{method,headers:{...(auth?{Authorization:'Bearer '+auth}:{}),'Content-Type':'application/json'},...(fields?{body:JSON.stringify({fields})}:{})});}
+const yes={booleanValue:true},no={booleanValue:false},str=stringValue=>({stringValue});
+for(const [path,fields] of [['companies/test-a',{active:yes}],['companies/test-b',{active:yes}],['access/test-user',{active:yes,companyId:str('test-a')}],['access/revoked',{active:no,companyId:str('test-a')}]] )assert.equal((await request(path,'PATCH','owner',fields)).status,200);
+assert.equal((await request('access/test-user')).status,403);
+assert.equal((await request('access/test-user','GET',token('test-user'))).status,200);
+assert.equal((await request('companies/test-a','GET',token('test-user'))).status,200);
+assert.equal((await request('companies/test-b','GET',token('test-user'))).status,403);
+assert.equal((await request('companies/test-a','GET',token('revoked'))).status,403);
+assert.equal((await request('access/revoked','GET',token('test-user'))).status,403);
+assert.equal((await request('companies/test-a/registryDemo/test-user','PATCH',token('test-user'),{payload:str('plaintext')})).status,403);
+console.log('7 casos de regras: acesso anônimo, próprio, cruzado, revogado e gravação aberta.');
+
+const {key,envelope}=await createCompanyKey('test-a','synthetic-recovery-phrase-2026');
+const codec=encryptedRegistryCodec({key,company:'test-a',uid:'test-user',keyId:envelope.keyId});
+const op={id:crypto.randomUUID(),base:0,payload:JSON.stringify({schools:[],students:[]})};
+const encoded=await codec.encode(op);
+const integer=n=>({integerValue:String(n)});
+const map=obj=>({mapValue:{fields:Object.fromEntries(Object.entries(obj).map(([k,v])=>[k,typeof v==='number'?integer(v):str(v)]))}});
+const fields={revision:integer(1),lastOp:str(op.id),payload:str(encoded.payload),keyEnvelope:map(envelope)};
+const registry='companies/test-a/registryDemo/test-user';
+assert.equal((await request(registry,'PATCH',token('test-user'),fields)).status,200);
+assert.equal((await request(registry,'GET',token('test-user'))).status,200);
+assert.equal((await request('companies/test-a/registryDemo/other-user','GET',token('test-user'))).status,403);
+assert.equal((await request(registry,'PATCH',token('test-user'),{...fields,revision:integer(3)})).status,403);
+assert.equal((await request(registry,'PATCH',token('test-user'),{...fields,photoEpoch:integer(1),photoLast:str('0'.repeat(64))})).status,403);
+console.log('5 casos adicionais: envelope criptografado legítimo, isolamento por UID, salto de revisão e marcador de foto sem foto.');

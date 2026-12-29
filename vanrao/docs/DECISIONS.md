@@ -1,3 +1,12 @@
+# Decisões vigentes — v0.12.2.4
+
+- D21: branch local desenvolvimento/v1.0; main v0.12.2.3 preservada.
+- D22: Node 22, Playwright e emuladores Auth/Firestore demo-vanrao, sem dependências de teste publicadas.
+- D23: CI obrigatória antes de publicação manual explicitamente autorizada. Firebase Hosting futuro em vanrao.web.app, após migração e homologação.
+- D24: preservar defeitos reproduzidos até etapa de correção aprovada; não alterar regras de negócio nem visual nesta etapa.
+
+## Histórico de decisões
+
 # Registro de decisões
 | ID | Estado | Decisão |
 |---|---|---|

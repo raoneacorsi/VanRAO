@@ -1,3 +1,11 @@
+# Arquitetura vigente — v0.12.2.4
+
+A aplicação estática reside em public/js, com UI em modules, domínio/persistência em core e Firebase em services. IndexedDB guarda snapshots cifrados por UID/empresa. Firestore usa access, companies, syncDemo, syncOps e registryDemo/{uid}/photos. GZIP antecede AES-256-GCM; histórico encerrado integra o snapshot; viagens ativas e cache GPS são locais. SDK Firebase 11.10.0, OSM/OSRM/Nominatim externos, PDF e XLSX próprios. src e supabase são estruturas reservadas.
+
+Testes e emuladores vivem fora de public, projeto demo-vanrao localhost. Futuro esquema modular por empresa requer migração criptográfica, equivalência e recuperação.
+
+## Histórico arquitetural
+
 # Arquitetura proposta
 PWA modular HTML/CSS/JavaScript (ES modules), IndexedDB local, Firebase Spark (Authentication/Firestore) remoto, arquivos locais criptografados para backup, Leaflet e fonte cartográfica compatível com uso pretendido, OSRM ou adaptador de roteamento. jsPDF e biblioteca XLSX a selecionar e fixar versões. GitHub Pages via Actions; repositório atualmente público. Sem servidor próprio como objetivo, mas jobs confiáveis podem exigir função hospedada ou scheduler externo.
 

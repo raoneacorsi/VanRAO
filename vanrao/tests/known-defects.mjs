@@ -1,0 +1,10 @@
+import assert from 'node:assert/strict';
+import {documentsPanel} from '../public/js/modules/documents.js';
+import {nextReceiptNumber} from '../public/js/core/receipts.js';
+import {checkExpenseCorrection} from '../public/js/core/expense-correction.js';
+const at=new Date('2026-12-29T12:00:00Z');
+assert.equal(nextReceiptNumber([],at),nextReceiptNumber([],at),'Reprodução P01: sequências independentes');
+const x={id:'synthetic',category:'Pneus',tirePositions:'DE',tireAction:'install'};
+assert.doesNotThrow(()=>checkExpenseCorrection({vehicles:[{tires:[{expenseIds:[x.id]}]}]},x,{...x,tirePositions:'DD'},false));
+assert.throws(()=>documentsPanel({id:'v',documents:[]},{expenses:[{vehicleId:'v',category:'IPVA',cents:100}]}),TypeError);
+console.log('P01, P03, P17 reproduzidos: defeitos conhecidos, correção pendente; esta suíte confirma a reprodução.');

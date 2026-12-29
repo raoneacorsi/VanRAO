@@ -1,3 +1,24 @@
+# Roadmap vigente — v0.12.2.4
+
+| Versão proposta | Escopo | Critério de saída |
+|---|---|---|
+| 0.12.2.4 | Consolidação técnica e ambiente de testes | Baseline reproduzível e CI sem publicação automática |
+| 0.12.2.5 | Integridade financeira e operacional | Defeitos reproduzidos, alertas de contratos e correção operacional de manutenção avaliados; regressão aprovada |
+| 0.12.2.6 | Refatoração incremental | Contratos e visual preservados |
+| 0.12.3 | Arquitetura Firebase | Esquema, isolamento e migração aprovados |
+| 0.12.4 | Armazenamento modular cifrado | Regras e transações aprovadas no emulador |
+| 0.12.5 | Migração e concorrência financeira | Preservação integral, idempotência e recibos únicos |
+| 0.12.6 | Regressão, backups e recuperação | Restauração integral comprovada |
+| 0.13.0 | GPS offline e voz | Perda de conexão, retomada e GPS real homologados |
+| 0.14.0 | Responsividade e acessibilidade | Celular, tablet vertical/horizontal, desktop e temas; prioridade Modo Motorista |
+| 0.15.0 | Segurança e LGPD | Isolamento, chaves, revogação e documentação homologados |
+| 1.0.0-rc.1 | Homologação operacional e ensaio de domínio | Aceite do operador, backup e migração de origem verificados |
+| 1.0.0 | Produção em vanrao.web.app | Autorização expressa e todos os critérios satisfeitos |
+
+Cada avanço depende de aprovação. Preservar dados do operador, exclusão financeira vinculada aprovada e identidade visual. Migração inclui IndexedDB, chaves, sessões, pendências, cache e Service Worker. Nenhuma publicação nesta etapa.
+
+## Histórico e decisões anteriores
+
 # Roadmap
 | Versão | Escopo | Critério de saída |
 |---|---|---|
