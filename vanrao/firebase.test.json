@@ -5,15 +5,24 @@
   "emulators": {
     "firestore": {
       "host": "127.0.0.1",
-      "port": 8085
+      "port": 8281,
+      "websocketPort": 9252
     },
     "auth": {
       "host": "127.0.0.1",
-      "port": 9099
+      "port": 9399
     },
     "ui": {
       "enabled": false
     },
-    "singleProjectMode": true
+    "singleProjectMode": true,
+    "hub": {
+      "host": "127.0.0.1",
+      "port": 4403
+    },
+    "logging": {
+      "host": "127.0.0.1",
+      "port": 4503
+    }
   }
 }

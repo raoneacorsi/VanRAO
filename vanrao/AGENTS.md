@@ -1,6 +1,7 @@
 # Instruções vigentes — v0.12.2.4
 - Desenvolvimento local na branch desenvolvimento/v1.0; main e produção preservadas.
-- Ambiente de testes exclusivo demo-vanrao, dados fictícios, rede externa bloqueada nos testes de navegador.
+- Ambiente de homologação persistente demo-vanrao e testes automatizados descartáveis demo-vanrao-test, ambos fictícios. Portas e comandos em docs/LOCAL_DEVELOPMENT.md. Rede externa bloqueada nos testes de navegador.
+- Não realizar novos commits, push ou publicação sem aprovação expressa do usuário.
 - Executar npm test antes de propor publicação. Publicação exige autorização expressa.
 - Roadmap vigente no início de docs/ROADMAP.md; políticas abaixo conservam decisões históricas.
 

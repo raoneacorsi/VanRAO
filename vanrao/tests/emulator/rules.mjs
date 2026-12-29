@@ -2,10 +2,10 @@ import assert from 'node:assert/strict';
 import {createCompanyKey} from '../../public/js/core/company-crypto.js';
 import {encryptedRegistryCodec} from '../../public/js/core/remote-crypto.js';
 const host=process.env.FIRESTORE_EMULATOR_HOST;
-assert.equal(host,'127.0.0.1:8085');
-assert.equal(process.env.GCLOUD_PROJECT,'demo-vanrao');
-const base=`http://${host}/v1/projects/demo-vanrao/databases/(default)/documents`;
-const token=uid=>[Buffer.from(JSON.stringify({alg:'none',typ:'JWT'})).toString('base64url'),Buffer.from(JSON.stringify({sub:uid,user_id:uid,aud:'demo-vanrao',iss:'https://securetoken.google.com/demo-vanrao',iat:Math.floor(Date.now()/1000),exp:Math.floor(Date.now()/1000)+3600,email_verified:true,firebase:{sign_in_provider:'google.com'}})).toString('base64url'),''].join('.');
+assert.equal(host,'127.0.0.1:8281');
+assert.equal(process.env.GCLOUD_PROJECT,'demo-vanrao-test');
+const base=`http://${host}/v1/projects/demo-vanrao-test/databases/(default)/documents`;
+const token=uid=>[Buffer.from(JSON.stringify({alg:'none',typ:'JWT'})).toString('base64url'),Buffer.from(JSON.stringify({sub:uid,user_id:uid,aud:'demo-vanrao-test',iss:'https://securetoken.google.com/demo-vanrao-test',iat:Math.floor(Date.now()/1000),exp:Math.floor(Date.now()/1000)+3600,email_verified:true,firebase:{sign_in_provider:'google.com'}})).toString('base64url'),''].join('.');
 async function request(path,method='GET',auth,fields){return fetch(`${base}/${path}`,{method,headers:{...(auth?{Authorization:'Bearer '+auth}:{}),'Content-Type':'application/json'},...(fields?{body:JSON.stringify({fields})}:{})});}
 const yes={booleanValue:true},no={booleanValue:false},str=stringValue=>({stringValue});
 for(const [path,fields] of [['companies/test-a',{active:yes}],['companies/test-b',{active:yes}],['access/test-user',{active:yes,companyId:str('test-a')}],['access/revoked',{active:no,companyId:str('test-a')}]] )assert.equal((await request(path,'PATCH','owner',fields)).status,200);

@@ -1,6 +1,9 @@
 # v0.12.2.4 — Consolidação técnica
 - Ambiente local de testes, projeto fictício demo-vanrao, documentação e publicação manual condicionada a testes.
 - Defeitos funcionais conhecidos preservados para correção posterior.
+- Verificação final: 48/48 scripts e suítes aprovados, incluindo 12 cenários de regras. Ambiente manual persistente na Área de Trabalho, GPS fictício e indicação LOCAL sem sobreposição.
+- Pendências v0.12.2.5: recibos concorrentes, proteção de despesas vinculadas, despesa sem data, recarga offline com fragmento e sincronização de coordenadas GPS entre dispositivos.
+- Complemento de homologação local: Hosting 5200, Auth 9299, Firestore 8280, UI 4200, dados fictícios persistentes com importação/exportação e projeto descartável de testes separado. Versão mantida. Homologação manual aprovada em 29/12/2026; encerramento autorizado.
 
 # v0.12.1
 - CPF opcional para responsáveis, inclusive aluno responsável por si; validação e unicidade quando informado. Pagamento e recibo sem CPF; snapshots anteriores preservados. Refatoração geral pendente.

@@ -12,3 +12,7 @@ backups/
 .test-local/
 playwright-report/
 test-results/
+
+.manual-local/
+emulator-data/
+firebase-export-*/

@@ -11,9 +11,13 @@
     "test:unit": "node scripts/test.mjs unit",
     "test:browser": "node scripts/test.mjs browser",
     "test:rules": "node scripts/emulator.mjs test",
-    "emulators": "node scripts/emulator.mjs start"
+    "emulators": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/start-emulators.ps1",
+    "emulators:check": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/start-emulators.ps1 -Check",
+    "emulators:test": "node scripts/emulator.mjs start"
   },
   "devDependencies": {
+    "esbuild": "0.25.5",
+    "firebase": "11.10.0",
     "playwright": "1.65.1"
   }
 }

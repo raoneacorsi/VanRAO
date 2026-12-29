@@ -6,6 +6,10 @@ Defeitos conhecidos P01, P03 e P17 têm reproduções explícitas em known-defec
 
 Registro de execução: [CONSOLIDATION-v0.12.2.4.md](CONSOLIDATION-v0.12.2.4.md).
 
+## Ambiente local de homologação
+
+Ver [LOCAL_DEVELOPMENT.md](LOCAL_DEVELOPMENT.md). Base manual persistente demo-vanrao e testes descartáveis demo-vanrao-test usam portas, projetos e dados separados. A homologação manual da v0.12.2.4 foi aprovada em 29/12/2026.
+
 ## Histórico de cenários
 
 # Plano de testes
@@ -79,3 +83,5 @@ Recibos numerados por mês de emissão, sequência local (unicidade entre dispos
 
 ## v0.9.6.5
 Rodízio gráfico com trocas sequenciais e valor opcional; consumo por odômetros de abastecimentos no período, excluindo litros do primeiro; indicadores veiculares e gráficos; expansão mensal e cabeçalhos compactos. Validar rodízio por toque e arraste, histórico e consumo com dados fictícios.
+
+Verificação final de encerramento: npm test, 48/48 scripts e suítes aprovados, 12 cenários de regras. Defeitos conhecidos preservados e registrados no roadmap.

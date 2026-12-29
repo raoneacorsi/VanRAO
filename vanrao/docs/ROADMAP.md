@@ -2,7 +2,7 @@
 
 | Versão proposta | Escopo | Critério de saída |
 |---|---|---|
-| 0.12.2.4 | Consolidação técnica e ambiente de testes | Baseline reproduzível e CI sem publicação automática |
+| 0.12.2.4 | Consolidação técnica e ambiente de testes | Homologação manual aprovada em 29/12/2026; 48/48 scripts e suítes |
 | 0.12.2.5 | Integridade financeira e operacional | Defeitos reproduzidos, alertas de contratos e correção operacional de manutenção avaliados; regressão aprovada |
 | 0.12.2.6 | Refatoração incremental | Contratos e visual preservados |
 | 0.12.3 | Arquitetura Firebase | Esquema, isolamento e migração aprovados |
@@ -14,6 +14,8 @@
 | 0.15.0 | Segurança e LGPD | Isolamento, chaves, revogação e documentação homologados |
 | 1.0.0-rc.1 | Homologação operacional e ensaio de domínio | Aceite do operador, backup e migração de origem verificados |
 | 1.0.0 | Produção em vanrao.web.app | Autorização expressa e todos os critérios satisfeitos |
+
+**Estado vigente:** v0.12.2.4 encerrada; v0.12.2.5 aguarda autorização expressa. Main e produção permanecem na v0.12.2.3. Pendências reproduzidas: recibos concorrentes, despesas vinculadas, despesa sem data, recarga offline com fragmento e coordenadas GPS ausentes em outro dispositivo.
 
 Cada avanço depende de aprovação. Preservar dados do operador, exclusão financeira vinculada aprovada e identidade visual. Migração inclui IndexedDB, chaves, sessões, pendências, cache e Service Worker. Nenhuma publicação nesta etapa.
 
@@ -184,3 +186,6 @@ Descarte local mediante backup criptografado atual conferido, confirmação text
 
 ## v0.12.2.3 — Exclusão financeira de despesas vinculadas
 Permite cancelar e desfazer lançamento financeiro vinculado mediante confirmação explícita, preservando histórico operacional legado, pois não há snapshot anterior confiável. Não reconstrói serviços, componentes ou revisões; correção operacional integral pendente. Fluxo único no modal e lista, sem alteração de regras. Testes unitários de correção, ordenação e indicadores executados; navegador pendente.
+
+### Pendência confirmada na homologação v0.12.2.4
+GPS entre dispositivos: `geo` e `routeMaps` não integram `registryPayload`; coordenadas persistem apenas no IndexedDB. Corrigir sincronização cifrada e validar migração, conflitos e recuperação em perfil limpo na v0.12.2.5. Ver LOCAL_DEVELOPMENT.md. O relato de produção é compatível com o defeito reproduzido, sem acesso a dados reais.
